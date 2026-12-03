@@ -1,5 +1,93 @@
 [
   {
+    "title": "Our discarded batteries contain billions’ worth of critical materials",
+    "title_es": "Our discarded batteries contain billions’ worth of critical materials",
+    "url": "https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/",
+    "published": "2026-12-03T05:01:00.000Z",
+    "date": "2026-12-03",
+    "source": "New Scientist"
+  },
+  {
+    "title": "Interstellar Comet 3I/ATLAS Has Dark Nucleus, Webb Data Suggest",
+    "title_es": "Interstellar Comet 3I/ATLAS Has Dark Nucleus, Webb Data Suggest",
+    "url": "https://www.sci.news/astronomy/interstellar-comet-3i-atlas-dark-nucleus-15234.html",
+    "published": "2026-12-03T01:23:44.000Z",
+    "date": "2026-12-03",
+    "source": "Sci.News"
+  },
+  {
+    "title": "Wonder could motivate people to protect ecosystems rather than possess them",
+    "title_es": "Wonder could motivate people to protect ecosystems rather than possess them",
+    "url": "https://phys.org/news/2026-12-people-ecosystems.html",
+    "date": "2026-12-03",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+    "title_es": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+    "url": "http://arxiv.org/abs/2612.04228v1",
+    "date": "2026-12-02",
+    "source": "arXiv",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "Cracked: researchers solve the paradox of eggshells’ strength",
+    "title_es": "Cracked: researchers solve the paradox of eggshells’ strength",
+    "url": "https://www.nature.com/articles/d41586-026-03931-1",
+    "date": "2026-12-02",
+    "source": "Nature",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "<a href=\"https://www.iac.es/es/divulgacion/noticias/el-iac-refuerza-la-colaboracion-cientifica-y-tecnologica-con-china-en-astronomia\" hreflang=\"es\">El IAC refuerza la colaboración científica y tecnológica con China en astronomía</a>",
+    "title_es": "<a href=\"https://www.iac.es/es/divulgacion/noticias/el-iac-refuerza-la-colaboracion-cientifica-y-tecnologica-con-china-en-astronomia\" hreflang=\"es\">El IAC refuerza la colaboración científica y tecnológica con China en astronomía</a>",
+    "url": "https://www.iac.es/es/divulgacion/noticias/el-iac-refuerza-la-colaboracion-cientifica-y-tecnologica-con-china-en-astronomia",
+    "date": "2026-12-02",
+    "source": "IAC",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+    "title_es": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+    "date": "2026-12-02",
+    "source": "NASA (Top News)",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "Swarm unveils the impacts of different geomagnetic storms",
+    "title_es": "Swarm unveils the impacts of different geomagnetic storms",
+    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
+    "date": "2026-12-02",
+    "source": "ESA (Top News)",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "Starting HPV shots earlier could protect more kids from cancer",
+    "title_es": "Starting HPV shots earlier could protect more kids from cancer",
+    "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+    "date": "2026-12-02",
+    "source": "Science News",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "Short-term help from AI can come with longer-term costs",
+    "title_es": "Short-term help from AI can come with longer-term costs",
+    "url": "https://www.snexplores.org/article/ai-help-long-term-costs",
+    "date": "2026-12-02",
+    "source": "Science News Explores",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "title_es": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "date": "2026-12-02",
+    "source": "ScienceDaily (Top)",
+    "published": "2026-12-02T00:00:00.000Z"
+  },
+  {
     "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
     "title_es": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
     "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
@@ -39303,7 +39391,7 @@
     "published": "2025-08-15T00:00:00.000Z"
   },
   {
-    "title": "Correction: Colony defence in bumblebees ( Bombus terrestris )",
+    "title": "Correction: Predicting long-term functional anti-VEGF treatment outcomes in neovascular AMD in a real-world setting",
     "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
     "url": "https://journals.plos.org/plosone/article",
     "date": "2025-08-15",
@@ -75713,6 +75801,14 @@
     "title": "Generative sampling with physics-informed kernels, by Friederike Ihssen, Renzo Kapust, Jan M. Pawlowski",
     "title_es": "Generative sampling with physics-informed kernels, by Friederike Ihssen, Renzo Kapust, Jan M. Pawlowski",
     "url": "http://scipost.org/scipostphys.21.6.139",
+    "published": "",
+    "date": "",
+    "source": "SciPost Publications"
+  },
+  {
+    "title": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
+    "title_es": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
+    "url": "http://scipost.org/scipostphys.21.6.141",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
