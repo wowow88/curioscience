@@ -1,5 +1,37 @@
 [
   {
+    "title": "Fanged, Giraffe-Like Camel Roamed North America 13 Million Years Ago",
+    "title_es": "Fanged, Giraffe-Like Camel Roamed North America 13 Million Years Ago",
+    "url": "https://www.sci.news/paleontology/vampyrocamelus-welshi-15239.html",
+    "published": "2026-12-04T00:57:35.000Z",
+    "date": "2026-12-04",
+    "source": "Sci.News"
+  },
+  {
+    "title": "A rare runaway pulsar hurtles away from home",
+    "title_es": "A rare runaway pulsar hurtles away from home",
+    "url": "https://www.nature.com/articles/d41586-026-03915-1",
+    "date": "2026-12-04",
+    "source": "Nature",
+    "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "title": "New assessment reveals gaps in Brazil's local disaster planning and warning systems",
+    "title_es": "New assessment reveals gaps in Brazil's local disaster planning and warning systems",
+    "url": "https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html",
+    "date": "2026-12-04",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "title": "Oldest evidence of humans relocating animals found on remote island",
+    "title_es": "Oldest evidence of humans relocating animals found on remote island",
+    "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/",
+    "published": "2026-12-03T19:00:00.000Z",
+    "date": "2026-12-03",
+    "source": "New Scientist"
+  },
+  {
     "title": "Our discarded batteries contain billions’ worth of critical materials",
     "title_es": "Our discarded batteries contain billions’ worth of critical materials",
     "url": "https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/",
@@ -21,6 +53,86 @@
     "url": "https://phys.org/news/2026-12-people-ecosystems.html",
     "date": "2026-12-03",
     "source": "Phys.org (Latest)",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Agentic Geometric Perception",
+    "title_es": "Agentic Geometric Perception",
+    "url": "http://arxiv.org/abs/2612.06322v1",
+    "date": "2026-12-03",
+    "source": "arXiv",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Science must resist casting the public as passive",
+    "title_es": "Science must resist casting the public as passive",
+    "url": "https://www.science.org/doi/abs/10.1126/science.aem2610",
+    "date": "2026-12-03",
+    "source": "Science.org",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Elevated blood pressure is associated with arterial damage even when it stays below the threshold for hypertension",
+    "title_es": "Elevated blood pressure is associated with arterial damage even when it stays below the threshold for hypertension",
+    "url": "https://www.cnic.es/es/node/268615",
+    "date": "2026-12-03",
+    "source": "CNIC",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Un hallazgo que asocia nuevos rasgos genéticos al riesgo y la supervivencia en cáncer de páncreas acerca la posibilidad de prevenir este tumor",
+    "title_es": "Un hallazgo que asocia nuevos rasgos genéticos al riesgo y la supervivencia en cáncer de páncreas acerca la posibilidad de prevenir este tumor",
+    "url": "https://www.cnio.es/noticias/un-hallazgo-que-asocia-nuevos-rasgos-geneticos-al-riesgo-y-la-supervivencia-en-cancer-de-pancreas-acerca-la-posibilidad-de-prevenir-este-tumor/",
+    "date": "2026-12-03",
+    "source": "CNIO",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "<a href=\"https://www.iac.es/es/divulgacion/noticias/el-telescopio-solar-europeo-se-presenta-en-roma-como-nuevo-landmark-de-esfri\" hreflang=\"es\">El Telescopio Solar Europeo se presenta en Roma como nuevo Landmark de ESFRI</a>",
+    "title_es": "<a href=\"https://www.iac.es/es/divulgacion/noticias/el-telescopio-solar-europeo-se-presenta-en-roma-como-nuevo-landmark-de-esfri\" hreflang=\"es\">El Telescopio Solar Europeo se presenta en Roma como nuevo Landmark de ESFRI</a>",
+    "url": "https://www.iac.es/es/divulgacion/noticias/el-telescopio-solar-europeo-se-presenta-en-roma-como-nuevo-landmark-de-esfri",
+    "date": "2026-12-03",
+    "source": "IAC",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "title_es": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+    "date": "2026-12-03",
+    "source": "NASA (Top News)",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Hera’s asteroid shows its crater face",
+    "title_es": "Hera’s asteroid shows its crater face",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+    "date": "2026-12-03",
+    "source": "ESA (Top News)",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
+    "title_es": "People may have sailed the seas with wallabies in tow 42,000 years ago",
+    "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+    "date": "2026-12-03",
+    "source": "Science News",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "KABOOM! How to study the science of explosions",
+    "title_es": "KABOOM! How to study the science of explosions",
+    "url": "https://www.snexplores.org/article/explosion-science",
+    "date": "2026-12-03",
+    "source": "Science News Explores",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+    "title_es": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+    "date": "2026-12-03",
+    "source": "ScienceDaily (Top)",
     "published": "2026-12-03T00:00:00.000Z"
   },
   {
@@ -39391,7 +39503,7 @@
     "published": "2025-08-15T00:00:00.000Z"
   },
   {
-    "title": "Correction: Predicting long-term functional anti-VEGF treatment outcomes in neovascular AMD in a real-world setting",
+    "title": "Provincial, cantonal, gender, and professional differences in private medical consultation fees in ecuador: Insights from the 2024 National survey of medical fees",
     "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
     "url": "https://journals.plos.org/plosone/article",
     "date": "2025-08-15",
@@ -75809,6 +75921,14 @@
     "title": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
     "title_es": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
     "url": "http://scipost.org/scipostphys.21.6.141",
+    "published": "",
+    "date": "",
+    "source": "SciPost Publications"
+  },
+  {
+    "title": "How spatially modulated activity reshapes active polymer conformations, by Paolo Malgaretti, Emanuele Locatelli",
+    "title_es": "How spatially modulated activity reshapes active polymer conformations, by Paolo Malgaretti, Emanuele Locatelli",
+    "url": "http://scipost.org/scipostphys.21.6.144",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
