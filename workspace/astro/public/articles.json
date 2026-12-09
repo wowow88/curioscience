@@ -1,5 +1,93 @@
 [
   {
+    "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
+    "title_es": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
+    "url": "https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html",
+    "published": "2026-12-09T19:01:08.000Z",
+    "date": "2026-12-09",
+    "source": "Phys.org (Latest)"
+  },
+  {
+    "title": "Fruit fly maggots may be a vital part of wine-making",
+    "title_es": "Fruit fly maggots may be a vital part of wine-making",
+    "url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/",
+    "published": "2026-12-09T18:00:00.000Z",
+    "date": "2026-12-09",
+    "source": "New Scientist"
+  },
+  {
+    "title": "Roman Telescope Captures Orion Nebula",
+    "title_es": "Roman Telescope Captures Orion Nebula",
+    "url": "https://www.sci.news/astronomy/roman-orion-nebula-15250.html",
+    "published": "2026-12-09T16:47:53.000Z",
+    "date": "2026-12-09",
+    "source": "Sci.News"
+  },
+  {
+    "title": "Let's Invert It! From RDF to Relational Data with R2RML",
+    "title_es": "Let's Invert It! From RDF to Relational Data with R2RML",
+    "url": "https://arxiv.org/abs/2612.11718",
+    "published": "2026-12-09T05:00:00.000Z",
+    "date": "2026-12-09",
+    "source": "arXiv"
+  },
+  {
+    "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+    "title_es": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+    "url": "https://www.nature.com/articles/d41586-026-04029-4",
+    "date": "2026-12-09",
+    "source": "Nature",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "title": "El talento científico más joven del CNIO, ¡de premio!",
+    "title_es": "El talento científico más joven del CNIO, ¡de premio!",
+    "url": "https://www.cnio.es/noticias/galerias-es/una-noche-para-vivir-la-investigacion-del-cancer-en-el-cnio-2/",
+    "date": "2026-12-09",
+    "source": "CNIO",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+    "title_es": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+    "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+    "date": "2026-12-09",
+    "source": "NASA (Top News)",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "title": "AI found a weakness in internet security. Here’s what that could mean",
+    "title_es": "AI found a weakness in internet security. Here’s what that could mean",
+    "url": "https://www.sciencenews.org/article/ai-internet-security-encyrption-data",
+    "date": "2026-12-09",
+    "source": "Science News",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "title": "Watch these tiny snakes cartwheel to escape danger",
+    "title_es": "Watch these tiny snakes cartwheel to escape danger",
+    "url": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+    "date": "2026-12-09",
+    "source": "Science News Explores",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+    "title_es": "One earthquake can trigger another thousands of miles away. Now we may know why",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+    "date": "2026-12-09",
+    "source": "ScienceDaily (Top)",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "title": "Like humans, some baboons may enjoy learning",
+    "title_es": "Like humans, some baboons may enjoy learning",
+    "url": "https://phys.org/news/2026-12-humans-baboons-enjoy.html",
+    "date": "2026-12-09",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-09T00:00:00.000Z"
+  },
+  {
     "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
     "title_es": "Five mysteries of the deep Earth – and how we’re digging up answers",
     "url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/",
@@ -16,7 +104,7 @@
     "source": "Sci.News"
   },
   {
-    "title": "Festive wishes from Nature",
+    "title": "Festive wishes from <i>Nature</i>",
     "title_es": "Festive wishes from <i>Nature</i>",
     "url": "https://www.nature.com/articles/d41586-026-03727-3",
     "date": "2026-12-08",
@@ -69,6 +157,14 @@
     "url": "https://phys.org/news/2026-12-cloudy-wells-strange-eyewitnesses-major.html",
     "date": "2026-12-08",
     "source": "Phys.org (Latest)",
+    "published": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "title_es": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "url": "http://arxiv.org/abs/2612.13684v1",
+    "date": "2026-12-08",
+    "source": "arXiv",
     "published": "2026-12-08T00:00:00.000Z"
   },
   {
@@ -76225,6 +76321,14 @@
     "title": "Generalized dynamical duality of quantum particles in one dimension, by Yu Chen, Haitian Wang, Xiaoling Cui",
     "title_es": "Generalized dynamical duality of quantum particles in one dimension, by Yu Chen, Haitian Wang, Xiaoling Cui",
     "url": "http://scipost.org/scipostphyscore.9.4.081",
+    "published": "",
+    "date": "",
+    "source": "SciPost Publications"
+  },
+  {
+    "title": "Correlated states in quantum dot clusters coupled to a common superconductor, by Martin Žonda, Jakub Rękas, Tobiáš Poláček, Jana Kodrlová, Vladislav Pokorný, Martin Friák",
+    "title_es": "Correlated states in quantum dot clusters coupled to a common superconductor, by Martin Žonda, Jakub Rękas, Tobiáš Poláček, Jana Kodrlová, Vladislav Pokorný, Martin Friák",
+    "url": "http://scipost.org/scipostphys.21.6.152",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
