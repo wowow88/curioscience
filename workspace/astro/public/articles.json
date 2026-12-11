@@ -1,5 +1,85 @@
 [
   {
+    "title": "Over-exercising may accelerate ageing across multiple organs",
+    "title_es": "Over-exercising may accelerate ageing across multiple organs",
+    "url": "https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/",
+    "published": "2026-12-11T17:50:46.000Z",
+    "date": "2026-12-11",
+    "source": "New Scientist"
+  },
+  {
+    "title": "Pigeons Follow One Another’s Gaze to Locate Danger, New Study Shows",
+    "title_es": "Pigeons Follow One Another’s Gaze to Locate Danger, New Study Shows",
+    "url": "https://www.sci.news/biology/gaze-following-pigeons-15258.html",
+    "published": "2026-12-11T16:35:03.000Z",
+    "date": "2026-12-11",
+    "source": "Sci.News"
+  },
+  {
+    "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "title_es": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "url": "https://www.nature.com/articles/s41586-026-11528-x",
+    "date": "2026-12-11",
+    "source": "Nature",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "<a href=\"https://www.iac.es/es/divulgacion/noticias/el-iac-participa-en-las-viii-jornadas-tecnicas-de-ingenieria-de-la-universidad-de-la-laguna\" hreflang=\"es\">El IAC participa en las VIII Jornadas Técnicas de Ingeniería de la Universidad de La Laguna</a>",
+    "title_es": "<a href=\"https://www.iac.es/es/divulgacion/noticias/el-iac-participa-en-las-viii-jornadas-tecnicas-de-ingenieria-de-la-universidad-de-la-laguna\" hreflang=\"es\">El IAC participa en las VIII Jornadas Técnicas de Ingeniería de la Universidad de La Laguna</a>",
+    "url": "https://www.iac.es/es/divulgacion/noticias/el-iac-participa-en-las-viii-jornadas-tecnicas-de-ingenieria-de-la-universidad-de-la-laguna",
+    "date": "2026-12-11",
+    "source": "IAC",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "Historical Wind Tunnel Gallery",
+    "title_es": "Historical Wind Tunnel Gallery",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+    "date": "2026-12-11",
+    "source": "NASA (Top News)",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "Hera’s asteroids glimpsed in alignment",
+    "title_es": "Hera’s asteroids glimpsed in alignment",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+    "date": "2026-12-11",
+    "source": "ESA (Top News)",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "This gene makes roller pigeons do backflips",
+    "title_es": "This gene makes roller pigeons do backflips",
+    "url": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
+    "date": "2026-12-11",
+    "source": "Science News",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "A choir of ancient insects filled Jurassic rainforests with song",
+    "title_es": "A choir of ancient insects filled Jurassic rainforests with song",
+    "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+    "date": "2026-12-11",
+    "source": "Science News Explores",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+    "title_es": "Earth may owe its existence to giant magnetic storms on dying stars",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+    "date": "2026-12-11",
+    "source": "ScienceDaily (Top)",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "Next-generation ALMA Band 6 receiver achieves first light",
+    "title_es": "Next-generation ALMA Band 6 receiver achieves first light",
+    "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+    "date": "2026-12-11",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
     "title": "Healed Bite Marks on Spinosaurus Jaw Point to Face-to-Face Fights",
     "title_es": "Healed Bite Marks on Spinosaurus Jaw Point to Face-to-Face Fights",
     "url": "https://www.sci.news/paleontology/spinosaurus-intraspecific-combat-15255.html",
@@ -101,6 +181,14 @@
     "url": "https://phys.org/news/2026-12-deep-sea-footage-reveals-anglerfish.html",
     "date": "2026-12-10",
     "source": "Phys.org (Latest)",
+    "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "title_es": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "url": "http://arxiv.org/abs/2612.17347v1",
+    "date": "2026-12-10",
+    "source": "arXiv",
     "published": "2026-12-10T00:00:00.000Z"
   },
   {
@@ -39983,7 +40071,7 @@
     "published": "2025-08-15T00:00:00.000Z"
   },
   {
-    "title": "Optimization of Cr (VI) removal using cow horn/pumice bio-composite: Kinetic, isotherm, and thermodynamic investigation",
+    "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
     "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
     "url": "https://journals.plos.org/plosone/article",
     "date": "2025-08-15",
@@ -76449,6 +76537,14 @@
     "title": "Radiative pion-pair production in disperon QED, by Yizhou Fang, Sophie Kollatzsch, Adrian Signer, Max Zoller",
     "title_es": "Radiative pion-pair production in disperon QED, by Yizhou Fang, Sophie Kollatzsch, Adrian Signer, Max Zoller",
     "url": "http://scipost.org/scipostphys.21.6.155",
+    "published": "",
+    "date": "",
+    "source": "SciPost Publications"
+  },
+  {
+    "title": "Gluon GTMDs in the exclusive electroproduction of heavy-quark pairs, by Mattia Bellotti, Daniël Boer, Cristian Pisano",
+    "title_es": "Gluon GTMDs in the exclusive electroproduction of heavy-quark pairs, by Mattia Bellotti, Daniël Boer, Cristian Pisano",
+    "url": "http://scipost.org/scipostphys.21.6.157",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
