@@ -1,5 +1,77 @@
 [
   {
+    "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
+    "title_es": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
+    "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/",
+    "published": "2026-12-14T20:00:00.000Z",
+    "date": "2026-12-14",
+    "source": "New Scientist"
+  },
+  {
+    "title": "Short-Armed, Bird-Like Dinosaur Unearthed in Mongolia",
+    "title_es": "Short-Armed, Bird-Like Dinosaur Unearthed in Mongolia",
+    "url": "https://www.sci.news/paleontology/vividavenatrix-pandonyx-15264.html",
+    "published": "2026-12-14T20:00:00.000Z",
+    "date": "2026-12-14",
+    "source": "Sci.News"
+  },
+  {
+    "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+    "title_es": "Author Correction: Mitochondrial origins of the pressure to sleep",
+    "url": "https://www.nature.com/articles/s41586-026-11527-y",
+    "date": "2026-12-14",
+    "source": "Nature",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "title": "NASA Invites Media to Boeing’s Starliner Launch",
+    "title_es": "NASA Invites Media to Boeing’s Starliner Launch",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+    "date": "2026-12-14",
+    "source": "NASA (Top News)",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "title": "Dimorphos asteroid casts shade on its Didymos parent",
+    "title_es": "Dimorphos asteroid casts shade on its Didymos parent",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+    "date": "2026-12-14",
+    "source": "ESA (Top News)",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "title": "Exercise is a potent medicine",
+    "title_es": "Exercise is a potent medicine",
+    "url": "https://www.sciencenews.org/article/exercise-activity-health-life-benefits",
+    "date": "2026-12-14",
+    "source": "Science News",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "title": "Scientists Say: Habitat",
+    "title_es": "Scientists Say: Habitat",
+    "url": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
+    "date": "2026-12-14",
+    "source": "Science News Explores",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+    "title_es": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+    "date": "2026-12-14",
+    "source": "ScienceDaily (Top)",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "title": "Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+    "title_es": "Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+    "url": "https://phys.org/news/2026-12-plain-sight-effective-octopus-camouflage.html",
+    "date": "2026-12-14",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-14T00:00:00.000Z"
+  },
+  {
     "title": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
     "title_es": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
     "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/",
@@ -136,7 +208,7 @@
     "published": "2026-12-11T00:00:00.000Z"
   },
   {
-    "title": "A choir of ancient insects filled Jurassic rainforests with song",
+    "title": "A choir of ancient insects filled Jurassic rainforests with song",
     "title_es": "A choir of ancient insects filled Jurassic rainforests with song",
     "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
     "date": "2026-12-11",
@@ -157,6 +229,14 @@
     "url": "https://phys.org/news/2026-12-generation-alma-band.html",
     "date": "2026-12-11",
     "source": "Phys.org (Latest)",
+    "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "title_es": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "url": "http://arxiv.org/abs/2612.19037v1",
+    "date": "2026-12-11",
+    "source": "arXiv",
     "published": "2026-12-11T00:00:00.000Z"
   },
   {
@@ -40151,7 +40231,7 @@
     "published": "2025-08-15T00:00:00.000Z"
   },
   {
-    "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+    "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
     "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
     "url": "https://journals.plos.org/plosone/article",
     "date": "2025-08-15",
@@ -76633,6 +76713,14 @@
     "title": "An agitated oscillator chain, by Aaron Beyen, Christian Maes, Ion Santra",
     "title_es": "An agitated oscillator chain, by Aaron Beyen, Christian Maes, Ion Santra",
     "url": "http://scipost.org/scipostphyscore.9.4.085",
+    "published": "",
+    "date": "",
+    "source": "SciPost Publications"
+  },
+  {
+    "title": "Heavy quark distributions from the color dipole picture, by G. R. Boroun",
+    "title_es": "Heavy quark distributions from the color dipole picture, by G. R. Boroun",
+    "url": "http://scipost.org/scipostphyscore.9.4.087",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
