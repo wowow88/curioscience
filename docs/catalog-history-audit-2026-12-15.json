@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-15",
+  "scope": "44 source snapshots before 2026-11-29, from 2026-10-15 onward; not a claim about entire repository history",
+  "before": 9576,
+  "after": 9605,
+  "restored": 29,
+  "existing_preserved": 9576,
+  "records": [
+    {
+      "commit": "734bf94ef14bd710cac1187a9683acbdeacf149f",
+      "doi": "10.1371/journal.pone.0363891",
+      "original_title": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+      "date": "2026-11-25",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363891",
+      "already_present": true
+    },
+    {
+      "commit": "46f1700ea62cd1b62f719c8613135fc6f01e3e3d",
+      "doi": "10.1371/journal.pone.0363484",
+      "original_title": "Correction: Pupillary dynamics during hands-off L2 driving and transitions of control under high cognitive load",
+      "date": "2026-11-20",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363484",
+      "already_present": false
+    },
+    {
+      "commit": "c33d95a44d02e99deb695c4f0d9114908d7fafbb",
+      "doi": "10.1371/journal.pone.0362552",
+      "original_title": "Effects of vitamin D supplementation on vitamin D status and physical performance in football players: A systematic review and meta-analysis",
+      "date": "2026-11-06",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362552",
+      "already_present": false
+    },
+    {
+      "commit": "aebd352a0dad870bcd782f90f7cc44cd70273861",
+      "doi": "10.1371/journal.pone.0362983",
+      "original_title": "Trends and causes of maternal mortality in Taiyuan, China, 2016–2024: A population-based observational study",
+      "date": "2026-11-13",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362983",
+      "already_present": false
+    },
+    {
+      "commit": "bce5c239406e4c64a67d4ab03cf7fe86ecd2f80c",
+      "doi": "10.1371/journal.pone.0363052",
+      "original_title": "Evaluation of Lassa fever surveillance system in Edo State, Nigeria (2024–2025)",
+      "date": "2026-11-16",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363052",
+      "already_present": false
+    },
+    {
+      "commit": "afd029de5bee048bf443a397cdbac8366ab3d63a",
+      "doi": "10.1371/journal.pone.0363162",
+      "original_title": "Correction: Cross-cultural adaptation and psychometric validation of the ISBAR structured handover observation tool for ICU-to-ward patient transfer in China",
+      "date": "2026-11-17",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363162",
+      "already_present": false
+    },
+    {
+      "commit": "a5cd5307c58a45cb1c4593ff30e4ebb8cefb1c68",
+      "doi": "10.1371/journal.pone.0362398",
+      "original_title": "Nationwide trends in physical disability among rheumatoid arthritis patients in Korea (2010–2022): A retrospective cohort study based on national registry data",
+      "date": "2026-11-04",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362398",
+      "already_present": false
+    },
+    {
+      "commit": "23154f67e8209935739084f124ea038135baacfd",
+      "doi": "10.1371/journal.pone.0362171",
+      "original_title": "Adoption, usage patterns, and perceptions of DeepSeek among medical interns: Evidence from a Chinese Teaching Hospital",
+      "date": "2026-11-02",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362171",
+      "already_present": false
+    },
+    {
+      "commit": "5654e1a30d4d7be4e3edbd6f4bd84e176d194306",
+      "doi": "10.1371/journal.pone.0361638",
+      "original_title": "From sounds to sentences: A longitudinal study of phonological and emergent literacy predictors of early writing in Turkish children",
+      "date": "2026-10-26",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361638",
+      "already_present": false
+    },
+    {
+      "commit": "878e4fcd7e426f2abab1344239b411283a80a05a",
+      "doi": "10.1371/journal.pone.0360976",
+      "original_title": "Depth-dependent soil water-salt relationships in the Hetao Irrigation District, arid Northwest China: Implications for sustainable management",
+      "date": "2026-10-20",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0360976",
+      "already_present": false
+    },
+    {
+      "commit": "856bab80a8eec4d18226f9e321c9390cf8c0bfa1",
+      "doi": "10.1371/journal.pone.0363360",
+      "original_title": "The vitamin D-vitamin D receptor axis in uterine leiomyomas: A scoping review of clinical, molecular, and genetic evidence",
+      "date": "2026-11-18",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363360",
+      "already_present": false
+    },
+    {
+      "commit": "b8a15a91918b34d6cc5462bb33be2c2e2694f9cf",
+      "doi": "10.1371/journal.pone.0363693",
+      "original_title": "Enhancing multi-level reading comprehension through Content-Based Language Teaching: A quasi-experimental study",
+      "date": "2026-11-23",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363693",
+      "already_present": false
+    },
+    {
+      "commit": "ca6aa3dc2b508eea81cf37dca98a7585d28cb6d4",
+      "doi": "10.1371/journal.pone.0362885",
+      "original_title": "Correction: Lipopolysaccharide-induced alterations in barrier integrity and inflammatory signaling in porcine small intestinal organoids",
+      "date": "2026-11-12",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362885",
+      "already_present": false
+    },
+    {
+      "commit": "376ac2f7f90dfbeb037fc0ddb6029f5314a5624b",
+      "doi": "10.1371/journal.pone.0362811",
+      "original_title": "Correction: Carbapenem resistance and susceptibility to Ceftazidima/avibactam and Ceftolozane/tazobactam in Pseudomonas aeruginosa and Enterobacterales in a reference laboratory in Lima, Peru: A cross-sectional study",
+      "date": "2026-11-11",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362811",
+      "already_present": false
+    },
+    {
+      "commit": "cde2f47f6372442aac2031fb21ca3e73b5cb689a",
+      "doi": "10.1371/journal.pone.0362477",
+      "original_title": "Correction: The limited effects of social media use on misperceptions Social media’s limited role in misperceptions",
+      "date": "2026-11-09",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362477",
+      "already_present": false
+    },
+    {
+      "commit": "1d29249a8c99ef3fffb1ee038e7a375b036bbbc6",
+      "doi": "10.1371/journal.pone.0362798",
+      "original_title": "Correction: Addressing risk factors for hypertensive disorders in pregnancy: A case study of a quality improvement program in two states in Nigeria",
+      "date": "2026-11-10",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362798",
+      "already_present": false
+    },
+    {
+      "commit": "894ed9492e8dfd054eda7620db38aa4f88c22d3f",
+      "doi": "10.1371/journal.pone.0362466",
+      "original_title": "Study on hydration cementation and enhancement mechanism of grout-rock interface of PVA modified grouting material",
+      "date": "2026-11-05",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362466",
+      "already_present": false
+    },
+    {
+      "commit": "a0dc7a9b4d931b88aa738eb6625f5ba90503fa3c",
+      "doi": "10.1371/journal.pone.0361976",
+      "original_title": "Effect of nutrition counseling on complementary feeding practices among mothers with children aged 6–23 months in West Gojjam Zone, Northwest Ethiopia: A cluster-randomized controlled trial",
+      "date": "2026-10-29",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361976",
+      "already_present": false
+    },
+    {
+      "commit": "8414ad026a2b6e8ab909f164388a91ed8238c448",
+      "doi": "10.1371/journal.pone.0362222",
+      "original_title": "Correction: Determinants of domestic violence against women in Cambodia: How digital access, media exposure, motorcycle ownership, and partners’ alcohol use matter",
+      "date": "2026-11-03",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362222",
+      "already_present": false
+    },
+    {
+      "commit": "fbb618ff82a938b90ea2371f837ffbd4ce2b9e6a",
+      "doi": "10.1371/journal.pone.0361710",
+      "original_title": "Growth, yield and nutrient-use responses of drought-tolerant maize varieties to sowing date and fertilizer microdosing in northern Benin",
+      "date": "2026-10-28",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361710",
+      "already_present": false
+    },
+    {
+      "commit": "1b5d9ae497fcb39e0575e2438f8656d4dfa9bd5a",
+      "doi": "10.1371/journal.pone.0361345",
+      "original_title": "Correction: Gut microbiome is associated with stereotypic behavior of the giant panda ( Ailuropoda melanoleuca )",
+      "date": "2026-10-21",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361345",
+      "already_present": false
+    },
+    {
+      "commit": "bb5d0f2496c53079b95a84d71c7bd739293f8daf",
+      "doi": "10.1371/journal.pone.0361099",
+      "original_title": "Meta reinforcement learning for robust quadruped locomotion under joint failures",
+      "date": "2026-10-16",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361099",
+      "already_present": false
+    },
+    {
+      "commit": "7f0fd2ac7a93eb9694b82e731f93b8546be39798",
+      "doi": "10.1371/journal.pone.0361143",
+      "original_title": "Ancient Greek votive epigraphy: Ancient religion between individual choice and cultural trends",
+      "date": "2026-10-15",
+      "verification": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361143",
+      "already_present": false
+    },
+    {
+      "commit": "d693a4cf93609536d0ceed50bac359f8f6be1ec2",
+      "doi": "10.1371/journal.pone.0363469",
+      "original_title": "Handheld Raman spectroscopy for ex vivo molecular assessment of cervical lesions: A methodological feasibility study",
+      "date": "2026-11-19",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/43056359/",
+      "already_present": false
+    },
+    {
+      "commit": "94493a3d00090983e994adb07f211b18d3738823",
+      "doi": "10.1371/journal.pone.0363748",
+      "original_title": "Human papillomavirus vaccination coverage among adolescent girls and young women living with HIV in low- and middle-income countries: A systematic review and meta-analysis",
+      "date": "2026-11-24",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/43077415/",
+      "already_present": false
+    },
+    {
+      "commit": "82e6c6576634bf333b10a3da6ce7133e5a4a052f",
+      "doi": "10.1371/journal.pone.0362126",
+      "original_title": "Prognostic value of the preoperative C-reactive protein-to-lymphocyte ratio in patients with non-metastatic clear cell renal cell carcinoma",
+      "date": "2026-10-30",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/42961929/",
+      "already_present": false
+    },
+    {
+      "commit": "793c993bba9e3938c55f2e6f0f87f06686f84bfa",
+      "doi": "10.1371/journal.pone.0361388",
+      "original_title": "Correction: Nonlinear dose-response of mind-body exercise in older adults with mild cognitive impairment: A systematic review and meta-analysis",
+      "date": "2026-10-22",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/42911917/",
+      "already_present": false
+    },
+    {
+      "commit": "e8757e45c2c0742e5f5083a7c5cf9afeea935665",
+      "doi": "10.1371/journal.pone.0361647",
+      "original_title": "Correction: Chromodomain mutation in S . pombe Kat5/Mst1 affects centromere dynamics and DNA repair",
+      "date": "2026-10-27",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/42945263/",
+      "already_present": false
+    },
+    {
+      "commit": "631ef656ad43a7655342c573afc95f2124afbf86",
+      "doi": "10.1371/journal.pone.0361493",
+      "original_title": "Correction: Ultrasound-guided microwave ablation versus conventional surgery for Granulomatous Lobular Mastitis: A two-center retrospective comparative stud",
+      "date": "2026-10-23",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/42912755/",
+      "already_present": false
+    },
+    {
+      "commit": "f33100b3d3acf109fe7a3fa05a1e1e0295ba8c34",
+      "doi": "10.1371/journal.pone.0360868",
+      "original_title": "Retraction: Pyrroloquinoline Quinine Inhibits RANKL-Mediated Expression of NFATc1 in Part via Suppression of c-Fos in Mouse Bone Marrow Cells and Inhibits Wear Particle-Induced Osteolysis in Mice",
+      "date": "2026-10-19",
+      "verification": "https://pubmed.ncbi.nlm.nih.gov/42895948/",
+      "already_present": false
+    }
+  ],
+  "remaining": {
+    "undated": 408,
+    "unknown_history": "before 2026-10-15",
+    "translation_review": "same-title and missing translations are not all errors; automated checks are heuristic"
+  }
+}

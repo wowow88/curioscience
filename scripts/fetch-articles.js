@@ -130,7 +130,10 @@ async function fetchFromAPI(name, url) {
 );
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
-    if (name === "NASA APOD") return { title: data.title, title_es: data.title, url: data.url || data.hdurl, date: "", published: "", source: name };
+    if (name === "NASA APOD") {
+      const date = /^\d{4}-\d{2}-\d{2}$/.test(data.date || "") && Number.isFinite(Date.parse(data.date)) && new Date(data.date).toISOString().slice(0,10) === data.date ? data.date : "";
+      return { title: data.title, title_es: data.title, url: data.url || data.hdurl, date, published: date ? date+"T00:00:00.000Z" : "", ...(date ? { date_source: "https://api.nasa.gov/planetary/apod", source_urls: ["https://apod.nasa.gov/apod/ap"+date.slice(2).replaceAll("-","")+".html"] } : {}), source: name };
+    }
     if (name === "ISS Position") return { title: "ISS Current Position", title_es: "ISS Current Position", url: `https://www.latlong.net/c/?lat=${data.iss_position.latitude}&long=${data.iss_position.longitude}`, date: "", published: "", source: name };
     if (name === "SpaceX Launches") return { title: data.name, title_es: data.name, url: data.links?.webcast || "https://spacex.com", date: "", published: "", source: name };
     if (name === "Numbers Fact") return { title: data.text, title_es: data.text, url: "http://numbersapi.com", date: "", published: "", source: name };

@@ -22,13 +22,13 @@ env:
   DISABLE_DEEPL: '1'                    # pon '0' para usar DeepL
   DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
   DEEPL_ENDPOINT: ${{ vars.DEEPL_ENDPOINT }}
-  TITLES_PER_RUN: '300'
-  DEEPL_SLEEP_MS: '0'
+  TITLES_PER_RUN: '140'
+  DEEPL_SLEEP_MS: '500'
   FALLBACK_ON_RATELIMIT: '1'
   FALLBACK_MAX: '400'
   LIBRETRANSLATE_URL: https://libretranslate.com
   LIBRETRANSLATE_API_KEY: ''
-  RETRY_IF_IDENTICAL: '0'
+  RETRY_IF_IDENTICAL: '1'
   TRANSLATE_IN_FETCH: '0'
 
 jobs:
@@ -107,7 +107,7 @@ jobs:
 
       - name: Validar identidad y fusión antes de ingerir
         run: |
-          node --test tests/article-identity.test.mjs
+          node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs
           python -m unittest discover -s tests -p test_article_identity.py
 
       # ---------- Pipeline ----------
@@ -187,6 +187,9 @@ jobs:
           jq -r '.[].source' ${{ env.FINAL_JSON }} | sort | uniq -c | sort -nr | head -10
           echo "::endgroup::"
 
+      - name: Completar fechas de publicación verificadas (máximo 25)
+        run: node scripts/backfill-publication-dates.mjs
+
       # ---------- Traducción de títulos (post-merge) ----------
       - name: 🟨 Ensure title_es post-merge (DeepL + fallbacks)
         run: |
@@ -206,7 +209,9 @@ jobs:
           echo "strip-content-es: OK"
 
       - name: Validar identidades del catálogo final
-        run: node scripts/validate-articles.mjs
+        run: |
+          node scripts/validate-articles.mjs
+          node scripts/audit-catalog.mjs "$FINAL_JSON"
 
       # ---------- Comprobaciones / build opcional ----------
       - name: ✅ Quick check (existence + length)

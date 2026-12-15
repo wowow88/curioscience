@@ -85,13 +85,14 @@ function mergeRecords(prev, inc) {
   const merged = {
     ...base,
     url: normUrl(prev.url || inc.url || ""),
-    ...(prev.url !== inc.url ? { source_urls: [...new Set([prev.url, ...(prev.source_urls || []), inc.url, ...(inc.source_urls || [])].filter(Boolean))] } : {}),
+    ...((prev.url !== inc.url || prev.source_urls || inc.source_urls) ? { source_urls: [...new Set([prev.url, ...(prev.source_urls || []), inc.url, ...(inc.source_urls || [])].filter(Boolean))] } : {}),
     title,
     title_es, // ya hidratado si existía antes
     summary,
     source,
     ...((prev.title_conflicts || inc.title_conflicts) ? { title_conflicts: [...new Map([...(prev.title_conflicts || []), ...(inc.title_conflicts || [])].map(x => [JSON.stringify(x), x])).values()] } : {}),
     published,
+    ...(prevPub ? (prev.date_source ? {date_source:prev.date_source} : {}) : inc.date_source ? {date_source:inc.date_source} : {}),
     date: toDateShort(published) || base.date || "",
   };
 
