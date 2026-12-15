@@ -32,3 +32,10 @@ test('un fallo parcial no elimina datos, 429 detiene el resto',async()=>{
  const r=await collectResearch({journals:j,now,pause:async()=>{},fetchImpl:async()=>{count++;if(count===1)return {ok:true,status:200,json:async()=>({status:'ok',message:{items:[work()]}})};if(count===2)return {ok:false,status:503};return {ok:false,status:429};}});
  assert.equal(r.added.length,1);assert.equal(r.checks[1].status,'http-503');assert.equal(r.checks[2].status,'rate-limited');assert.equal(r.checks[3].status,'skipped-rate-limit');assert.equal(count,3);
 });
+
+test('Current Biology usa ISSN-L en Crossref y acepta ambas ediciones verificadas',()=>{
+ const journal=JOURNALS.find(x=>x.name==='Current Biology');
+ assert.equal(new URL(journalUrl(journal,range)).pathname,'/journals/0960-9822/works');
+ for (const ISSN of [['0960-9822'],['1879-0445']]) assert.ok(mapWork(journal,work('01','Study',{ISSN}),range));
+ assert.equal(mapWork(journal,work('01','Study',{ISSN:['1545-7885']}),range),null);
+});

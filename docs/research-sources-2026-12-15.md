@@ -1,8 +1,8 @@
 # Nuevas revistas científicas (2026-12-15)
 
-Se incorporan 18 revistas por su ISSN electrónico verificado en el registro ISSN, NLM o la web de la revista. Sus metadatos de publicación se consultan en la [API REST oficial de Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), con [filtros de fecha](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/). La consulta no requiere claves ni texto completo.
+Se incorporan 18 revistas por su ISSN verificado en el registro ISSN, NLM o la web de la revista. Sus metadatos de publicación se consultan en la [API REST oficial de Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), con [filtros de fecha](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/). La consulta no requiere claves ni texto completo.
 
-| Revista | ISSN electrónico |
+| Revista | ISSN utilizado |
 |---|---|
 | PLOS Biology | [1545-7885](https://portal.issn.org/resource/ISSN/1545-7885) |
 | PLOS Genetics | [1553-7404](https://portal.issn.org/resource/ISSN/1553-7404) |
@@ -21,7 +21,9 @@ Se incorporan 18 revistas por su ISSN electrónico verificado en el registro ISS
 | Physical Review Letters | [1079-7114](https://portal.issn.org/resource/ISSN/1079-7114) |
 | Journal of the American Chemical Society | [1520-5126](https://portal.issn.org/resource/ISSN/1520-5126) |
 | Environmental Science & Technology | [1520-5851](https://portal.issn.org/resource/ISSN/1520-5851) |
-| Current Biology | [1879-0445](https://portal.issn.org/resource/ISSN/1879-0445) |
+| Current Biology | [0960-9822 (ISSN-L)](https://publishers.issn.org/resource/ISSN-L/0960-9822); alternativo 1879-0445 |
+
+Crossref devolvió 404 para el ISSN electrónico de Current Biology; se utiliza el ISSN-L confirmado en el registro ISSN y se aceptan ambos identificadores de esa revista.
 
 Límite: dos nuevas publicaciones por revista y ejecución (36 como máximo), consulta de 20 registros de los últimos 21 días, solo DOI identificado, ISSN concordante y fecha de publicación completa, no futura. Se filtran portadas y sumarios obvios; Crossref clasifica muchos tipos editoriales como journal-article, por lo que esta etiqueta no prueba que cada entrada sea un estudio original. Las correcciones y retractaciones con prefijo reconocible se conservan identificadas. No se publica texto completo, ni se afirma acceso abierto cuando la revista tiene muro de pago.
 

@@ -73,7 +73,8 @@ export const JOURNALS = Object.freeze([
   },
   {
     "name": "Current Biology",
-    "issn": "1879-0445"
+    "issn": "0960-9822",
+    "alternateIssn": "1879-0445"
   }
 ]);
 export const PER_JOURNAL = 2;
@@ -104,7 +105,7 @@ function safeDoi(value) {
   return /^10\.\d{4,9}\/[a-z0-9._;()/:+\-]+$/i.test(doi) ? doi:'';
 }
 export function mapWork(journal,work,range) {
-  if(work?.type!=='journal-article'||!Array.isArray(work.ISSN)||!work.ISSN.some(x=>String(x).toUpperCase()===journal.issn)) return null;
+  if(work?.type!=='journal-article'||!Array.isArray(work.ISSN)||!work.ISSN.some(x=>[journal.issn,journal.alternateIssn].includes(String(x).toUpperCase()))) return null;
   const doi=safeDoi(work.DOI), title=cleanTitle(work.title?.[0]);
   if(!doi||title.length<4||title.length>1000||/^(?:issue information|table of contents|front cover|back cover|cover image|cover picture|editorial board|masthead|in this issue|contents)\b/i.test(title)) return null;
   const dates=[work['published-online'],work.published,work['published-print']].map(x=>dateFromParts(x?.['date-parts']?.[0]));
