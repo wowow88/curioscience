@@ -1,57 +1,49 @@
-# CurioSciencie
+# CurioScience
 
-CurioSciencie is a modern, bilingual science communication website built with Astro.
+**Agregador bilingüe de actualidad científica y fuente de datos de FuturoCientífico.es.**
 
-## 🌐 Features
+🌐 [CurioScience](https://curioscience.vercel.app) · [FuturoCientífico](https://futurocientifico.es)
 
-- ✅ Automatic daily science articles (English and Spanish)
-- ✅ AI-powered translation using DeepL
-- ✅ Filter by category and search by keyword
-- ✅ Language switcher (EN/ES)
-- ✅ Clean, responsive design (mobile and desktop)
-- ✅ Custom logo and favicon
-- ✅ SEO optimized with meta tags and sitemap
-- ✅ Monetization support (Google AdSense, BuyMeACoffee)
-- ✅ Easily deployable on Vercel
+CurioScience recopila publicaciones de revistas científicas, repositorios y organismos de investigación mediante RSS y APIs públicas. Conserva los títulos originales, sus traducciones disponibles, las fechas de publicación y enlaces verificables.
 
-## 📁 Project Structure
+## Cómo funciona
 
-```
-workspace/
-├── data/articles.json     # Daily updated articles (EN/ES)
-├── data_pipeline.py       # Script to fetch + translate new articles
-astro/
-├── src/pages/index.astro  # Main page rendering articles
-├── public/logo.png        # Custom logo
-├── public/favicon.ico     # Site icon
-```
+1. `workspace/data_pipeline.py` y `scripts/fetch-articles.js` recopilan los registros de las fuentes.
+2. `scripts/merge-articles.js` combina ambos resultados con el histórico sin eliminar artículos válidos.
+3. `scripts/backfill-publication-dates.mjs` intenta recuperar fechas ausentes de NASA APOD o SciPost por lotes, contrastando título, identidad y fuente.
+4. `scripts/ensure-title-es.mjs` completa traducciones pendientes con proveedores configurados. DeepL está desactivado por defecto en el flujo diario; las traducciones gratuitas dependen de disponibilidad y cuota.
+5. Se valida el catálogo final, se compila Astro y se publica mediante Vercel.
 
-## 🚀 Deploy Instructions
+El catálogo de referencia es `workspace/astro/public/articles.json`. Los ficheros `articles_py.json` y `articles_js.json` son resultados intermedios; no sustituyen al archivo histórico. FuturoCientífico consume el catálogo final mediante GitHub Actions.
 
-1. Install dependencies:
+## Calidad e integridad
+
+- DOI y URL de publicación: se conservan los parámetros que identifican artículos.
+- Las traducciones existentes se reutilizan solo cuando coincide el título original.
+- Los conflictos de identidad quedan registrados para revisión; no se mezclan estudios.
+- No se inventan fechas ni se reemplazan traducciones válidas con originales o mensajes de errores del traductor.
+- Las correcciones y retractaciones son avisos editoriales, no resultados científicos nuevos.
+- `docs/` recoge el histórico de reparaciones y sus fuentes; los informes automáticos de calidad son heurísticos.
+
+## Desarrollo
+
+Node.js 20, Python 3.11 y Astro 4.
+
 ```bash
-npm install --legacy-peer-deps
+npm ci
+npm --prefix workspace/astro ci
+npm --prefix workspace/astro run dev
+npm --prefix workspace/astro run build
+node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs
+python -m unittest discover -s tests -p test_article_identity.py
+node scripts/validate-articles.mjs
+node scripts/audit-catalog.mjs workspace/astro/public/articles.json
 ```
 
-2. Build the project:
-```bash
-npm run build
-```
+Usar el gestor correspondiente al lockfile si la instalación de un entorno utiliza pnpm. Para probar recuperación de fechas sin escribir el catálogo: `node scripts/backfill-publication-dates.mjs --dry-run`.
 
-3. Preview locally:
-```bash
-npm run dev
-```
+## Despliegue
 
-4. Deploy on Vercel with:
-- **Root directory:** `workspace/astro`
-- **Build command:** `npm run build`
-- **Output directory:** `dist`
+Vercel: directorio raíz `workspace/astro`, compilación de Astro, salida `dist`. El flujo `.github/workflows/daily-update.yml` se ejecuta diariamente y permite ejecución manual. No almacenar claves ni credenciales en el repositorio.
 
-## 💡 License
-
-This project is open-source and intended for educational, nonprofit, and science communication purposes.
-
----
-
-Built by AI and science enthusiasts. Visit: https://curioscience.vercel.app
+Proyecto de divulgación y educación científica. Las publicaciones enlazadas pertenecen a sus titulares y conservan sus respectivas licencias.

@@ -8,6 +8,9 @@
 // - RETRY_IF_IDENTICAL: '1' para reintentar si title_es === title (por defecto '0').
 
 import fs from "fs/promises";
+import { languageHint, invalidTranslation, normalizedText } from "./catalog-language.mjs";
+const fetchSafe = (url, opts={}) => fetch(url,{...opts,signal:AbortSignal.timeout(15000)});
+let freeQuotaExhausted=false;
 
 const FINAL_JSON   = process.env.FINAL_JSON || "workspace/astro/public/articles.json";
 const SLEEP_MS     = Number(process.env.DEEPL_SLEEP_MS || process.env.SLEEP_MS || 1200);
@@ -49,7 +52,7 @@ async function deeplTranslate(text, sourceLang){
   });
   if (sourceLang) body.set("source_lang", sourceLang);
   try{
-    const res = await fetch(`${DEEPL_ENDPOINT}/v2/translate`, {
+    const res = await fetchSafe(`${DEEPL_ENDPOINT}/v2/translate`, {
       method:"POST",
       headers:{ "Content-Type":"application/x-www-form-urlencoded" },
       body
@@ -71,7 +74,7 @@ async function libreTranslate(text, source="en", target="es"){
   const body = { q:text, source, target, format:"text" };
   if (LIBRE_API_KEY) body.api_key = LIBRE_API_KEY;
   try{
-    const res = await fetch(`${LIBRE_URL}/translate`, {
+    const res = await fetchSafe(`${LIBRE_URL}/translate`, {
       method:"POST",
       headers:{ "Content-Type":"application/json" },
       body: JSON.stringify(body)
@@ -86,9 +89,12 @@ async function libreTranslate(text, source="en", target="es"){
 async function myMemoryENES(text){
   try{
     const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|es`;
-    const res = await fetch(url, { headers:{ "User-Agent":"curioscience-bot/1.0" } });
+    const res = await fetchSafe(url, { headers:{ "User-Agent":"curioscience-bot/1.0" } });
+    if (res.status===429) freeQuotaExhausted=true;
     if (!res.ok) return null;
     const data = await res.json();
+    if (data?.quotaFinished || Number(data?.responseStatus)===429) freeQuotaExhausted=true;
+    if (Number(data?.responseStatus)!==200 || data?.quotaFinished) return null;
     const t = data?.responseData?.translatedText;
     return t && typeof t === "string" ? t : null;
   }catch{ return null; }
@@ -98,8 +104,8 @@ async function myMemoryENES(text){
 function needsTitle(it){
   const t = norm(it.title), te = norm(it.title_es);
   if (!t) return false;
-  if (!te) return true; // falta
-  if (te === t) return RETRY_IF_IDENTICAL && looksEnglishSource(it.source); // ⬅️ controlable
+  if (!te || invalidTranslation(te)) return languageHint(t,it.source) === "en";
+  if (te === t) return RETRY_IF_IDENTICAL && languageHint(t,it.source) === "en"; // ⬅️ controlable
   return false;
 }
 
@@ -123,12 +129,12 @@ function needsTitle(it){
   let changed=0, attempted=0, limited=false, forbidden=false, fbLibre=0, fbMemory=0, rateStatus=0;
 
   for (const i of pendingIdx){
-    if (attempted>=MAX_TITLES) break;
+    if (attempted>=MAX_TITLES || freeQuotaExhausted) break;
     const it = arr[i];
     const title = norm(it.title);
     if (!title) continue;
 
-    const enSource = looksEnglishSource(it.source);
+    const enSource = languageHint(title,it.source) === 'en';
     let translated = null;
 
     if ( DISABLE_DEEPL ){
@@ -171,7 +177,7 @@ function needsTitle(it){
       }
     }
 
-    if (translated && norm(translated) !== title){
+    if (translated && normalizedText(translated) !== normalizedText(title) && !invalidTranslation(translated) && languageHint(translated,'') !== 'en' && translated.length >= title.length*0.3 && translated.length <= title.length*3){
       it.title_es = translated;
       changed++;
     }

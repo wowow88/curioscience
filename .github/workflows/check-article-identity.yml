@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: node --test tests/article-identity.test.mjs
+      - run: node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs
       - run: python -m unittest discover -s tests -p test_article_identity.py
       - run: |
           set -euo pipefail
@@ -29,4 +29,5 @@ jobs:
           cp workspace/astro/public/articles.json "$tmp"
           FINAL_JSON="$tmp" node scripts/merge-articles.js
           FINAL_JSON="$tmp" node scripts/validate-articles.mjs
+          node scripts/audit-catalog.mjs "$tmp"
           rm "$tmp"
