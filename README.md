@@ -8,7 +8,7 @@ CurioScience recopila publicaciones de revistas científicas, repositorios y org
 
 ## Cómo funciona
 
-1. `workspace/data_pipeline.py` y `scripts/fetch-articles.js` recopilan los registros de las fuentes.
+1. `workspace/data_pipeline.py` y `scripts/fetch-articles.js` recopilan los registros de las fuentes; `scripts/fetch-research-articles.mjs` consulta 18 revistas en Crossref con DOI y fecha verificados. [Listado y límites](docs/research-sources-2026-12-15.md).
 2. `scripts/merge-articles.js` combina ambos resultados con el histórico sin eliminar artículos válidos.
 3. `scripts/backfill-publication-dates.mjs` intenta recuperar fechas ausentes de NASA APOD o SciPost por lotes, contrastando título, identidad y fuente.
 4. `scripts/ensure-title-es.mjs` completa traducciones pendientes con proveedores configurados. DeepL está desactivado por defecto en el flujo diario; las traducciones gratuitas dependen de disponibilidad y cuota.
@@ -34,7 +34,7 @@ npm ci
 npm --prefix workspace/astro ci
 npm --prefix workspace/astro run dev
 npm --prefix workspace/astro run build
-node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs
+node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs tests/research-sources.test.mjs
 python -m unittest discover -s tests -p test_article_identity.py
 node scripts/validate-articles.mjs
 node scripts/audit-catalog.mjs workspace/astro/public/articles.json

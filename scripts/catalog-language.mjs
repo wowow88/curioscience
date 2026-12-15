@@ -1,5 +1,5 @@
 // Heurística conservadora: no equivale a una revisión lingüística humana.
-const englishSources = /^(?:arxiv|pubmed|nature(?: news)?|science\.org|scientific american|new scientist|science news(?: explores)?|sci\.news|sciencedaily.*|phys\.org.*|plos one|nasa.*|esa.*|scipost.*|undark.*|cern.*|quanta.*|mit news|pnas|iss position|spacex launches)$/i;
+const englishSources = /^(?:arxiv|pubmed|nature(?: .*)?|science\.org|science advances|scientific reports|physical review letters|journal of the american chemical society|environmental science & technology|current biology|scientific american|new scientist|science news(?: explores)?|sci\.news|sciencedaily.*|phys\.org.*|plos .*|nasa.*|esa.*|scipost.*|undark.*|cern.*|quanta.*|mit news|pnas|iss position|spacex launches)$/i;
 export const normalizedText = s => String(s || '').normalize('NFKC').replace(/\s+/g,' ').trim().toLowerCase();
 export function languageHint(title, source) {
   const tokens = normalizedText(title).match(/[\p{L}]+/gu) || [];

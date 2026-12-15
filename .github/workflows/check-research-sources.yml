@@ -1,0 +1,23 @@
+name: Check research sources
+on:
+  pull_request:
+    paths:
+      - 'scripts/research-sources.mjs'
+      - 'scripts/fetch-research-articles.mjs'
+      - 'tests/research-sources.test.mjs'
+      - '.github/workflows/check-research-sources.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-source-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test tests/research-sources.test.mjs
+      - name: Consulta de solo lectura a las nuevas revistas
+        run: node scripts/fetch-research-articles.mjs --verify

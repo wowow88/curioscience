@@ -24,3 +24,10 @@ test('NASA exige título único e imagen coincidente; rotación acotada',()=>{
  assert.equal(pageMatchesImage(a,'<img src="image/star.jpg">',url),true);assert.equal(pageMatchesImage(a,'<img src="image/other.jpg">',url),false);
  assert.equal(selectPending([a,{...a,date:'2025-01-01'}],10,'2025-01-01').length,1);
 });
+
+test('las revistas incorporadas reconocen títulos ingleses breves sin alterar los ya traducidos',()=>{
+ for(const source of ['Nature Physics','PLOS Biology','Science Advances','Scientific Reports','Physical Review Letters','Journal of the American Chemical Society','Environmental Science & Technology','Current Biology']) {
+  assert.equal(pendingTranslation({title:'Quantum coherence',title_es:'Quantum coherence',source}),true);
+  assert.equal(pendingTranslation({title:'Quantum coherence',title_es:'Coherencia cuántica',source}),false);
+ }
+});

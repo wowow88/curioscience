@@ -107,7 +107,7 @@ jobs:
 
       - name: Validar identidad y fusión antes de ingerir
         run: |
-          node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs
+          node --test tests/article-identity.test.mjs tests/catalog-quality.test.mjs tests/research-sources.test.mjs
           python -m unittest discover -s tests -p test_article_identity.py
 
       # ---------- Pipeline ----------
@@ -157,6 +157,9 @@ jobs:
             echo "❌ No se encontró fetch-articles.js"
           exit 1
           fi
+
+      - name: Incorporar publicaciones de revistas científicas (Crossref)
+        run: timeout 4m node scripts/fetch-research-articles.mjs
 
       - name: 🟦 Run merge-articles.js → articles.json
         run: |
