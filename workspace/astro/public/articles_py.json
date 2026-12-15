@@ -1,5 +1,68 @@
 [
   {
+    "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+    "title_es": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+    "url": "https://www.nature.com/articles/d41586-026-04088-7",
+    "date": "2026-12-15",
+    "source": "Nature"
+  },
+  {
+    "title": "Dr Valentin Fuster receives the EAS Anitschkow Prize 2027 for his contributions to atherosclerosis research",
+    "title_es": "Dr Valentin Fuster receives the EAS Anitschkow Prize 2027 for his contributions to atherosclerosis research",
+    "url": "https://www.cnic.es/es/node/269035",
+    "date": "2026-12-15",
+    "source": "CNIC"
+  },
+  {
+    "title": "<a href=\"https://www.iac.es/es/divulgacion/noticias/variabilidad-superorbital-del-agujero-negro-transitorio-de-rayos-x-a0620-00-en-quiescencia\" hreflang=\"es\">Variabilidad superorbital del agujero negro transitorio de rayos X A0620–00 en quiescencia</a>",
+    "title_es": "<a href=\"https://www.iac.es/es/divulgacion/noticias/variabilidad-superorbital-del-agujero-negro-transitorio-de-rayos-x-a0620-00-en-quiescencia\" hreflang=\"es\">Variabilidad superorbital del agujero negro transitorio de rayos X A0620–00 en quiescencia</a>",
+    "url": "https://www.iac.es/es/divulgacion/noticias/variabilidad-superorbital-del-agujero-negro-transitorio-de-rayos-x-a0620-00-en-quiescencia",
+    "date": "2026-12-15",
+    "source": "IAC"
+  },
+  {
+    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+    "title_es": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+    "date": "2026-12-15",
+    "source": "NASA (Top News)"
+  },
+  {
+    "title": "Struggling to learn? You’re probably doing it right",
+    "title_es": "Struggling to learn? You’re probably doing it right",
+    "url": "https://www.sciencenews.org/article/learning-skills-effort-work-tech",
+    "date": "2026-12-15",
+    "source": "Science News"
+  },
+  {
+    "title": "A newfound compound may fight a deadly brain-eating amoeba",
+    "title_es": "A newfound compound may fight a deadly brain-eating amoeba",
+    "url": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+    "date": "2026-12-15",
+    "source": "Science News Explores"
+  },
+  {
+    "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+    "title_es": "A scorpion the size of a coffee table roamed Earth before trees existed",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+    "date": "2026-12-15",
+    "source": "ScienceDaily (Top)"
+  },
+  {
+    "title": "Exploring the impact of antisemitism on faculty at North American universities",
+    "title_es": "Exploring the impact of antisemitism on faculty at North American universities",
+    "url": "https://phys.org/news/2026-12-exploring-impact-antisemitism-faculty-north.html",
+    "date": "2026-12-15",
+    "source": "Phys.org (Latest)"
+  },
+  {
+    "title": "Comprehensive evaluation of the response to alkaline stress at germination and seedling stages in barley (<i>Hordeum vulgare</i> L.)",
+    "title_es": "Comprehensive evaluation of the response to alkaline stress at germination and seedling stages in barley (<i>Hordeum vulgare</i> L.)",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364621",
+    "date": "2026-12-15",
+    "source": "PLOS ONE"
+  },
+  {
     "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
     "title_es": "Influencia de la fragilidad y las características del traumatismo en la mortalidad hospitalaria y el momento del fallecimiento en adultos mayores con traumatismos",
     "url": "https://doi.org/10.1371/journal.pone.0364600",
@@ -59,6 +122,13 @@
     "url": "https://phys.org/news/2026-12-plain-sight-effective-octopus-camouflage.html",
     "date": "2026-12-14",
     "source": "Phys.org (Latest)"
+  },
+  {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "title_es": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "url": "http://arxiv.org/abs/2612.22959v1",
+    "date": "2026-12-14",
+    "source": "arXiv"
   },
   {
     "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -261,7 +331,16 @@
     "title_es": "El talento científico más joven del CNIO, ¡de premio!",
     "url": "https://www.cnio.es/noticias/galerias-es/una-noche-para-vivir-la-investigacion-del-cancer-en-el-cnio-2/",
     "date": "2026-12-09",
-    "source": "CNIO"
+    "source": "CNIO",
+    "title_conflicts": [
+      {
+        "title": "¡Mira! Así ven el cáncer los microscopios del CNIO",
+        "title_es": "¡Mira! Así ven el cáncer los microscopios del CNIO",
+        "url": "https://www.cnio.es/noticias/galerias-es/una-noche-para-vivir-la-investigacion-del-cancer-en-el-cnio-2/",
+        "date": "2026-12-15",
+        "source": "CNIO"
+      }
+    ]
   },
   {
     "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
@@ -3671,13 +3750,6 @@
     "url": "https://www.sciencedaily.com/releases/2026/09/260930225503.htm",
     "date": "2026-10-01",
     "source": "ScienceDaily (Top)"
-  },
-  {
-    "title": "A medical mystery unfolds in middle America",
-    "title_es": "A medical mystery unfolds in middle America",
-    "url": "https://spj.science.org/doi/abs/10.1126/science.ael1175",
-    "date": "2026-10-01",
-    "source": "Science.org"
   },
   {
     "title": "The super El Niño is cooking coral reefs — can lullabies and probiotics save them?",
@@ -16404,5 +16476,12 @@
     "url": "https://home.web.cern.ch/news/press-release/cern/private-donors-pledge-860-million-euros-cerns-future-circular-collider",
     "date": "2025-12-16",
     "source": "CERN Press"
+  },
+  {
+    "title": "Saltar al contenido principal",
+    "title_es": "Saltar al contenido principal",
+    "url": "https://www.isciii.es/actualidad",
+    "date": "",
+    "source": "ISCIII"
   }
 ]
