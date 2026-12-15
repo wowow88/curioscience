@@ -4,7 +4,7 @@
 
 import json, os, time
 from datetime import datetime
-from urllib.parse import urlsplit, urlunsplit
+from article_identity import norm_url, publication_key, merge_record
 
 import feedparser
 from bs4 import BeautifulSoup
@@ -56,17 +56,6 @@ def backup_previous_version():
         ts = datetime.now().strftime("%Y%m%d_%H%M%S")
         with open(FINAL_PATH, "rb") as src, open(os.path.join(BACKUP_DIR, f"articles_py_{ts}.json"), "wb") as dst:
             dst.write(src.read())
-
-
-def norm_url(u: str) -> str:
-    if not u: return ""
-    s = str(u).strip()
-    try:
-        parts = urlsplit(s)
-        clean = parts._replace(query="", fragment="", netloc=parts.netloc.lower(), scheme=(parts.scheme or "https").lower())
-        return urlunsplit(clean)
-    except Exception:
-        return s.split("#")[0].split("?")[0].strip().lower()
 
 
 def clean_text(html: str) -> str:
@@ -137,7 +126,7 @@ def fetch_one_html(name: str, url: str):
             if len(title) >= 10:
                 href = a['href']
                 abs_url = requests.compat.urljoin(url, href)
-                return make_article(title, abs_url, "", name, title)
+                return make_article(title, abs_url, "", name)
     except Exception as e:
         print(f"[{name}] HTML fallback error: {e}")
     return None
@@ -198,8 +187,8 @@ def main():
 
     # 1) arXiv (1)
     art = fetch_one_arxiv()
-    if art and art["url"] and art["url"] not in seen:
-        picked.append(art); seen.add(art["url"]) ; print("[arXiv] tomado 1")
+    if art and art["url"] and publication_key(art["url"]) not in seen:
+        picked.append(art); seen.add(publication_key(art["url"])) ; print("[arXiv] tomado 1")
     else:
         print("[arXiv] ninguno")
 
@@ -209,7 +198,7 @@ def main():
             continue
         art = fetch_one(name, url)
         if art and art["url"]:
-            key = norm_url(art["url"]) or art["url"]
+            key = publication_key(art["url"])
             if key in seen:
                 print(f"[{name}] duplicado, salto")
                 continue
@@ -226,13 +215,17 @@ def main():
         except Exception:
             existing = []
 
-    by_url = { norm_url(a.get("url","")): a for a in existing if a.get("url") }
+    by_url = {}
+    for a in existing:
+        k = publication_key(a.get("url", ""))
+        if not k: raise ValueError(f"URL histórica inválida/ambigua: {a.get('title')}")
+        by_url[k] = merge_record(by_url.get(k, {}), a)
     for a in picked:
-        k = norm_url(a.get("url",""))
+        k = publication_key(a.get("url",""))
         if not k: continue
         prev = by_url.get(k, {})
         # No pisamos con vacíos
-        merged = { **prev, **{k2: v for k2, v in a.items() if isinstance(v, str) and v.strip() != ""} }
+        merged = merge_record(prev, a)
         by_url[k] = merged
 
     out = list(by_url.values())

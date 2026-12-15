@@ -1,0 +1,366 @@
+{
+  "audited_on": "2026-12-15",
+  "source_commits": {
+    "futurocientifico": "7c479070340927961ef86175ccf72555891cf76e",
+    "curioscience": "714e1355fc719ac183bdca4f0e7a401ea6677819",
+    "previous_futurocientifico": "d980543d1fc48993d234efbf5ecfce1c7d551109"
+  },
+  "method": "Auditoría del catálogo actual completo en ambos repositorios, y 15 revisiones recientes del origen JS (29-nov a 14-dic). El DOI y fecha de cada recuperación se contrastaron con el registro bibliográfico o evidencia enlazada. No certifica la equivalencia semántica de todas las traducciones ni el historial completo de Git.",
+  "before": {
+    "fc": 9566,
+    "curio": 9568,
+    "curio_py": 2343,
+    "curio_js": 18
+  },
+  "archived_records": {
+    "fc": {
+      "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
+      "url": "https://journals.plos.org/plosone/article",
+      "source": "PLOS ONE",
+      "published": "2025-08-15T00:00:00.000Z",
+      "date": "2025-08-15",
+      "category": "noticia",
+      "tags": [
+        "tasas",
+        "parto",
+        "mujeres"
+      ],
+      "source_urls": [
+        "https://journals.plos.org/plosone/article"
+      ]
+    },
+    "fc_previous": {
+      "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+      "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
+      "url": "https://journals.plos.org/plosone/article",
+      "source": "PLOS ONE",
+      "published": "2025-08-15T00:00:00.000Z",
+      "date": "2025-08-15",
+      "category": "noticia",
+      "tags": [
+        "tasas",
+        "parto",
+        "mujeres"
+      ],
+      "source_urls": [
+        "https://journals.plos.org/plosone/article"
+      ]
+    },
+    "curio": {
+      "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
+      "url": "https://journals.plos.org/plosone/article",
+      "date": "2025-08-15",
+      "source": "PLOS ONE",
+      "published": "2025-08-15T00:00:00.000Z"
+    },
+    "curio_py": {
+      "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "title_es": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "url": "https://journals.plos.org/plosone/article",
+      "date": "2026-12-14",
+      "source": "PLOS ONE"
+    },
+    "curio_js": {
+      "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "title_es": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "url": "https://journals.plos.org/plosone/article",
+      "published": "2026-12-14T14:00:00.000Z",
+      "date": "2026-12-14",
+      "source": "PLOS ONE"
+    }
+  },
+  "historical_candidates": [
+    {
+      "commit": "e455738ff188d4f7481d8dd086895a8ef5c0e04b",
+      "record": {
+        "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+        "title_es": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-11T14:00:00.000Z",
+        "date": "2026-12-11",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "6ccf432b16dc0c3880dfbd3f3a3b89ac816a01d8",
+      "record": {
+        "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+        "title_es": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-11T14:00:00.000Z",
+        "date": "2026-12-11",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "714e1355fc719ac183bdca4f0e7a401ea6677819",
+      "record": {
+        "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+        "title_es": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-14T14:00:00.000Z",
+        "date": "2026-12-14",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "c7bcb13e6dedde4810c94890fd6b4bdfd8f5936e",
+      "record": {
+        "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+        "title_es": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-11T14:00:00.000Z",
+        "date": "2026-12-11",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "57a25123084a5c89a85bcb908a7ca335fe116b77",
+      "record": {
+        "title": "Correction: Predicting long-term functional anti-VEGF treatment outcomes in neovascular AMD in a real-world setting",
+        "title_es": "Correction: Predicting long-term functional anti-VEGF treatment outcomes in neovascular AMD in a real-world setting",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-02T14:00:00.000Z",
+        "date": "2026-12-02",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "7d22b7846bf9c5f54860560ca93ef153de7e62b9",
+      "record": {
+        "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+        "title_es": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-04T14:00:00.000Z",
+        "date": "2026-12-04",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "01f26264cc000474ca80057f5c1d5b028631d0e8",
+      "record": {
+        "title": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+        "title_es": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-11-25T14:00:00.000Z",
+        "date": "2026-11-25",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "53df5f22427e6d462c43ed3086e3b6ef39d1eee7",
+      "record": {
+        "title": "Provincial, cantonal, gender, and professional differences in private medical consultation fees in ecuador: Insights from the 2024 National survey of medical fees",
+        "title_es": "Provincial, cantonal, gender, and professional differences in private medical consultation fees in ecuador: Insights from the 2024 National survey of medical fees",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-03T14:00:00.000Z",
+        "date": "2026-12-03",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "743f563b9c79ecf22396a9a0b77386a6078aec88",
+      "record": {
+        "title": "Optimization of Cr (VI) removal using cow horn/pumice bio-composite: Kinetic, isotherm, and thermodynamic investigation",
+        "title_es": "Optimization of Cr (VI) removal using cow horn/pumice bio-composite: Kinetic, isotherm, and thermodynamic investigation",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-10T14:00:00.000Z",
+        "date": "2026-12-10",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "a70bb363302ed0b2a7a430ab210bc560d1d55ff5",
+      "record": {
+        "title": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+        "title_es": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-11-25T14:00:00.000Z",
+        "date": "2026-11-25",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "4aa7c585fc456e3faba90e03e20e108933c02183",
+      "record": {
+        "title": "Correction: Colony defence in bumblebees ( Bombus terrestris )",
+        "title_es": "Correction: Colony defence in bumblebees ( Bombus terrestris )",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-01T14:00:00.000Z",
+        "date": "2026-12-01",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "262970d1c18166155b0ed7ced77b2a77660e97c7",
+      "record": {
+        "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+        "title_es": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-04T14:00:00.000Z",
+        "date": "2026-12-04",
+        "source": "PLOS ONE"
+      }
+    },
+    {
+      "commit": "d51e3e2a86a4bc481b94500dc79e142d54d508b9",
+      "record": {
+        "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+        "title_es": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+        "url": "https://journals.plos.org/plosone/article",
+        "published": "2026-12-04T14:00:00.000Z",
+        "date": "2026-12-04",
+        "source": "PLOS ONE"
+      }
+    }
+  ],
+  "recovered": [
+    {
+      "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
+      "title_es": "Influencia de la fragilidad y las características del traumatismo en la mortalidad hospitalaria y el momento del fallecimiento en adultos mayores con traumatismos",
+      "url": "https://doi.org/10.1371/journal.pone.0364600",
+      "doi": "10.1371/journal.pone.0364600",
+      "source": "PLOS ONE",
+      "published": "2026-12-14T00:00:00.000Z",
+      "date": "2026-12-14",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364600"
+      ],
+      "evidence": "https://muckrack.com/media-outlet/journalsplosone",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Effects of hole inclination and thermal treatment on mechanical behavior and acoustic emission instability responses of dolostone",
+      "title_es": "Efectos de la inclinación de las perforaciones y del tratamiento térmico sobre el comportamiento mecánico y las respuestas de inestabilidad de emisión acústica de la dolomía",
+      "url": "https://doi.org/10.1371/journal.pone.0364541",
+      "doi": "10.1371/journal.pone.0364541",
+      "source": "PLOS ONE",
+      "published": "2026-12-11T00:00:00.000Z",
+      "date": "2026-12-11",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364541"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43171421/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Optimization of Cr (VI) removal using cow horn/pumice bio-composite: Kinetic, isotherm, and thermodynamic investigation",
+      "title_es": "Optimización de la eliminación de Cr(VI) mediante un biocompuesto de cuerno bovino y piedra pómez: estudio cinético, de isotermas y termodinámico",
+      "url": "https://doi.org/10.1371/journal.pone.0364595",
+      "doi": "10.1371/journal.pone.0364595",
+      "source": "PLOS ONE",
+      "published": "2026-12-10T00:00:00.000Z",
+      "date": "2026-12-10",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364595"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43165578/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+      "title_es": "Depresión y factores asociados en cuidadores de niños y adolescentes con trastornos mentales y del neurodesarrollo en África: revisión sistemática y metaanálisis",
+      "url": "https://doi.org/10.1371/journal.pone.0364373",
+      "doi": "10.1371/journal.pone.0364373",
+      "source": "PLOS ONE",
+      "published": "2026-12-04T00:00:00.000Z",
+      "date": "2026-12-04",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364373"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43138384/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Provincial, cantonal, gender, and professional differences in private medical consultation fees in ecuador: Insights from the 2024 National survey of medical fees",
+      "title_es": "Diferencias provinciales, cantonales, de género y profesionales en las tarifas de consulta médica privada en Ecuador: resultados de la encuesta nacional de tarifas médicas de 2024",
+      "url": "https://doi.org/10.1371/journal.pone.0364284",
+      "doi": "10.1371/journal.pone.0364284",
+      "source": "PLOS ONE",
+      "published": "2026-12-03T00:00:00.000Z",
+      "date": "2026-12-03",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364284"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43131334/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Correction: Predicting long-term functional anti-VEGF treatment outcomes in neovascular AMD in a real-world setting",
+      "title_es": "Corrección: Predicción de los resultados funcionales a largo plazo del tratamiento anti-VEGF de la DMAE neovascular en un entorno de práctica clínica real",
+      "url": "https://doi.org/10.1371/journal.pone.0364157",
+      "doi": "10.1371/journal.pone.0364157",
+      "source": "PLOS ONE",
+      "published": "2026-12-02T00:00:00.000Z",
+      "date": "2026-12-02",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364157"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43123889/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Correction: Colony defence in bumblebees ( Bombus terrestris )",
+      "title_es": "Corrección: Defensa de la colonia en abejorros (Bombus terrestris)",
+      "url": "https://doi.org/10.1371/journal.pone.0364115",
+      "doi": "10.1371/journal.pone.0364115",
+      "source": "PLOS ONE",
+      "published": "2026-12-01T00:00:00.000Z",
+      "date": "2026-12-01",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364115"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43118131/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+      "title_es": "Percepciones del profesorado universitario sobre la elaboración de informes ESG: el caso de las universidades vietnamitas",
+      "url": "https://doi.org/10.1371/journal.pone.0363891",
+      "doi": "10.1371/journal.pone.0363891",
+      "source": "PLOS ONE",
+      "published": "2026-11-25T00:00:00.000Z",
+      "date": "2026-11-25",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363891"
+      ],
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/43084525/",
+      "translation": "nueva traducción fiel al título original"
+    },
+    {
+      "title": "Rates of childbirth in female cancer survivors: A population-based study in Taiwan",
+      "title_es": "Tasas de parto en mujeres sobrevivientes de cáncer: un estudio poblacional en Taiwán",
+      "url": "https://doi.org/10.1371/journal.pone.0358466",
+      "doi": "10.1371/journal.pone.0358466",
+      "source": "PLOS ONE",
+      "published": "2026-09-11T00:00:00.000Z",
+      "date": "2026-09-11",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0358466"
+      ],
+      "evidence": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0358466&type=printable#page=4",
+      "translation": "conservada del registro histórico"
+    }
+  ],
+  "after": {
+    "fc": 9574,
+    "curio": 9576,
+    "curio_py": 2343,
+    "curio_js": 18
+  },
+  "unchanged_records": {
+    "fc": 9565,
+    "curio": 9567,
+    "curio_py": 2342,
+    "curio_js": 17
+  },
+  "notes": [
+    "Los URL sin ID de PLOS ONE no se publican de nuevo; todos sus registros originales se conservan aquí.",
+    "El perfil de Newton y la portada SciPost identificados como URL genéricas se conservan: no se comprobó una mezcla equivalente.",
+    "Los 2 registros extra de CurioScience coinciden con alias de ESA y DOI Science ya consolidados en FuturoCientífico.",
+    "Los pares title_es idénticos al original son candidatos de revisión, no errores demostrados: 5529 en FuturoCientífico; 6613 en CurioScience.",
+    "No se reescribieron ni eliminaron otros registros del catálogo. La auditoría histórica de fuentes anteriores al 29-nov requiere una fase posterior."
+  ]
+}
