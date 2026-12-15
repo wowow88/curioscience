@@ -81,11 +81,15 @@
   },
   {
     "title": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
-    "title_es": "Impact of frailty and trauma-related characteristics on in-hospital mortality and timing of death among older adults with trauma",
-    "url": "https://journals.plos.org/plosone/article",
-    "published": "2026-12-14T14:00:00.000Z",
+    "title_es": "Influencia de la fragilidad y las características del traumatismo en la mortalidad hospitalaria y el momento del fallecimiento en adultos mayores con traumatismos",
+    "url": "https://doi.org/10.1371/journal.pone.0364600",
+    "doi": "10.1371/journal.pone.0364600",
+    "source": "PLOS ONE",
+    "published": "2026-12-14T00:00:00.000Z",
     "date": "2026-12-14",
-    "source": "PLOS ONE"
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364600"
+    ]
   },
   {
     "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",

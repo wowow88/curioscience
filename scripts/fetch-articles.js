@@ -2,6 +2,7 @@
 // Recorre SOURCES (RSS/API/HTML), toma 1 artículo por fuente, opcionalmente traduce título.
 
 import fs from "fs";
+import { normalizeUrl, publicationKey } from "./article-identity.mjs";
 import path from "path";
 import RSSParser from "rss-parser";
 import { franc } from "franc";
@@ -94,18 +95,7 @@ const parser = new RSSParser({ timeout: 10000, headers: { "user-agent": USER_AGE
 function ensureDirFor(filePath) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
 }
-function normUrl(u = "") {
-  const s = String(u || "").trim();
-  if (!s) return "";
-  try {
-    const url = new URL(s);
-    url.hash = "";
-    url.search = "";
-    return url.toString().toLowerCase();
-  } catch {
-    return s.toLowerCase();
-  }
-}
+function normUrl(u = "") { return normalizeUrl(u); }
 function stripTags(html = "") {
   return String(html).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
@@ -194,8 +184,8 @@ async function fetchAll() {
       articles = await fetchRSS(src.url, src.name);
     }
     for (const art of articles) {
-      if (!art.url) continue;
-      const key = normUrl(art.url);
+      if (!art.url) { console.warn(`[${src.name}] URL ambigua o inválida: ${art.title}`); continue; }
+      const key = publicationKey(art.url);
       if (seen.has(key)) continue;
       picked.push(art);
       seen.add(key);

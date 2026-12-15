@@ -1,6 +1,6 @@
 // scripts/merge-articles.js
 // - Fusiona histórico + PY + JS SIN perder traducciones previas.
-// - Deduplica por URL normalizada (sin hash ni query).
+// - Deduplica por DOI/URL; conserva parámetros funcionales.
 // - NO pisa campos con vacíos: si llega "" no borra previos.
 // - NO crea ni publica `content_es`.
 // - NO copia `title` -> `title_es` (solo mantiene el real).
@@ -8,6 +8,7 @@
 // - Orden final por fecha descendente.
 
 import fs from "fs";
+import { normalizeUrl, publicationKey, normalizedTitle, addConflict, isAmbiguousPublicationUrl } from "./article-identity.mjs";
 
 const PY_PATH    = process.env.PY_JSON    || "workspace/astro/public/articles_py.json";
 const JS_PATH    = process.env.JS_JSON    || "workspace/astro/public/articles_js.json";
@@ -25,18 +26,7 @@ function isNonEmpty(v) {
   return typeof v === "string" ? v.trim() !== "" : v != null;
 }
 
-function normUrl(u = "") {
-  const s = String(u).trim();
-  if (!s) return "";
-  try {
-    const url = new URL(s);
-    url.hash = "";
-    url.search = "";
-    return url.toString().toLowerCase();
-  } catch {
-    return s.toLowerCase();
-  }
-}
+function normUrl(u = "") { return normalizeUrl(u); }
 
 function toISO(d) {
   const t = d ? Date.parse(d) : NaN;
@@ -67,12 +57,18 @@ function pickTitleEs(prevEs, incEs, incTitle) {
   if (!isNonEmpty(incEs)) return prevEs;
   const incEsNorm = String(incEs).trim();
   const incTitleNorm = String(incTitle || "").trim();
+  if (normalizedTitle(prevEs) && normalizedTitle(prevEs) !== normalizedTitle(incTitle)) return prevEs;
   if (incEsNorm === incTitleNorm) return prevEs; // "placebo": mantenemos el previo
   return incEs;
 }
 
 function mergeRecords(prev, inc) {
-  // Clave común ya es la URL normalizada
+  // Nunca reutilizar una traducción si el título original no coincide.
+  if (normalizedTitle(prev.title) !== normalizedTitle(inc.title)) {
+    console.warn(`::warning::Conflicto de identidad: ${prev.url} | ${prev.title} / ${inc.title}`);
+    return addConflict(prev, inc);
+  }
+  // Clave común por DOI o URL normalizada
   const base = { ...prev, ...inc };
 
   // Fecha de publicación: prioridad histórico
@@ -88,11 +84,13 @@ function mergeRecords(prev, inc) {
 
   const merged = {
     ...base,
-    url: normUrl(base.url || prev.url || inc.url || ""),
+    url: normUrl(prev.url || inc.url || ""),
+    ...(prev.url !== inc.url ? { source_urls: [...new Set([prev.url, ...(prev.source_urls || []), inc.url, ...(inc.source_urls || [])].filter(Boolean))] } : {}),
     title,
     title_es, // ya hidratado si existía antes
     summary,
     source,
+    ...((prev.title_conflicts || inc.title_conflicts) ? { title_conflicts: [...new Map([...(prev.title_conflicts || []), ...(inc.title_conflicts || [])].map(x => [JSON.stringify(x), x])).values()] } : {}),
     published,
     date: toDateShort(published) || base.date || "",
   };
@@ -112,14 +110,17 @@ function mergeAll(...lists) {
     const clean = { ...item };
     if ("content_es" in clean) delete clean.content_es;
 
-    const key = normUrl(clean?.url || clean?.link || "");
-    if (!key) continue;
+    const rawUrl = clean?.url || clean?.link || "";
+    if (isAmbiguousPublicationUrl(rawUrl)) throw new Error(`URL de publicación ambigua: ${clean.title}`);
+    const url = normUrl(rawUrl);
+    const key = publicationKey(url);
+    if (!key) { console.warn(`URL inválida: ${clean.title}`); continue; }
 
     if (!out.has(key)) {
       const published = publishedOf(clean) || clean.published || clean.date || "";
       out.set(key, {
         ...clean,
-        url: key,
+        url,
         published,
         date: toDateShort(published) || clean.date || "",
       });

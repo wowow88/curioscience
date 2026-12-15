@@ -105,6 +105,11 @@ jobs:
           fi
 
 
+      - name: Validar identidad y fusión antes de ingerir
+        run: |
+          node --test tests/article-identity.test.mjs
+          python -m unittest discover -s tests -p test_article_identity.py
+
       # ---------- Pipeline ----------
       - name: 🐍 Run data_pipeline.py → articles_py.json (timeout 8m)
         env:
@@ -199,6 +204,9 @@ jobs:
           tmp="$(mktemp)"
           jq 'map(del(.content_es))' "$FINAL_JSON" > "$tmp" && mv "$tmp" "$FINAL_JSON"
           echo "strip-content-es: OK"
+
+      - name: Validar identidades del catálogo final
+        run: node scripts/validate-articles.mjs
 
       # ---------- Comprobaciones / build opcional ----------
       - name: ✅ Quick check (existence + length)
