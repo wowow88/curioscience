@@ -1,5 +1,89 @@
 [
   {
+    "title": "World’s oldest saltwater crocodile fossil found in Taiwan",
+    "title_es": "World’s oldest saltwater crocodile fossil found in Taiwan",
+    "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/",
+    "published": "2026-12-16T00:01:00.000Z",
+    "date": "2026-12-16",
+    "source": "New Scientist"
+  },
+  {
+    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+    "title_es": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+    "date": "2026-12-16",
+    "source": "NASA (Top News)",
+    "published": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "title": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
+    "title_es": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
+    "url": "https://phys.org/news/2026-12-indigenous-knowledge-global-satellites-reveal.html",
+    "date": "2026-12-16",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "title": "Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis",
+    "title_es": "Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis",
+    "url": "https://doi.org/10.1038/s41467-026-80397-9",
+    "doi": "10.1038/s41467-026-80397-9",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "published": "2026-12-16T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80397-9",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-80397-9"
+    ]
+  },
+  {
+    "title": "Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells",
+    "title_es": "Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells",
+    "url": "https://doi.org/10.1038/s41467-026-80470-3",
+    "doi": "10.1038/s41467-026-80470-3",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "published": "2026-12-16T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80470-3",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-80470-3"
+    ]
+  },
+  {
+    "title": "Unveiling the power of gamified interactions on consumer citizenship behavior in low-carbon scenarios: a hybrid SEM-ANN approach",
+    "title_es": "Unveiling the power of gamified interactions on consumer citizenship behavior in low-carbon scenarios: a hybrid SEM-ANN approach",
+    "url": "https://doi.org/10.1038/s41598-026-43585-7",
+    "doi": "10.1038/s41598-026-43585-7",
+    "source": "Scientific Reports",
+    "date": "2026-12-16",
+    "published": "2026-12-16T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-43585-7",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-43585-7"
+    ]
+  },
+  {
+    "title": "Analysis of histone acetylation modification patterns and related immune microenvironment in abdominal aortic aneurysms",
+    "title_es": "Analysis of histone acetylation modification patterns and related immune microenvironment in abdominal aortic aneurysms",
+    "url": "https://doi.org/10.1038/s41598-026-65966-8",
+    "doi": "10.1038/s41598-026-65966-8",
+    "source": "Scientific Reports",
+    "date": "2026-12-16",
+    "published": "2026-12-16T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-65966-8",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-65966-8"
+    ]
+  },
+  {
+    "title": "110-Million-Year-Old Dinosaur Trackway along Texas River Reveals Meandering Walker",
+    "title_es": "110-Million-Year-Old Dinosaur Trackway along Texas River Reveals Meandering Walker",
+    "url": "https://www.sci.news/paleontology/lone-ranger-trackway-15266.html",
+    "published": "2026-12-15T22:36:45.000Z",
+    "date": "2026-12-15",
+    "source": "Sci.News"
+  },
+  {
     "title": "Cleaning up ships’ pollution caused even more warming than we thought",
     "title_es": "La limpieza de la contaminación de los barcos provocó aún más calentamiento del que pensábamos",
     "url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/",
@@ -386,6 +470,162 @@
     ]
   },
   {
+    "title": "ESA Member States make historic decision for Europe’s future in space exploration",
+    "title_es": "ESA Member States make historic decision for Europe’s future in space exploration",
+    "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+    "date": "2026-12-15",
+    "source": "ESA (Top News)",
+    "published": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "title": "The FDA has approved the first multicancer detection blood test",
+    "title_es": "The FDA has approved the first multicancer detection blood test",
+    "url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+    "date": "2026-12-15",
+    "source": "Science News",
+    "published": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "title": "White matter myelin shapes macroscale functional connectivity along the sensory–association axis",
+    "title_es": "White matter myelin shapes macroscale functional connectivity along the sensory–association axis",
+    "url": "https://doi.org/10.1371/journal.pbio.3004157",
+    "doi": "10.1371/journal.pbio.3004157",
+    "source": "PLOS Biology",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004157",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pbio.3004157"
+    ]
+  },
+  {
+    "title": "Correction: Ion dynamics underlying the seizure delay effect of low-frequency electrical stimulation",
+    "title_es": "Correction: Ion dynamics underlying the seizure delay effect of low-frequency electrical stimulation",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015008",
+    "doi": "10.1371/journal.pcbi.1015008",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015008",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1015008"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Invasive cervical cancer risks in prevalent and incident type-specific human papillomavirus-based cervical screening: A population-based cohort study in Sweden",
+    "title_es": "Invasive cervical cancer risks in prevalent and incident type-specific human papillomavirus-based cervical screening: A population-based cohort study in Sweden",
+    "url": "https://doi.org/10.1371/journal.pmed.1005312",
+    "doi": "10.1371/journal.pmed.1005312",
+    "source": "PLOS Medicine",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005312",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pmed.1005312"
+    ]
+  },
+  {
+    "title": "Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea",
+    "title_es": "Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea",
+    "url": "https://doi.org/10.1371/journal.pmed.1005316",
+    "doi": "10.1371/journal.pmed.1005316",
+    "source": "PLOS Medicine",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005316",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pmed.1005316"
+    ]
+  },
+  {
+    "title": "Cluster dynamics stay fast until tricriticality",
+    "title_es": "Cluster dynamics stay fast until tricriticality",
+    "url": "https://doi.org/10.1103/342k-k287",
+    "doi": "10.1103/342k-k287",
+    "source": "Physical Review Letters",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F342k-k287",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/342k-k287"
+    ]
+  },
+  {
+    "title": "Roughness-Controlled Tribocharging Governs Friction in Dry Glass Contacts",
+    "title_es": "Roughness-Controlled Tribocharging Governs Friction in Dry Glass Contacts",
+    "url": "https://doi.org/10.1103/9cl1-ztw6",
+    "doi": "10.1103/9cl1-ztw6",
+    "source": "Physical Review Letters",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F9cl1-ztw6",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/9cl1-ztw6"
+    ]
+  },
+  {
+    "title": "Photochemical Clock for Photocatalysis: Engineering Excited States of Photocatalysts to Dictate Energy vs. Electron Transfer",
+    "title_es": "Photochemical Clock for Photocatalysis: Engineering Excited States of Photocatalysts to Dictate Energy vs. Electron Transfer",
+    "url": "https://doi.org/10.1021/jacs.6c16938",
+    "doi": "10.1021/jacs.6c16938",
+    "source": "Journal of the American Chemical Society",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c16938",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16938/5494657/Photochemical-Clock-for-Photocatalysis-Engineering"
+    ]
+  },
+  {
+    "title": "Hydrocarbon Pool Catalysis Directs the Selective Catalytic Upcycling of Polyethylene to Propane",
+    "title_es": "Hydrocarbon Pool Catalysis Directs the Selective Catalytic Upcycling of Polyethylene to Propane",
+    "url": "https://doi.org/10.1021/jacs.6c17793",
+    "doi": "10.1021/jacs.6c17793",
+    "source": "Journal of the American Chemical Society",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c17793",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17793/5494402/Hydrocarbon-Pool-Catalysis-Directs-the-Selective"
+    ]
+  },
+  {
+    "title": "Semifield Larvicidal Efficacy and Preliminary Ecotoxicological Assessment of a Microencapsulated Curcumin Formulation under Sunlight",
+    "title_es": "Semifield Larvicidal Efficacy and Preliminary Ecotoxicological Assessment of a Microencapsulated Curcumin Formulation under Sunlight",
+    "url": "https://doi.org/10.1021/acs.est.6c08825",
+    "doi": "10.1021/acs.est.6c08825",
+    "source": "Environmental Science & Technology",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c08825",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c08825/5494068/Semifield-Larvicidal-Efficacy-and-Preliminary"
+    ]
+  },
+  {
+    "title": "Expanding the Molecular Coverage for Characterizing Atmospheric Organic Aerosols via Real-Time Polarity-Switching Extractive Electrospray Ionization Coupled to Orbitrap Mass Spectrometry",
+    "title_es": "Expanding the Molecular Coverage for Characterizing Atmospheric Organic Aerosols via Real-Time Polarity-Switching Extractive Electrospray Ionization Coupled to Orbitrap Mass Spectrometry",
+    "url": "https://doi.org/10.1021/acs.est.6c09088",
+    "doi": "10.1021/acs.est.6c09088",
+    "source": "Environmental Science & Technology",
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c09088",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c09088/5493937/Expanding-the-Molecular-Coverage-for"
+    ]
+  },
+  {
+    "title": "Doping-driven Mott transition from steady-state density functional theory, by David Jacob, Stefan Kurth",
+    "title_es": "Doping-driven Mott transition from steady-state density functional theory, by David Jacob, Stefan Kurth",
+    "url": "http://scipost.org/SciPostPhys.21.6.160",
+    "published": "2026-12-15T00:00:00.000Z",
+    "date": "2026-12-15",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2FSciPostPhys.21.6.160"
+  },
+  {
     "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
     "title_es": "Un antiguo depredador con brazos diminutos rompe las reglas de la evolución de los dinosaurios",
     "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/",
@@ -518,6 +758,80 @@
     ]
   },
   {
+    "title": "Safety prioritization shapes locomotor adaptation and performance",
+    "title_es": "Safety prioritization shapes locomotor adaptation and performance",
+    "url": "https://doi.org/10.1371/journal.pbio.3003708",
+    "doi": "10.1371/journal.pbio.3003708",
+    "source": "PLOS Biology",
+    "date": "2026-12-14",
+    "published": "2026-12-14T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3003708",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pbio.3003708"
+    ]
+  },
+  {
+    "title": "Improved inference of multiscale sequence statistics in generative protein models",
+    "title_es": "Improved inference of multiscale sequence statistics in generative protein models",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014966",
+    "doi": "10.1371/journal.pcbi.1014966",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-14",
+    "published": "2026-12-14T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014966",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1014966"
+    ]
+  },
+  {
+    "title": "Copper-activated MmnRS coordinates antibiotic resistance and virulence through a bifurcated regulatory network in Pseudomonas aeruginosa",
+    "title_es": "Copper-activated MmnRS coordinates antibiotic resistance and virulence through a bifurcated regulatory network in Pseudomonas aeruginosa",
+    "url": "https://doi.org/10.1371/journal.ppat.1014850",
+    "doi": "10.1371/journal.ppat.1014850",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-14",
+    "published": "2026-12-14T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014850",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014850"
+    ]
+  },
+  {
+    "title": "A vanishing act",
+    "title_es": "A vanishing act",
+    "url": "https://doi.org/10.1038/s41550-026-03053-8",
+    "doi": "10.1038/s41550-026-03053-8",
+    "source": "Nature Astronomy",
+    "date": "2026-12-14",
+    "published": "2026-12-14T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41550-026-03053-8",
+    "source_urls": [
+      "https://www.nature.com/articles/s41550-026-03053-8"
+    ]
+  },
+  {
+    "title": "The quasar frontier",
+    "title_es": "The quasar frontier",
+    "url": "https://doi.org/10.1038/s41550-026-03056-5",
+    "doi": "10.1038/s41550-026-03056-5",
+    "source": "Nature Astronomy",
+    "date": "2026-12-14",
+    "published": "2026-12-14T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41550-026-03056-5",
+    "source_urls": [
+      "https://www.nature.com/articles/s41550-026-03056-5"
+    ]
+  },
+  {
+    "title": "Heavy quark distributions from the color dipole picture, by G. R. Boroun",
+    "title_es": "Heavy quark distributions from the color dipole picture, by G. R. Boroun",
+    "url": "http://scipost.org/scipostphyscore.9.4.087",
+    "published": "2026-12-14T00:00:00.000Z",
+    "date": "2026-12-14",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.4.087"
+  },
+  {
     "title": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
     "title_es": "Una nueva especie de gato extraordinaria fue confundida con un gato callejero en una carretera boliviana",
     "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/",
@@ -596,6 +910,34 @@
     "date": "2026-12-12",
     "source": "Phys.org (Latest)",
     "published": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+    "title_es": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+    "url": "https://doi.org/10.1038/s41591-026-04847-z",
+    "doi": "10.1038/s41591-026-04847-z",
+    "source": "Nature Medicine",
+    "date": "2026-12-12",
+    "published": "2026-12-12T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41591-026-04847-z",
+    "source_urls": [
+      "https://www.nature.com/articles/s41591-026-04847-z"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+    "title_es": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+    "url": "https://doi.org/10.1038/s41591-026-04848-y",
+    "doi": "10.1038/s41591-026-04848-y",
+    "source": "Nature Medicine",
+    "date": "2026-12-12",
+    "published": "2026-12-12T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41591-026-04848-y",
+    "source_urls": [
+      "https://www.nature.com/articles/s41591-026-04848-y"
+    ],
+    "publication_type": "correction"
   },
   {
     "title": "Over-exercising may accelerate ageing across multiple organs",
@@ -789,6 +1131,102 @@
     ]
   },
   {
+    "title": "Natural killer‑like B cell phenotypes with tissue‑specific expansion in viremic HIV infection",
+    "title_es": "Natural killer‑like B cell phenotypes with tissue‑specific expansion in viremic HIV infection",
+    "url": "https://doi.org/10.1371/journal.ppat.1014817",
+    "doi": "10.1371/journal.ppat.1014817",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-11",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014817",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014817"
+    ]
+  },
+  {
+    "title": "Turbulence weakens aerosol-size effects on cloud droplet size distribution and optical properties",
+    "title_es": "Turbulence weakens aerosol-size effects on cloud droplet size distribution and optical properties",
+    "url": "https://doi.org/10.1126/sciadv.aee9858",
+    "doi": "10.1126/sciadv.aee9858",
+    "source": "Science Advances",
+    "date": "2026-12-11",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aee9858",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aee9858"
+    ]
+  },
+  {
+    "title": "A microcircuit model for initiation and reward-dependent termination of hippocampal replay",
+    "title_es": "A microcircuit model for initiation and reward-dependent termination of hippocampal replay",
+    "url": "https://doi.org/10.1126/sciadv.aef4346",
+    "doi": "10.1126/sciadv.aef4346",
+    "source": "Science Advances",
+    "date": "2026-12-11",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aef4346",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aef4346"
+    ]
+  },
+  {
+    "title": "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature",
+    "title_es": "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature",
+    "url": "https://doi.org/10.1038/s41559-026-03241-9",
+    "doi": "10.1038/s41559-026-03241-9",
+    "source": "Nature Ecology & Evolution",
+    "date": "2026-12-11",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03241-9",
+    "source_urls": [
+      "https://www.nature.com/articles/s41559-026-03241-9"
+    ]
+  },
+  {
+    "title": "Probabilistic assessment should complement scenarios for IPCC projections",
+    "title_es": "Probabilistic assessment should complement scenarios for IPCC projections",
+    "url": "https://doi.org/10.1038/s41558-026-02827-2",
+    "doi": "10.1038/s41558-026-02827-2",
+    "source": "Nature Climate Change",
+    "date": "2026-12-11",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41558-026-02827-2",
+    "source_urls": [
+      "https://www.nature.com/articles/s41558-026-02827-2"
+    ]
+  },
+  {
+    "title": "A longitudinal perspective is needed in climate adaptation assessment science",
+    "title_es": "A longitudinal perspective is needed in climate adaptation assessment science",
+    "url": "https://doi.org/10.1038/s41558-026-02835-2",
+    "doi": "10.1038/s41558-026-02835-2",
+    "source": "Nature Climate Change",
+    "date": "2026-12-11",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41558-026-02835-2",
+    "source_urls": [
+      "https://www.nature.com/articles/s41558-026-02835-2"
+    ]
+  },
+  {
+    "title": "Gluon GTMDs in the exclusive electroproduction of heavy-quark pairs, by Mattia Bellotti, Daniël Boer, Cristian Pisano",
+    "title_es": "Gluon GTMDs in the exclusive electroproduction of heavy-quark pairs, by Mattia Bellotti, Daniël Boer, Cristian Pisano",
+    "url": "http://scipost.org/scipostphys.21.6.157",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date": "2026-12-11",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.157"
+  },
+  {
+    "title": "An agitated oscillator chain, by Aaron Beyen, Christian Maes, Ion Santra",
+    "title_es": "An agitated oscillator chain, by Aaron Beyen, Christian Maes, Ion Santra",
+    "url": "http://scipost.org/scipostphyscore.9.4.085",
+    "published": "2026-12-11T00:00:00.000Z",
+    "date": "2026-12-11",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.4.085"
+  },
+  {
     "title": "Healed Bite Marks on Spinosaurus Jaw Point to Face-to-Face Fights",
     "title_es": "Las marcas de mordedura cicatrizadas en la mandíbula del espinosaurio indican que se producían peleas cara a cara",
     "url": "https://www.sci.news/paleontology/spinosaurus-intraspecific-combat-15255.html",
@@ -943,6 +1381,41 @@
     ]
   },
   {
+    "title": "Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster",
+    "title_es": "Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster",
+    "url": "https://doi.org/10.1371/journal.pgen.1012395",
+    "doi": "10.1371/journal.pgen.1012395",
+    "source": "PLOS Genetics",
+    "date": "2026-12-10",
+    "published": "2026-12-10T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012395",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pgen.1012395"
+    ]
+  },
+  {
+    "title": "Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor",
+    "title_es": "Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor",
+    "url": "https://doi.org/10.1371/journal.pgen.1012398",
+    "doi": "10.1371/journal.pgen.1012398",
+    "source": "PLOS Genetics",
+    "date": "2026-12-10",
+    "published": "2026-12-10T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012398",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pgen.1012398"
+    ]
+  },
+  {
+    "title": "Radiative pion-pair production in disperon QED, by Yizhou Fang, Sophie Kollatzsch, Adrian Signer, Max Zoller",
+    "title_es": "Radiative pion-pair production in disperon QED, by Yizhou Fang, Sophie Kollatzsch, Adrian Signer, Max Zoller",
+    "url": "http://scipost.org/scipostphys.21.6.155",
+    "published": "2026-12-10T00:00:00.000Z",
+    "date": "2026-12-10",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.155"
+  },
+  {
     "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
     "title_es": "¡Pillados con las manos en la masa! Los neandertales procesaban pieles de animales con ocre rojo hace al menos 51 000 años",
     "url": "https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html",
@@ -1056,6 +1529,54 @@
     "published": "2026-12-09T00:00:00.000Z"
   },
   {
+    "title": "Experimental demonstration of electron–photon entanglement",
+    "title_es": "Experimental demonstration of electron–photon entanglement",
+    "url": "https://doi.org/10.1038/s41567-026-03506-x",
+    "doi": "10.1038/s41567-026-03506-x",
+    "source": "Nature Physics",
+    "date": "2026-12-09",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41567-026-03506-x",
+    "source_urls": [
+      "https://www.nature.com/articles/s41567-026-03506-x"
+    ]
+  },
+  {
+    "title": "Observation of quantum entanglement between free electrons and photons",
+    "title_es": "Observation of quantum entanglement between free electrons and photons",
+    "url": "https://doi.org/10.1038/s41567-026-03508-9",
+    "doi": "10.1038/s41567-026-03508-9",
+    "source": "Nature Physics",
+    "date": "2026-12-09",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41567-026-03508-9",
+    "source_urls": [
+      "https://www.nature.com/articles/s41567-026-03508-9"
+    ]
+  },
+  {
+    "title": "Climatic constraints intensify towards species’ equatorward range limits in terrestrial mammals",
+    "title_es": "Climatic constraints intensify towards species’ equatorward range limits in terrestrial mammals",
+    "url": "https://doi.org/10.1038/s41559-026-03239-3",
+    "doi": "10.1038/s41559-026-03239-3",
+    "source": "Nature Ecology & Evolution",
+    "date": "2026-12-09",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03239-3",
+    "source_urls": [
+      "https://www.nature.com/articles/s41559-026-03239-3"
+    ]
+  },
+  {
+    "title": "Correlated states in quantum dot clusters coupled to a common superconductor, by Martin Žonda, Jakub Rękas, Tobiáš Poláček, Jana Kodrlová, Vladislav Pokorný, Martin Friák",
+    "title_es": "Correlated states in quantum dot clusters coupled to a common superconductor, by Martin Žonda, Jakub Rękas, Tobiáš Poláček, Jana Kodrlová, Vladislav Pokorný, Martin Friák",
+    "url": "http://scipost.org/scipostphys.21.6.152",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date": "2026-12-09",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.152"
+  },
+  {
     "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
     "title_es": "Cinco misterios de las profundidades de la Tierra y cómo estamos buscando respuestas",
     "url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/",
@@ -1136,6 +1657,19 @@
     "published": "2026-12-08T00:00:00.000Z"
   },
   {
+    "title": "Two-carbon homologation of alkenyl boronic esters preserving the C(sp2)–B bond",
+    "title_es": "Two-carbon homologation of alkenyl boronic esters preserving the C(sp2)–B bond",
+    "url": "https://doi.org/10.1038/s41557-026-02318-z",
+    "doi": "10.1038/s41557-026-02318-z",
+    "source": "Nature Chemistry",
+    "date": "2026-12-08",
+    "published": "2026-12-08T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41557-026-02318-z",
+    "source_urls": [
+      "https://www.nature.com/articles/s41557-026-02318-z"
+    ]
+  },
+  {
     "title": "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
     "title_es": "La estimulación del nervio vago puede reducir las crisis epilépticas a través del microbioma intestinal",
     "url": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/",
@@ -1214,6 +1748,28 @@
     "date": "2026-12-07",
     "source": "arXiv",
     "published": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "title": "Discovery of electrophilic degraders that exploit SNAr chemistry",
+    "title_es": "Discovery of electrophilic degraders that exploit SNAr chemistry",
+    "url": "https://doi.org/10.1038/s41557-026-02278-4",
+    "doi": "10.1038/s41557-026-02278-4",
+    "source": "Nature Chemistry",
+    "date": "2026-12-07",
+    "published": "2026-12-07T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41557-026-02278-4",
+    "source_urls": [
+      "https://www.nature.com/articles/s41557-026-02278-4"
+    ]
+  },
+  {
+    "title": "Generalized dynamical duality of quantum particles in one dimension, by Yu Chen, Haitian Wang, Xiaoling Cui",
+    "title_es": "Generalized dynamical duality of quantum particles in one dimension, by Yu Chen, Haitian Wang, Xiaoling Cui",
+    "url": "http://scipost.org/scipostphyscore.9.4.081",
+    "published": "2026-12-07T00:00:00.000Z",
+    "date": "2026-12-07",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.4.081"
   },
   {
     "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
@@ -1372,6 +1928,15 @@
     ]
   },
   {
+    "title": "Probes of chaos over the Clifford group and approach to Haar values, by Stefano Cusumano, Gianluca Esposito, Alioscia Hamma",
+    "title_es": "Probes of chaos over the Clifford group and approach to Haar values, by Stefano Cusumano, Gianluca Esposito, Alioscia Hamma",
+    "url": "http://scipost.org/scipostphys.21.6.146",
+    "published": "2026-12-04T00:00:00.000Z",
+    "date": "2026-12-04",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.146"
+  },
+  {
     "title": "Oldest evidence of humans relocating animals found on remote island",
     "title_es": "Se han encontrado en una isla remota las pruebas más antiguas de que los humanos trasladaron animales",
     "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/",
@@ -1496,6 +2061,15 @@
     ]
   },
   {
+    "title": "How spatially modulated activity reshapes active polymer conformations, by Paolo Malgaretti, Emanuele Locatelli",
+    "title_es": "How spatially modulated activity reshapes active polymer conformations, by Paolo Malgaretti, Emanuele Locatelli",
+    "url": "http://scipost.org/scipostphys.21.6.144",
+    "published": "2026-12-03T00:00:00.000Z",
+    "date": "2026-12-03",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.144"
+  },
+  {
     "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
     "title_es": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
     "url": "http://arxiv.org/abs/2612.04228v1",
@@ -1570,6 +2144,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364157"
     ]
+  },
+  {
+    "title": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
+    "title_es": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
+    "url": "http://scipost.org/scipostphys.21.6.141",
+    "published": "2026-12-02T00:00:00.000Z",
+    "date": "2026-12-02",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.141"
   },
   {
     "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
@@ -1678,6 +2261,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364115"
     ]
+  },
+  {
+    "title": "Generative sampling with physics-informed kernels, by Friederike Ihssen, Renzo Kapust, Jan M. Pawlowski",
+    "title_es": "Generative sampling with physics-informed kernels, by Friederike Ihssen, Renzo Kapust, Jan M. Pawlowski",
+    "url": "http://scipost.org/scipostphys.21.6.139",
+    "published": "2026-12-01T00:00:00.000Z",
+    "date": "2026-12-01",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.6.139"
   },
   {
     "title": "Cooling the head may reduce inflammation and help treat depression",
@@ -2108,6 +2700,15 @@
     ]
   },
   {
+    "title": "Chaos and thermalization in Clifford-Floquet dynamics, by Anton Kapustin, Daniil Radamovich",
+    "title_es": "Chaos and thermalization in Clifford-Floquet dynamics, by Anton Kapustin, Daniil Radamovich",
+    "url": "http://scipost.org/scipostphys.21.5.130",
+    "published": "2026-11-25T00:00:00.000Z",
+    "date": "2026-11-25",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.130"
+  },
+  {
     "title": "2-Million-Year-Old Australopithecus Jaw Reveals Bony Bump Still Found in Humans Today",
     "title_es": "2-Million-Year-Old Australopithecus Jaw Reveals Bony Bump Still Found in Humans Today",
     "url": "https://www.sci.news/othersciences/anthropology/australopithecus-mandibular-torus-15220.html",
@@ -2198,6 +2799,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363748"
     ]
+  },
+  {
+    "title": "Lattice translation modulated symmetries and TFTs, by Ching-Yu Yao",
+    "title_es": "Lattice translation modulated symmetries and TFTs, by Ching-Yu Yao",
+    "url": "http://scipost.org/scipostphyscore.9.4.076",
+    "published": "2026-11-24T00:00:00.000Z",
+    "date": "2026-11-24",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.4.076"
   },
   {
     "title": "New Silesaurid Species from Brazil Helps Close Gap in Early Record of Dinosaur Lineage",
@@ -2322,6 +2932,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363693"
     ]
+  },
+  {
+    "title": "HDSense: An efficient method for ranking observable sensitivity, by Benoît Assi, Christian Bierlich, Rikab Gambhir, Phil Ilten, Tony Menzo, Stephen Mrenna, Manuel Szewc, Michael K. Wilkinson, Jure Zupan",
+    "title_es": "HDSense: An efficient method for ranking observable sensitivity, by Benoît Assi, Christian Bierlich, Rikab Gambhir, Phil Ilten, Tony Menzo, Stephen Mrenna, Manuel Szewc, Michael K. Wilkinson, Jure Zupan",
+    "url": "http://scipost.org/scipostphys.21.5.125",
+    "published": "2026-11-23T00:00:00.000Z",
+    "date": "2026-11-23",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.125"
   },
   {
     "title": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno",
@@ -2862,6 +3481,15 @@
     "publication_type": "correction"
   },
   {
+    "title": "Recursive sketched interpolation: Efficient Hadamard products of tensor trains, by Zhaonan Meng, Yuehaw Khoo, Jiajia Li, E. Miles Stoudenmire",
+    "title_es": "Recursive sketched interpolation: Efficient Hadamard products of tensor trains, by Zhaonan Meng, Yuehaw Khoo, Jiajia Li, E. Miles Stoudenmire",
+    "url": "http://scipost.org/scipostphys.21.5.122",
+    "published": "2026-11-17T00:00:00.000Z",
+    "date": "2026-11-17",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.122"
+  },
+  {
     "title": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
     "title_es": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
     "url": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
@@ -2960,6 +3588,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0363052"
     ]
+  },
+  {
+    "title": "Lattice realizations of flat gauging and T-duality defects at any radius, by Riccardo Argurio, Giovanni Galati, Nathan Godechal",
+    "title_es": "Lattice realizations of flat gauging and T-duality defects at any radius, by Riccardo Argurio, Giovanni Galati, Nathan Godechal",
+    "url": "http://scipost.org/scipostphys.21.5.120",
+    "published": "2026-11-16T00:00:00.000Z",
+    "date": "2026-11-16",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.120"
   },
   {
     "title": "Alzheimer’s may start shrinking two brain regions years before memory loss",
@@ -3437,6 +4074,24 @@
     "publication_type": "correction"
   },
   {
+    "title": "Lee-Huang-Yang dynamics emergent from a direct Wigner representation, by King Lun Ng, Maciej Bartłomiej Kruk, Piotr Deuar",
+    "title_es": "Lee-Huang-Yang dynamics emergent from a direct Wigner representation, by King Lun Ng, Maciej Bartłomiej Kruk, Piotr Deuar",
+    "url": "http://scipost.org/scipostphys.21.5.117",
+    "published": "2026-11-10T00:00:00.000Z",
+    "date": "2026-11-10",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.117"
+  },
+  {
+    "title": "Comment on “Beyond-classical computation in quantum simulation”, by Wladislaw Krinitsin, Nikita Alert, Matteo Rizzi, Markus Schmitt",
+    "title_es": "Comment on “Beyond-classical computation in quantum simulation”, by Wladislaw Krinitsin, Nikita Alert, Matteo Rizzi, Markus Schmitt",
+    "url": "http://scipost.org/scipostphyscore.9.4.074",
+    "published": "2026-11-10T00:00:00.000Z",
+    "date": "2026-11-10",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.4.074"
+  },
+  {
     "title": "Weird ‘ultraquantum’ turbulence seen for the first time",
     "title_es": "Weird ‘ultraquantum’ turbulence seen for the first time",
     "url": "https://www.newscientist.com/article/2597812-weird-ultraquantum-turbulence-seen-for-the-first-time/",
@@ -3734,6 +4389,15 @@
     ]
   },
   {
+    "title": "Higgs signal strength estimation with machine learning under systematic uncertainties, by Minxuan He, Claudius Krause, Daohan Wang",
+    "title_es": "Higgs signal strength estimation with machine learning under systematic uncertainties, by Minxuan He, Claudius Krause, Daohan Wang",
+    "url": "http://scipost.org/scipostphys.21.5.115",
+    "published": "2026-11-06T00:00:00.000Z",
+    "date": "2026-11-06",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.115"
+  },
+  {
     "title": "VAR-Q: Tuning-free KV Cache Quantization for Visual Autoregressive Image and Video Generation",
     "title_es": "VAR-Q: Tuning-free KV Cache Quantization for Visual Autoregressive Image and Video Generation",
     "url": "https://arxiv.org/abs/2611.05380",
@@ -3966,6 +4630,15 @@
     ]
   },
   {
+    "title": "Twisted (co)homology of non-orientable Weyl semimetals, by Thijs Douwes, Marcus Stålhammar",
+    "title_es": "Twisted (co)homology of non-orientable Weyl semimetals, by Thijs Douwes, Marcus Stålhammar",
+    "url": "http://scipost.org/scipostphys.21.5.114",
+    "published": "2026-11-04T00:00:00.000Z",
+    "date": "2026-11-04",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.114"
+  },
+  {
     "title": "Vibrating mattress helps clear Alzheimer’s protein from the brain",
     "title_es": "Vibrating mattress helps clear Alzheimer’s protein from the brain",
     "url": "https://www.newscientist.com/article/2597081-vibrating-mattress-helps-clear-alzheimers-protein-from-the-brain/",
@@ -4059,6 +4732,15 @@
     "publication_type": "correction"
   },
   {
+    "title": "Irreversibility of quantum field theory in de Sitter: The C, F and A theorems, by Nicolás Abate, Gonzalo Torroba",
+    "title_es": "Irreversibility of quantum field theory in de Sitter: The C, F and A theorems, by Nicolás Abate, Gonzalo Torroba",
+    "url": "http://scipost.org/scipostphys.21.5.112",
+    "published": "2026-11-03T00:00:00.000Z",
+    "date": "2026-11-03",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.112"
+  },
+  {
     "title": "COP31: Will this year’s climate summit be the most underwhelming ever?",
     "title_es": "COP31: Will this year’s climate summit be the most underwhelming ever?",
     "url": "https://www.newscientist.com/article/2595518-cop31-will-this-years-climate-summit-be-the-most-underwhelming-ever/",
@@ -4125,6 +4807,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362171"
     ]
+  },
+  {
+    "title": "Tensor-network methodology for real-space super-moiré excitons, by Anouar Moustaj, Yitao Sun, Tiago Antão, Lumen Eek, Jose L. Lado",
+    "title_es": "Tensor-network methodology for real-space super-moiré excitons, by Anouar Moustaj, Yitao Sun, Tiago Antão, Lumen Eek, Jose L. Lado",
+    "url": "http://scipost.org/scipostphys.21.5.108",
+    "published": "2026-11-02T00:00:00.000Z",
+    "date": "2026-11-02",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.5.108"
   },
   {
     "title": "Fish pay attention to one influential neighbour in virtual reality",
@@ -4383,6 +5074,15 @@
     ]
   },
   {
+    "title": "Confinement in the three-state Potts quantum spin chain in extreme ferromagnetic limit, by Anna Krasznai, Sergei Rutkevich, Gábor Takács",
+    "title_es": "Confinement in the three-state Potts quantum spin chain in extreme ferromagnetic limit, by Anna Krasznai, Sergei Rutkevich, Gábor Takács",
+    "url": "http://scipost.org/scipostphyscore.9.4.072",
+    "published": "2026-10-29T00:00:00.000Z",
+    "date": "2026-10-29",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.4.072"
+  },
+  {
     "title": "The FDA Wants to Pull Its Approval of a Drug. It’s Not So Easy.",
     "title_es": "The FDA Wants to Pull Its Approval of a Drug. It’s Not So Easy.",
     "url": "https://undark.org/2026/10/28/tavneos-fda-approval/",
@@ -4576,6 +5276,15 @@
     "publication_type": "correction"
   },
   {
+    "title": "Couch-Torrence conformal inversion, supersymmetry and conserved charges for D3-branes, by Mohammad Akhond, Massimo Bianchi, Antonio Cristofaro, Fabio Riccioni",
+    "title_es": "Couch-Torrence conformal inversion, supersymmetry and conserved charges for D3-branes, by Mohammad Akhond, Massimo Bianchi, Antonio Cristofaro, Fabio Riccioni",
+    "url": "http://scipost.org/scipostphys.21.4.105",
+    "published": "2026-10-27T00:00:00.000Z",
+    "date": "2026-10-27",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.4.105"
+  },
+  {
     "title": "Paleontologists Reconstruct Cretaceous Bird in Remarkable Detail",
     "title_es": "Paleontologists Reconstruct Cretaceous Bird in Remarkable Detail",
     "url": "https://www.sci.news/paleontology/concornis-lacustris-15155.html",
@@ -4674,6 +5383,15 @@
     "source_urls": [
       "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0361638"
     ]
+  },
+  {
+    "title": "Exact many-body wavefunction of the Kondo model with time-dependent interaction strength, by Parameshwar R. Pasnoori, Emil A. Yuzbashyan",
+    "title_es": "Exact many-body wavefunction of the Kondo model with time-dependent interaction strength, by Parameshwar R. Pasnoori, Emil A. Yuzbashyan",
+    "url": "http://scipost.org/scipostphys.21.4.104",
+    "published": "2026-10-26T00:00:00.000Z",
+    "date": "2026-10-26",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.4.104"
   },
   {
     "title": "ctDNA clearance and outcomes for resectable lung cancer from NeoCOAST-2",
@@ -77534,97 +78252,9 @@
     "source": "SciPost Publications"
   },
   {
-    "title": "Exact many-body wavefunction of the Kondo model with time-dependent interaction strength, by Parameshwar R. Pasnoori, Emil A. Yuzbashyan",
-    "title_es": "Exact many-body wavefunction of the Kondo model with time-dependent interaction strength, by Parameshwar R. Pasnoori, Emil A. Yuzbashyan",
-    "url": "http://scipost.org/scipostphys.21.4.104",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Couch-Torrence conformal inversion, supersymmetry and conserved charges for D3-branes, by Mohammad Akhond, Massimo Bianchi, Antonio Cristofaro, Fabio Riccioni",
-    "title_es": "Couch-Torrence conformal inversion, supersymmetry and conserved charges for D3-branes, by Mohammad Akhond, Massimo Bianchi, Antonio Cristofaro, Fabio Riccioni",
-    "url": "http://scipost.org/scipostphys.21.4.105",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Confinement in the three-state Potts quantum spin chain in extreme ferromagnetic limit, by Anna Krasznai, Sergei Rutkevich, Gábor Takács",
-    "title_es": "Confinement in the three-state Potts quantum spin chain in extreme ferromagnetic limit, by Anna Krasznai, Sergei Rutkevich, Gábor Takács",
-    "url": "http://scipost.org/scipostphyscore.9.4.072",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Tensor-network methodology for real-space super-moiré excitons, by Anouar Moustaj, Yitao Sun, Tiago Antão, Lumen Eek, Jose L. Lado",
-    "title_es": "Tensor-network methodology for real-space super-moiré excitons, by Anouar Moustaj, Yitao Sun, Tiago Antão, Lumen Eek, Jose L. Lado",
-    "url": "http://scipost.org/scipostphys.21.5.108",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Irreversibility of quantum field theory in de Sitter: The C, F and A theorems, by Nicolás Abate, Gonzalo Torroba",
-    "title_es": "Irreversibility of quantum field theory in de Sitter: The C, F and A theorems, by Nicolás Abate, Gonzalo Torroba",
-    "url": "http://scipost.org/scipostphys.21.5.112",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Twisted (co)homology of non-orientable Weyl semimetals, by Thijs Douwes, Marcus Stålhammar",
-    "title_es": "Twisted (co)homology of non-orientable Weyl semimetals, by Thijs Douwes, Marcus Stålhammar",
-    "url": "http://scipost.org/scipostphys.21.5.114",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
     "title": "MadAgents, by Tilman Plehn, Daniel Schiller, Nikita Schmal",
     "title_es": "MadAgents, by Tilman Plehn, Daniel Schiller, Nikita Schmal",
     "url": "http://scipost.org/scipostphyscodeb.86",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Higgs signal strength estimation with machine learning under systematic uncertainties, by Minxuan He, Claudius Krause, Daohan Wang",
-    "title_es": "Higgs signal strength estimation with machine learning under systematic uncertainties, by Minxuan He, Claudius Krause, Daohan Wang",
-    "url": "http://scipost.org/scipostphys.21.5.115",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Lee-Huang-Yang dynamics emergent from a direct Wigner representation, by King Lun Ng, Maciej Bartłomiej Kruk, Piotr Deuar",
-    "title_es": "Lee-Huang-Yang dynamics emergent from a direct Wigner representation, by King Lun Ng, Maciej Bartłomiej Kruk, Piotr Deuar",
-    "url": "http://scipost.org/scipostphys.21.5.117",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Comment on “Beyond-classical computation in quantum simulation”, by Wladislaw Krinitsin, Nikita Alert, Matteo Rizzi, Markus Schmitt",
-    "title_es": "Comment on “Beyond-classical computation in quantum simulation”, by Wladislaw Krinitsin, Nikita Alert, Matteo Rizzi, Markus Schmitt",
-    "url": "http://scipost.org/scipostphyscore.9.4.074",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Lattice realizations of flat gauging and T-duality defects at any radius, by Riccardo Argurio, Giovanni Galati, Nathan Godechal",
-    "title_es": "Lattice realizations of flat gauging and T-duality defects at any radius, by Riccardo Argurio, Giovanni Galati, Nathan Godechal",
-    "url": "http://scipost.org/scipostphys.21.5.120",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Recursive sketched interpolation: Efficient Hadamard products of tensor trains, by Zhaonan Meng, Yuehaw Khoo, Jiajia Li, E. Miles Stoudenmire",
-    "title_es": "Recursive sketched interpolation: Efficient Hadamard products of tensor trains, by Zhaonan Meng, Yuehaw Khoo, Jiajia Li, E. Miles Stoudenmire",
-    "url": "http://scipost.org/scipostphys.21.5.122",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
@@ -77646,57 +78276,9 @@
     "source": "SciPost Publications"
   },
   {
-    "title": "HDSense: An efficient method for ranking observable sensitivity, by Benoît Assi, Christian Bierlich, Rikab Gambhir, Phil Ilten, Tony Menzo, Stephen Mrenna, Manuel Szewc, Michael K. Wilkinson, Jure Zupan",
-    "title_es": "HDSense: An efficient method for ranking observable sensitivity, by Benoît Assi, Christian Bierlich, Rikab Gambhir, Phil Ilten, Tony Menzo, Stephen Mrenna, Manuel Szewc, Michael K. Wilkinson, Jure Zupan",
-    "url": "http://scipost.org/scipostphys.21.5.125",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Lattice translation modulated symmetries and TFTs, by Ching-Yu Yao",
-    "title_es": "Lattice translation modulated symmetries and TFTs, by Ching-Yu Yao",
-    "url": "http://scipost.org/scipostphyscore.9.4.076",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Chaos and thermalization in Clifford-Floquet dynamics, by Anton Kapustin, Daniil Radamovich",
-    "title_es": "Chaos and thermalization in Clifford-Floquet dynamics, by Anton Kapustin, Daniil Radamovich",
-    "url": "http://scipost.org/scipostphys.21.5.130",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
     "title": "NLO EW and QCD dimension-6 SMEFT results for Higgs and gauge boson decays in POPxf format, by Luigi Bellafronte, Sally Dawson, Clara Del Pio, Matthew Forslund, Pier Paolo Giardino",
     "title_es": "NLO EW and QCD dimension-6 SMEFT results for Higgs and gauge boson decays in POPxf format, by Luigi Bellafronte, Sally Dawson, Clara Del Pio, Matthew Forslund, Pier Paolo Giardino",
     "url": "http://scipost.org/scipostphyscommrep.33",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Generative sampling with physics-informed kernels, by Friederike Ihssen, Renzo Kapust, Jan M. Pawlowski",
-    "title_es": "Generative sampling with physics-informed kernels, by Friederike Ihssen, Renzo Kapust, Jan M. Pawlowski",
-    "url": "http://scipost.org/scipostphys.21.6.139",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
-    "title_es": "Bootstrapping transport in the Drude-Kadanoff-Martin model, by Subham Dutta Chowdhury, Sean A. Hartnoll, Aditya Hebbar, Ruby Khondaker",
-    "url": "http://scipost.org/scipostphys.21.6.141",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "How spatially modulated activity reshapes active polymer conformations, by Paolo Malgaretti, Emanuele Locatelli",
-    "title_es": "How spatially modulated activity reshapes active polymer conformations, by Paolo Malgaretti, Emanuele Locatelli",
-    "url": "http://scipost.org/scipostphys.21.6.144",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
@@ -77710,76 +78292,12 @@
     "source": "SciPost Publications"
   },
   {
-    "title": "Probes of chaos over the Clifford group and approach to Haar values, by Stefano Cusumano, Gianluca Esposito, Alioscia Hamma",
-    "title_es": "Probes of chaos over the Clifford group and approach to Haar values, by Stefano Cusumano, Gianluca Esposito, Alioscia Hamma",
-    "url": "http://scipost.org/scipostphys.21.6.146",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Generalized dynamical duality of quantum particles in one dimension, by Yu Chen, Haitian Wang, Xiaoling Cui",
-    "title_es": "Generalized dynamical duality of quantum particles in one dimension, by Yu Chen, Haitian Wang, Xiaoling Cui",
-    "url": "http://scipost.org/scipostphyscore.9.4.081",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Correlated states in quantum dot clusters coupled to a common superconductor, by Martin Žonda, Jakub Rękas, Tobiáš Poláček, Jana Kodrlová, Vladislav Pokorný, Martin Friák",
-    "title_es": "Correlated states in quantum dot clusters coupled to a common superconductor, by Martin Žonda, Jakub Rękas, Tobiáš Poláček, Jana Kodrlová, Vladislav Pokorný, Martin Friák",
-    "url": "http://scipost.org/scipostphys.21.6.152",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Radiative pion-pair production in disperon QED, by Yizhou Fang, Sophie Kollatzsch, Adrian Signer, Max Zoller",
-    "title_es": "Radiative pion-pair production in disperon QED, by Yizhou Fang, Sophie Kollatzsch, Adrian Signer, Max Zoller",
-    "url": "http://scipost.org/scipostphys.21.6.155",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Gluon GTMDs in the exclusive electroproduction of heavy-quark pairs, by Mattia Bellotti, Daniël Boer, Cristian Pisano",
-    "title_es": "Gluon GTMDs in the exclusive electroproduction of heavy-quark pairs, by Mattia Bellotti, Daniël Boer, Cristian Pisano",
-    "url": "http://scipost.org/scipostphys.21.6.157",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "An agitated oscillator chain, by Aaron Beyen, Christian Maes, Ion Santra",
-    "title_es": "An agitated oscillator chain, by Aaron Beyen, Christian Maes, Ion Santra",
-    "url": "http://scipost.org/scipostphyscore.9.4.085",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "Heavy quark distributions from the color dipole picture, by G. R. Boroun",
-    "title_es": "Heavy quark distributions from the color dipole picture, by G. R. Boroun",
-    "url": "http://scipost.org/scipostphyscore.9.4.087",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
     "title": "10 years, 4000 diamonds",
     "title_es": "10 years, 4000 diamonds",
     "url": "https://scipost.org/SciPostPhysLectNotes.130",
     "published": "",
     "date": "",
     "source": "SciPost News"
-  },
-  {
-    "title": "Doping-driven Mott transition from steady-state density functional theory, by David Jacob, Stefan Kurth",
-    "title_es": "Doping-driven Mott transition from steady-state density functional theory, by David Jacob, Stefan Kurth",
-    "url": "http://scipost.org/SciPostPhys.21.6.160",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
   },
   {
     "title": "ISS Current Position",
