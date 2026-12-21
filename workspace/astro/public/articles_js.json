@@ -8,11 +8,11 @@
     "source": "Science.org"
   },
   {
-    "title": "100 Years of Attenborough: a festive song by Nature",
-    "title_es": "100 Years of Attenborough: a festive song by Nature",
-    "url": "https://www.nature.com/articles/d41586-026-04164-y",
-    "published": "2026-12-19T00:00:00.000Z",
-    "date": "2026-12-19",
+    "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "title_es": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "url": "https://www.nature.com/articles/s41586-026-11555-8",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date": "2026-12-21",
     "source": "Nature"
   },
   {
@@ -32,11 +32,11 @@
     "source": "CNIO"
   },
   {
-    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-    "title_es": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-    "published": "2026-12-20T05:05:00.000Z",
-    "date": "2026-12-20",
+    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "title_es": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+    "published": "2026-12-21T05:05:00.000Z",
+    "date": "2026-12-21",
     "source": "NASA (Top News)"
   },
   {
@@ -72,11 +72,11 @@
     "source": "ScienceDaily (Top)"
   },
   {
-    "title": "Digital transformation together with eco-innovation improves company productivity",
-    "title_es": "Digital transformation together with eco-innovation improves company productivity",
-    "url": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
-    "published": "2026-12-20T01:30:01.000Z",
-    "date": "2026-12-20",
+    "title": "How water fleas assess the risk of being eaten",
+    "title_es": "How water fleas assess the risk of being eaten",
+    "url": "https://phys.org/news/2026-12-fleas-eaten.html",
+    "published": "2026-12-21T13:00:04.000Z",
+    "date": "2026-12-21",
     "source": "Phys.org (Latest)"
   },
   {
@@ -88,11 +88,11 @@
     "source": "PLOS ONE"
   },
   {
-    "title": "The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant",
-    "title_es": "The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant",
-    "url": "https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/",
-    "published": "2026-12-20T08:00:00.000Z",
-    "date": "2026-12-20",
+    "title": "Adrian Tchaikovsky chooses his favourite science-fiction novel",
+    "title_es": "Adrian Tchaikovsky chooses his favourite science-fiction novel",
+    "url": "https://www.newscientist.com/article/2604733-adrian-tchaikovsky-chooses-his-favourite-science-fiction-novel/",
+    "published": "2026-12-21T11:00:00.000Z",
+    "date": "2026-12-21",
     "source": "New Scientist"
   },
   {
@@ -120,9 +120,9 @@
     "source": "Undark Magazine"
   },
   {
-    "title": "Quantum-classical crossover in finite spin-1/2 rings with Dzyaloshinsky-Moriya interaction, by Raúl Sánchez Galán, Robert Wieser",
-    "title_es": "Quantum-classical crossover in finite spin-1/2 rings with Dzyaloshinsky-Moriya interaction, by Raúl Sánchez Galán, Robert Wieser",
-    "url": "http://scipost.org/SciPostPhysCore.9.4.090",
+    "title": "Topological phases and quantum criticality from $SU(2)$ Chern-Simons-matter theories, by Yunchao Hao, Yingcheng Li, Kangle Li, Liujun Zou",
+    "title_es": "Topological phases and quantum criticality from $SU(2)$ Chern-Simons-matter theories, by Yunchao Hao, Yingcheng Li, Kangle Li, Liujun Zou",
+    "url": "http://scipost.org/SciPostPhys.21.6.163",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
@@ -130,7 +130,7 @@
   {
     "title": "ISS Current Position",
     "title_es": "ISS Current Position",
-    "url": "https://www.latlong.net/c/?lat=-51.2343&long=103.5319",
+    "url": "https://www.latlong.net/c/?lat=-45.1722&long=36.4950",
     "date": "",
     "published": "",
     "source": "ISS Position"
@@ -144,419 +144,407 @@
     "source": "Newton (Derivada)"
   },
   {
-    "title": "The life sciences in 2026: From AI to Zygnematophyceae",
-    "title_es": "The life sciences in 2026: From AI to Zygnematophyceae",
-    "url": "https://doi.org/10.1371/journal.pbio.3004163",
-    "doi": "10.1371/journal.pbio.3004163",
-    "source": "PLOS Biology",
-    "date": "2026-12-16",
-    "published": "2026-12-16T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004163",
-    "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pbio.3004163"
-    ]
-  },
-  {
-    "title": "Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search",
-    "title_es": "Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search",
-    "url": "https://doi.org/10.1371/journal.pbio.3004097",
-    "doi": "10.1371/journal.pbio.3004097",
+    "title": "Epstein–Barr virus type influences natural killer cell anti-tumor activity in Burkitt lymphoma",
+    "title_es": "Epstein–Barr virus type influences natural killer cell anti-tumor activity in Burkitt lymphoma",
+    "url": "https://doi.org/10.1371/journal.pbio.3004150",
+    "doi": "10.1371/journal.pbio.3004150",
     "source": "PLOS Biology",
     "date": "2026-12-10",
     "published": "2026-12-10T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004097",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004150",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pbio.3004097"
+      "https://dx.plos.org/10.1371/journal.pbio.3004150"
     ]
   },
   {
-    "title": "Evidence for horizontal acquisition of a nif gene cluster in a unicellular Synechocystis lineage",
-    "title_es": "Evidence for horizontal acquisition of a nif gene cluster in a unicellular Synechocystis lineage",
-    "url": "https://doi.org/10.1371/journal.pgen.1012376",
-    "doi": "10.1371/journal.pgen.1012376",
+    "title": "Cold sensing beyond the mouse",
+    "title_es": "Cold sensing beyond the mouse",
+    "url": "https://doi.org/10.1371/journal.pbio.3004102",
+    "doi": "10.1371/journal.pbio.3004102",
+    "source": "PLOS Biology",
+    "date": "2026-12-09",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004102",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pbio.3004102"
+    ]
+  },
+  {
+    "title": "ATF4 and EcR interact to mediate both transcriptional activation and repression in the Drosophila fat body",
+    "title_es": "ATF4 and EcR interact to mediate both transcriptional activation and repression in the Drosophila fat body",
+    "url": "https://doi.org/10.1371/journal.pgen.1012402",
+    "doi": "10.1371/journal.pgen.1012402",
     "source": "PLOS Genetics",
-    "date": "2026-12-17",
-    "published": "2026-12-17T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012376",
+    "date": "2026-12-16",
+    "published": "2026-12-16T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012402",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pgen.1012376"
+      "https://dx.plos.org/10.1371/journal.pgen.1012402"
     ]
   },
   {
-    "title": "The evolution of plant actins",
-    "title_es": "The evolution of plant actins",
-    "url": "https://doi.org/10.1371/journal.pgen.1012401",
-    "doi": "10.1371/journal.pgen.1012401",
+    "title": "Distinct regulatory pathways and activation kinetics define the temporal window of natural transformation in Staphylococcus aureus",
+    "title_es": "Distinct regulatory pathways and activation kinetics define the temporal window of natural transformation in Staphylococcus aureus",
+    "url": "https://doi.org/10.1371/journal.pgen.1012396",
+    "doi": "10.1371/journal.pgen.1012396",
     "source": "PLOS Genetics",
-    "date": "2026-12-17",
-    "published": "2026-12-17T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012401",
+    "date": "2026-12-04",
+    "published": "2026-12-04T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012396",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pgen.1012401"
+      "https://dx.plos.org/10.1371/journal.pgen.1012396"
     ]
   },
   {
-    "title": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network",
-    "title_es": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network",
-    "url": "https://doi.org/10.1371/journal.pcbi.1014973",
-    "doi": "10.1371/journal.pcbi.1014973",
+    "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
+    "title_es": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015013",
+    "doi": "10.1371/journal.pcbi.1015013",
     "source": "PLOS Computational Biology",
     "date": "2026-12-17",
     "published": "2026-12-17T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014973",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015013",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pcbi.1014973"
+      "https://dx.plos.org/10.1371/journal.pcbi.1015013"
     ]
   },
   {
-    "title": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
-    "title_es": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
-    "url": "https://doi.org/10.1371/journal.pcbi.1014987",
-    "doi": "10.1371/journal.pcbi.1014987",
+    "title": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
+    "title_es": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015015",
+    "doi": "10.1371/journal.pcbi.1015015",
     "source": "PLOS Computational Biology",
     "date": "2026-12-17",
     "published": "2026-12-17T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014987",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015015",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pcbi.1014987"
+      "https://dx.plos.org/10.1371/journal.pcbi.1015015"
     ]
   },
   {
-    "title": "Evolution of SARS-CoV-2 M and N proteins balances particle assembly and immune evasion",
-    "title_es": "Evolution of SARS-CoV-2 M and N proteins balances particle assembly and immune evasion",
-    "url": "https://doi.org/10.1371/journal.ppat.1014857",
-    "doi": "10.1371/journal.ppat.1014857",
+    "title": "Retraction: Classical swine fever virus non-structural protein 5B hijacks host METTL14-mediated m6A modification to counteract host antiviral immune response",
+    "title_es": "Retraction: Classical swine fever virus non-structural protein 5B hijacks host METTL14-mediated m6A modification to counteract host antiviral immune response",
+    "url": "https://doi.org/10.1371/journal.ppat.1014841",
+    "doi": "10.1371/journal.ppat.1014841",
     "source": "PLOS Pathogens",
-    "date": "2026-12-18",
-    "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014857",
+    "date": "2026-12-10",
+    "published": "2026-12-10T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014841",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.ppat.1014857"
-    ]
+      "https://dx.plos.org/10.1371/journal.ppat.1014841"
+    ],
+    "publication_type": "retraction"
   },
   {
-    "title": "Pseudorabies virus UL8 stabilizes FAM134B to support viral replication through reticulophagy",
-    "title_es": "Pseudorabies virus UL8 stabilizes FAM134B to support viral replication through reticulophagy",
-    "url": "https://doi.org/10.1371/journal.ppat.1014859",
-    "doi": "10.1371/journal.ppat.1014859",
+    "title": "Dual-functional transcription factors regulate distinct gene sets across shared life stages of the pinewood nematode, Bursaphelenchus xylophilus",
+    "title_es": "Dual-functional transcription factors regulate distinct gene sets across shared life stages of the pinewood nematode, Bursaphelenchus xylophilus",
+    "url": "https://doi.org/10.1371/journal.ppat.1014849",
+    "doi": "10.1371/journal.ppat.1014849",
     "source": "PLOS Pathogens",
-    "date": "2026-12-18",
-    "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014859",
+    "date": "2026-12-09",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014849",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.ppat.1014859"
+      "https://dx.plos.org/10.1371/journal.ppat.1014849"
     ]
   },
   {
-    "title": "Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework",
-    "title_es": "Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework",
-    "url": "https://doi.org/10.1371/journal.pmed.1005310",
-    "doi": "10.1371/journal.pmed.1005310",
+    "title": "Risk-based screening is the future of cervical cancer prevention",
+    "title_es": "Risk-based screening is the future of cervical cancer prevention",
+    "url": "https://doi.org/10.1371/journal.pmed.1005321",
+    "doi": "10.1371/journal.pmed.1005321",
     "source": "PLOS Medicine",
-    "date": "2026-12-17",
-    "published": "2026-12-17T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005310",
+    "date": "2026-12-16",
+    "published": "2026-12-16T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005321",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pmed.1005310"
+      "https://dx.plos.org/10.1371/journal.pmed.1005321"
     ]
   },
   {
-    "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
-    "title_es": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
-    "url": "https://doi.org/10.1371/journal.pmed.1005322",
-    "doi": "10.1371/journal.pmed.1005322",
+    "title": "Paediatric and elderly vaccination against pneumococcal infection in England: A retrospective and prospective model-based cost-effectiveness evaluation",
+    "title_es": "Paediatric and elderly vaccination against pneumococcal infection in England: A retrospective and prospective model-based cost-effectiveness evaluation",
+    "url": "https://doi.org/10.1371/journal.pmed.1004991",
+    "doi": "10.1371/journal.pmed.1004991",
     "source": "PLOS Medicine",
-    "date": "2026-12-17",
-    "published": "2026-12-17T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005322",
+    "date": "2026-12-09",
+    "published": "2026-12-09T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1004991",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pmed.1005322"
+      "https://dx.plos.org/10.1371/journal.pmed.1004991"
     ]
   },
   {
-    "title": "Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage",
-    "title_es": "Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage",
-    "url": "https://doi.org/10.1038/s41467-026-79585-4",
-    "doi": "10.1038/s41467-026-79585-4",
+    "title": "Developing a sensory representation of an artificial body part",
+    "title_es": "Developing a sensory representation of an artificial body part",
+    "url": "https://doi.org/10.1038/s41467-026-79436-2",
+    "doi": "10.1038/s41467-026-79436-2",
     "source": "Nature Communications",
-    "date": "2026-12-20",
-    "published": "2026-12-20T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79585-4",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79436-2",
     "source_urls": [
-      "https://www.nature.com/articles/s41467-026-79585-4"
+      "https://www.nature.com/articles/s41467-026-79436-2"
     ]
   },
   {
-    "title": "A framework for assessing distributive justice and fairness in energy systems",
-    "title_es": "A framework for assessing distributive justice and fairness in energy systems",
-    "url": "https://doi.org/10.1038/s41467-026-80113-7",
-    "doi": "10.1038/s41467-026-80113-7",
+    "title": "A pesticide assessment-monitoring-feedback approach for safeguarding pollinators",
+    "title_es": "A pesticide assessment-monitoring-feedback approach for safeguarding pollinators",
+    "url": "https://doi.org/10.1038/s41467-026-79647-7",
+    "doi": "10.1038/s41467-026-79647-7",
     "source": "Nature Communications",
-    "date": "2026-12-20",
-    "published": "2026-12-20T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80113-7",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79647-7",
     "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80113-7"
+      "https://www.nature.com/articles/s41467-026-79647-7"
     ]
   },
   {
-    "title": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb",
-    "title_es": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb",
-    "url": "https://doi.org/10.1038/s41598-026-68173-7",
-    "doi": "10.1038/s41598-026-68173-7",
+    "title": "Multi-omics insights on the disease trajectory linking COPD and lung cancer",
+    "title_es": "Multi-omics insights on the disease trajectory linking COPD and lung cancer",
+    "url": "https://doi.org/10.1038/s41598-026-67072-1",
+    "doi": "10.1038/s41598-026-67072-1",
     "source": "Scientific Reports",
-    "date": "2026-12-20",
-    "published": "2026-12-20T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-68173-7",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-67072-1",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-68173-7"
+      "https://www.nature.com/articles/s41598-026-67072-1"
     ]
   },
   {
-    "title": "A balanced approach to cataract surgery prioritization: integrating patient-reported outcomes and clinical measures",
-    "title_es": "A balanced approach to cataract surgery prioritization: integrating patient-reported outcomes and clinical measures",
-    "url": "https://doi.org/10.1038/s41598-026-70461-1",
-    "doi": "10.1038/s41598-026-70461-1",
+    "title": "LLM-assisted functional gene annotation",
+    "title_es": "LLM-assisted functional gene annotation",
+    "url": "https://doi.org/10.1038/s41598-026-73722-1",
+    "doi": "10.1038/s41598-026-73722-1",
     "source": "Scientific Reports",
-    "date": "2026-12-20",
-    "published": "2026-12-20T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-70461-1",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-73722-1",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-70461-1"
+      "https://www.nature.com/articles/s41598-026-73722-1"
     ]
   },
   {
-    "title": "Striated fiber assemblins localize within the feeding groove of the excavate flagellate Paratrimastix pyriformis",
-    "title_es": "Striated fiber assemblins localize within the feeding groove of the excavate flagellate Paratrimastix pyriformis",
-    "url": "https://doi.org/10.1126/sciadv.aee0340",
-    "doi": "10.1126/sciadv.aee0340",
+    "title": "Nanoindentation study of the mechanical properties of lead soap protrusions in oil paints",
+    "title_es": "Nanoindentation study of the mechanical properties of lead soap protrusions in oil paints",
+    "url": "https://doi.org/10.1126/sciadv.aef5671",
+    "doi": "10.1126/sciadv.aef5671",
     "source": "Science Advances",
     "date": "2026-12-18",
     "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aee0340",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aef5671",
     "source_urls": [
-      "https://www.science.org/doi/10.1126/sciadv.aee0340"
+      "https://www.science.org/doi/10.1126/sciadv.aef5671"
     ]
   },
   {
-    "title": "Finite time and energy constraints shape human activity patterns",
-    "title_es": "Finite time and energy constraints shape human activity patterns",
-    "url": "https://doi.org/10.1126/sciadv.aef3208",
-    "doi": "10.1126/sciadv.aef3208",
+    "title": "Observation of a family of all-charm tetraquarks",
+    "title_es": "Observation of a family of all-charm tetraquarks",
+    "url": "https://doi.org/10.1126/sciadv.aeg0297",
+    "doi": "10.1126/sciadv.aeg0297",
     "source": "Science Advances",
     "date": "2026-12-18",
     "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aef3208",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aeg0297",
     "source_urls": [
-      "https://www.science.org/doi/10.1126/sciadv.aef3208"
+      "https://www.science.org/doi/10.1126/sciadv.aeg0297"
     ]
   },
   {
-    "title": "Quantum skyrmion topology outlives entanglement",
-    "title_es": "Quantum skyrmion topology outlives entanglement",
-    "url": "https://doi.org/10.1038/s41567-026-03546-3",
-    "doi": "10.1038/s41567-026-03546-3",
+    "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+    "title_es": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+    "url": "https://doi.org/10.1038/s41567-026-03481-3",
+    "doi": "10.1038/s41567-026-03481-3",
     "source": "Nature Physics",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41567-026-03546-3",
+    "date": "2026-12-03",
+    "published": "2026-12-03T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41567-026-03481-3",
     "source_urls": [
-      "https://www.nature.com/articles/s41567-026-03546-3"
+      "https://www.nature.com/articles/s41567-026-03481-3"
     ]
   },
   {
-    "title": "A singular system",
-    "title_es": "A singular system",
-    "url": "https://doi.org/10.1038/s41567-026-03549-0",
-    "doi": "10.1038/s41567-026-03549-0",
+    "title": "A Planckian clock",
+    "title_es": "A Planckian clock",
+    "url": "https://doi.org/10.1038/s41567-026-03550-7",
+    "doi": "10.1038/s41567-026-03550-7",
     "source": "Nature Physics",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41567-026-03549-0",
+    "date": "2026-12-03",
+    "published": "2026-12-03T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41567-026-03550-7",
     "source_urls": [
-      "https://www.nature.com/articles/s41567-026-03549-0"
+      "https://www.nature.com/articles/s41567-026-03550-7"
     ]
   },
   {
-    "title": "Catching the reflected light of distant Jupiters",
-    "title_es": "Catching the reflected light of distant Jupiters",
-    "url": "https://doi.org/10.1038/s41550-026-03043-w",
-    "doi": "10.1038/s41550-026-03043-w",
-    "source": "Nature Astronomy",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41550-026-03043-w",
-    "source_urls": [
-      "https://www.nature.com/articles/s41550-026-03043-w"
-    ]
-  },
-  {
-    "title": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars",
-    "title_es": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars",
-    "url": "https://doi.org/10.1038/s41550-026-03012-3",
-    "doi": "10.1038/s41550-026-03012-3",
+    "title": "A partial explosion of a white dwarf star produced the faintest supernova",
+    "title_es": "A partial explosion of a white dwarf star produced the faintest supernova",
+    "url": "https://doi.org/10.1038/s41550-026-03026-x",
+    "doi": "10.1038/s41550-026-03026-x",
     "source": "Nature Astronomy",
     "date": "2026-12-03",
     "published": "2026-12-03T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41550-026-03012-3",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41550-026-03026-x",
     "source_urls": [
-      "https://www.nature.com/articles/s41550-026-03012-3"
+      "https://www.nature.com/articles/s41550-026-03026-x"
     ]
   },
   {
-    "title": "Phytoplankton overwintering strategies in the central Arctic Ocean",
-    "title_es": "Phytoplankton overwintering strategies in the central Arctic Ocean",
-    "url": "https://doi.org/10.1038/s41559-026-03234-8",
-    "doi": "10.1038/s41559-026-03234-8",
+    "title": "Indonesia’s peatland management and restoration policies should fuel the economy, not fires",
+    "title_es": "Indonesia’s peatland management and restoration policies should fuel the economy, not fires",
+    "url": "https://doi.org/10.1038/s41559-026-03259-z",
+    "doi": "10.1038/s41559-026-03259-z",
     "source": "Nature Ecology & Evolution",
     "date": "2026-12-04",
     "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03234-8",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03259-z",
     "source_urls": [
-      "https://www.nature.com/articles/s41559-026-03234-8"
+      "https://www.nature.com/articles/s41559-026-03259-z"
     ]
   },
   {
-    "title": "Diversity and evolution of three-dimensional genome organization across the tree of life",
-    "title_es": "Diversity and evolution of three-dimensional genome organization across the tree of life",
-    "url": "https://doi.org/10.1038/s41559-026-03240-w",
-    "doi": "10.1038/s41559-026-03240-w",
+    "title": "Migratory threats",
+    "title_es": "Migratory threats",
+    "url": "https://doi.org/10.1038/s41559-026-03268-y",
+    "doi": "10.1038/s41559-026-03268-y",
     "source": "Nature Ecology & Evolution",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03240-w",
+    "date": "2026-12-03",
+    "published": "2026-12-03T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03268-y",
     "source_urls": [
-      "https://www.nature.com/articles/s41559-026-03240-w"
+      "https://www.nature.com/articles/s41559-026-03268-y"
     ]
   },
   {
-    "title": "Modelling ethnoclimatologies of climate risk",
-    "title_es": "Modelling ethnoclimatologies of climate risk",
-    "url": "https://doi.org/10.1038/s41558-026-02807-6",
-    "doi": "10.1038/s41558-026-02807-6",
+    "title": "Funding for local adaptation",
+    "title_es": "Funding for local adaptation",
+    "url": "https://doi.org/10.1038/s41558-026-02843-2",
+    "doi": "10.1038/s41558-026-02843-2",
     "source": "Nature Climate Change",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41558-026-02807-6",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41558-026-02843-2",
     "source_urls": [
-      "https://www.nature.com/articles/s41558-026-02807-6"
+      "https://www.nature.com/articles/s41558-026-02843-2"
     ]
   },
   {
-    "title": "Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity",
-    "title_es": "Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity",
-    "url": "https://doi.org/10.1038/s41558-026-02819-2",
-    "doi": "10.1038/s41558-026-02819-2",
+    "title": "Global vulnerability of Indigenous children",
+    "title_es": "Global vulnerability of Indigenous children",
+    "url": "https://doi.org/10.1038/s41558-026-02838-z",
+    "doi": "10.1038/s41558-026-02838-z",
     "source": "Nature Climate Change",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41558-026-02819-2",
+    "date": "2026-12-02",
+    "published": "2026-12-02T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41558-026-02838-z",
     "source_urls": [
-      "https://www.nature.com/articles/s41558-026-02819-2"
+      "https://www.nature.com/articles/s41558-026-02838-z"
     ]
   },
   {
-    "title": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment",
-    "title_es": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment",
-    "url": "https://doi.org/10.1038/s41591-026-04764-1",
-    "doi": "10.1038/s41591-026-04764-1",
+    "title": "Notable advances 2026",
+    "title_es": "Notable advances 2026",
+    "url": "https://doi.org/10.1038/s41591-026-04790-z",
+    "doi": "10.1038/s41591-026-04790-z",
     "source": "Nature Medicine",
     "date": "2026-12-03",
     "published": "2026-12-03T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41591-026-04764-1",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41591-026-04790-z",
     "source_urls": [
-      "https://www.nature.com/articles/s41591-026-04764-1"
+      "https://www.nature.com/articles/s41591-026-04790-z"
     ]
   },
   {
-    "title": "Wolbachia adds to the growing evidence for dengue control",
-    "title_es": "Wolbachia adds to the growing evidence for dengue control",
-    "url": "https://doi.org/10.1038/s41591-026-04767-y",
-    "doi": "10.1038/s41591-026-04767-y",
+    "title": "Is medicine ready for agentic AI?",
+    "title_es": "Is medicine ready for agentic AI?",
+    "url": "https://doi.org/10.1038/s41591-026-04795-8",
+    "doi": "10.1038/s41591-026-04795-8",
     "source": "Nature Medicine",
     "date": "2026-12-03",
     "published": "2026-12-03T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41591-026-04767-y",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41591-026-04795-8",
     "source_urls": [
-      "https://www.nature.com/articles/s41591-026-04767-y"
+      "https://www.nature.com/articles/s41591-026-04795-8"
     ]
   },
   {
-    "title": "Charge-transfer energy governed by f-d Coulomb interaction in rare-earth systems",
-    "title_es": "Charge-transfer energy governed by f-d Coulomb interaction in rare-earth systems",
-    "url": "https://doi.org/10.1103/6wrr-qx9x",
-    "doi": "10.1103/6wrr-qx9x",
+    "title": "Quantum Oscillation Signatures of Z 2 Monopole Charge in Nodal-Ring Semimetals",
+    "title_es": "Quantum Oscillation Signatures of Z 2 Monopole Charge in Nodal-Ring Semimetals",
+    "url": "https://doi.org/10.1103/km2z-v3cw",
+    "doi": "10.1103/km2z-v3cw",
     "source": "Physical Review Letters",
-    "date": "2026-12-18",
-    "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F6wrr-qx9x",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2Fkm2z-v3cw",
     "source_urls": [
-      "https://link.aps.org/doi/10.1103/6wrr-qx9x"
+      "https://link.aps.org/doi/10.1103/km2z-v3cw"
     ]
   },
   {
-    "title": "Soft Phonons across Competing Charge and Magnetic Orders in SmNiC 2",
-    "title_es": "Soft Phonons across Competing Charge and Magnetic Orders in SmNiC 2",
-    "url": "https://doi.org/10.1103/6ypg-b4xs",
-    "doi": "10.1103/6ypg-b4xs",
+    "title": "Chiral Polar-Nematic Charge Density Wave and Superconductivity in Kagome Metals",
+    "title_es": "Chiral Polar-Nematic Charge Density Wave and Superconductivity in Kagome Metals",
+    "url": "https://doi.org/10.1103/krz9-cjx5",
+    "doi": "10.1103/krz9-cjx5",
     "source": "Physical Review Letters",
-    "date": "2026-12-18",
-    "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F6ypg-b4xs",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2Fkrz9-cjx5",
     "source_urls": [
-      "https://link.aps.org/doi/10.1103/6ypg-b4xs"
+      "https://link.aps.org/doi/10.1103/krz9-cjx5"
     ]
   },
   {
-    "title": "Universal Host–Guest Binding in Hydrophilic and Hydrophobic Media via Solvent-Adaptive Conformational Switching",
-    "title_es": "Universal Host–Guest Binding in Hydrophilic and Hydrophobic Media via Solvent-Adaptive Conformational Switching",
-    "url": "https://doi.org/10.1021/jacs.6c17757",
-    "doi": "10.1021/jacs.6c17757",
+    "title": "Understanding Catalyst–Support Interactions in TiO2-Supported Ir Oxide Oxygen Evolution Reaction Catalysts",
+    "title_es": "Understanding Catalyst–Support Interactions in TiO2-Supported Ir Oxide Oxygen Evolution Reaction Catalysts",
+    "url": "https://doi.org/10.1021/jacs.6c07471",
+    "doi": "10.1021/jacs.6c07471",
     "source": "Journal of the American Chemical Society",
-    "date": "2026-12-19",
-    "published": "2026-12-19T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c17757",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c07471",
     "source_urls": [
-      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17757/5497259/Universal-Host-Guest-Binding-in-Hydrophilic-and"
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c07471/5497534/Understanding-Catalyst-Support-Interactions-in"
     ]
   },
   {
-    "title": "Interrogating Site-Dependent Glycan Function in Intact Protein Assemblies by Limited Deglycosylation and Native Ion Mobility-Mass Spectrometry",
-    "title_es": "Interrogating Site-Dependent Glycan Function in Intact Protein Assemblies by Limited Deglycosylation and Native Ion Mobility-Mass Spectrometry",
-    "url": "https://doi.org/10.1021/jacs.6c18735",
-    "doi": "10.1021/jacs.6c18735",
+    "title": "5-Fold-Symmetry-Directed Assembly of Giant Molybdenum Red Clusters with Hollow Architectures and High Proton Conductivity",
+    "title_es": "5-Fold-Symmetry-Directed Assembly of Giant Molybdenum Red Clusters with Hollow Architectures and High Proton Conductivity",
+    "url": "https://doi.org/10.1021/jacs.6c12996",
+    "doi": "10.1021/jacs.6c12996",
     "source": "Journal of the American Chemical Society",
-    "date": "2026-12-19",
-    "published": "2026-12-19T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c18735",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c12996",
     "source_urls": [
-      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c18735/5497282/Interrogating-Site-Dependent-Glycan-Function-in"
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c12996/5497498/5-Fold-Symmetry-Directed-Assembly-of-Giant"
     ]
   },
   {
-    "title": "Thrombotic Risk of Organophosphate Flame Retardants: An Integrated Structural Characteristics and Mechanism-Anchored Quantitative Approach",
-    "title_es": "Thrombotic Risk of Organophosphate Flame Retardants: An Integrated Structural Characteristics and Mechanism-Anchored Quantitative Approach",
-    "url": "https://doi.org/10.1021/acs.est.6c08867",
-    "doi": "10.1021/acs.est.6c08867",
+    "title": "Closing the Winter HONO Budget through Humidity-Activated, Ammonia-Enhanced Heterogeneous Formation",
+    "title_es": "Closing the Winter HONO Budget through Humidity-Activated, Ammonia-Enhanced Heterogeneous Formation",
+    "url": "https://doi.org/10.1021/acs.est.6c08154",
+    "doi": "10.1021/acs.est.6c08154",
     "source": "Environmental Science & Technology",
-    "date": "2026-12-19",
-    "published": "2026-12-19T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c08867",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c08154",
     "source_urls": [
-      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c08867/5497281/Thrombotic-Risk-of-Organophosphate-Flame"
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c08154/5497489/Closing-the-Winter-HONO-Budget-through-Humidity"
     ]
   },
   {
-    "title": "Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium",
-    "title_es": "Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium",
-    "url": "https://doi.org/10.1021/acs.est.6c11117",
-    "doi": "10.1021/acs.est.6c11117",
+    "title": "Associations between Physicochemical Characteristics of Engineered and Natural Stone Particulates and Cellular Responses Following Longer-Term Exposure in Lung Epithelial Spheroids",
+    "title_es": "Associations between Physicochemical Characteristics of Engineered and Natural Stone Particulates and Cellular Responses Following Longer-Term Exposure in Lung Epithelial Spheroids",
+    "url": "https://doi.org/10.1021/acs.est.6c12417",
+    "doi": "10.1021/acs.est.6c12417",
     "source": "Environmental Science & Technology",
-    "date": "2026-12-19",
-    "published": "2026-12-19T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c11117",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c12417",
     "source_urls": [
-      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c11117/5497257/Airport-Emissions-and-Pulmonary-Inflammation"
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c12417/5497491/Associations-between-Physicochemical"
     ]
   }
 ]
