@@ -1,5 +1,37 @@
 [
   {
+    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+    "title_es": "APOD: 25 de diciembre de 2026 – Región de formación estelar S106: el ángel de nieve celestial",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "date": "2026-12-25",
+    "source": "NASA (Top News)",
+    "published": "2026-12-25T00:00:00.000Z"
+  },
+  {
+    "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+    "title_es": "¿Qué propiedades moleculares nos permiten detectar olores? Depende del olor",
+    "url": "https://phys.org/news/2026-12-molecular-properties.html",
+    "date": "2026-12-25",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-25T00:00:00.000Z"
+  },
+  {
+    "title": "Young Pterosaurs May Have Flown Before Their Skeletons Fully Developed",
+    "title_es": "Las crías de pterosaurios podrían haber volado antes de que sus esqueletos se desarrollaran por completo",
+    "url": "https://www.sci.news/paleontology/juvenile-caiuajara-dobruskii-15290.html",
+    "published": "2026-12-24T23:06:42.000Z",
+    "date": "2026-12-24",
+    "source": "Sci.News"
+  },
+  {
+    "title": "We finally know which neurons trigger the release of breast milk",
+    "title_es": "Por fin sabemos qué neuronas desencadenan la secreción de leche materna",
+    "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/",
+    "published": "2026-12-24T13:00:00.000Z",
+    "date": "2026-12-24",
+    "source": "New Scientist"
+  },
+  {
     "title": "We’ll soon find out if banning social media boosts children’s mental health",
     "title_es": "Pronto sabremos si prohibir las redes sociales mejora la salud mental de los niños",
     "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/",
@@ -21,6 +53,38 @@
     "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html",
     "date": "2026-12-24",
     "source": "Phys.org (Latest)",
+    "published": "2026-12-24T00:00:00.000Z"
+  },
+  {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "title_es": "WorldShop: Edición de escenas sin necesidad de formación para modelos de mundos interactivos",
+    "url": "http://arxiv.org/abs/2612.41455v1",
+    "date": "2026-12-24",
+    "source": "arXiv",
+    "published": "2026-12-24T00:00:00.000Z"
+  },
+  {
+    "title": "A bestiary of our new familiars",
+    "title_es": "Un bestiario de nuestros nuevos familiares",
+    "url": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+    "date": "2026-12-24",
+    "source": "Science.org",
+    "published": "2026-12-24T00:00:00.000Z"
+  },
+  {
+    "title": "Pancreatic cancer research leapt forward in 2026",
+    "title_es": "La investigación sobre el cáncer de páncreas dio un gran salto adelante en 2026.",
+    "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+    "date": "2026-12-24",
+    "source": "Science News",
+    "published": "2026-12-24T00:00:00.000Z"
+  },
+  {
+    "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "title_es": "Solo 5 minutos con la IA cambiaron la opinión de casi 1 de cada 3 personas",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "date": "2026-12-24",
+    "source": "ScienceDaily (Top)",
     "published": "2026-12-24T00:00:00.000Z"
   },
   {
@@ -88,8 +152,8 @@
     "published": "2026-12-23T00:00:00.000Z"
   },
   {
-    "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
-    "title_es": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+    "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+    "title_es": "Zapatillas que chirrían y un gran gato de Schrödinger: lo más destacado del <i>podcast de Nature</i> en 2026",
     "url": "https://www.nature.com/articles/d41586-026-03924-0",
     "date": "2026-12-23",
     "source": "Nature",
@@ -140,6 +204,45 @@
       "https://dx.plos.org/10.1371/journal.pgen.1012400"
     ],
     "publication_type": "correction"
+  },
+  {
+    "title": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
+    "title_es": "Enrutamiento dinámico en una estructura estática: compuerta neuromoduladora de la propagación de ondas corticales",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015032",
+    "doi": "10.1371/journal.pcbi.1015032",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-23",
+    "published": "2026-12-23T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015032",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1015032"
+    ]
+  },
+  {
+    "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
+    "title_es": "La predictibilidad basada en secuencias de las interacciones de ARN no canónicos es altamente específica de los motivos",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015033",
+    "doi": "10.1371/journal.pcbi.1015033",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-23",
+    "published": "2026-12-23T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015033",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1015033"
+    ]
+  },
+  {
+    "title": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20",
+    "title_es": "Actividad antibacteriana in vitro de nanopartículas bimetálicas de óxido de plata-zinc con claritromicina incorporada sintetizadas mediante rayos gamma contra la cepa HP-ASM20 de Helicobacter pylori multirresistente a los antibióticos",
+    "url": "https://doi.org/10.1038/s41598-026-77279-x",
+    "doi": "10.1038/s41598-026-77279-x",
+    "source": "Scientific Reports",
+    "date": "2026-12-23",
+    "published": "2026-12-23T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-77279-x",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-77279-x"
+    ]
   },
   {
     "title": "Organisms found in ancient charcoal appear to be like no other kind of life",
@@ -371,6 +474,72 @@
     "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03272-2",
     "source_urls": [
       "https://www.nature.com/articles/s41559-026-03272-2"
+    ]
+  },
+  {
+    "title": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
+    "title_es": "La monitorización consciente convierte el parpadeo espontáneo en un control motor voluntario",
+    "url": "https://doi.org/10.1371/journal.pbio.3004168",
+    "doi": "10.1371/journal.pbio.3004168",
+    "source": "PLOS Biology",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004168",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pbio.3004168"
+    ]
+  },
+  {
+    "title": "Correction: The RNA-binding protein RBM39 scaffolds an m6A-dependent RNA decay complex that destabilizes Tat transcripts and restricts HIV-1 reactivation",
+    "title_es": "Corrección: La proteína de unión al ARN RBM39 forma un complejo de degradación del ARN dependiente de m6A que desestabiliza los transcritos de Tat y restringe la reactivación del VIH-1",
+    "url": "https://doi.org/10.1371/journal.pbio.3004169",
+    "doi": "10.1371/journal.pbio.3004169",
+    "source": "PLOS Biology",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004169",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pbio.3004169"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography",
+    "title_es": "Morfología nativa y composición de vesículas de núcleo grande y denso en células neuroendocrinas adrenérgicas y noradrenérgicas mediante criotomografía electrónica",
+    "url": "https://doi.org/10.1038/s41467-026-80272-7",
+    "doi": "10.1038/s41467-026-80272-7",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80272-7",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-80272-7"
+    ]
+  },
+  {
+    "title": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
+    "title_es": "Un atlas del tracto reproductivo femenino fetal humano revela los papeles centrales de la señalización mesenquimal durante la organogénesis",
+    "url": "https://doi.org/10.1038/s41467-026-80306-0",
+    "doi": "10.1038/s41467-026-80306-0",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80306-0",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-80306-0"
+    ]
+  },
+  {
+    "title": "Enhancing the reliability of retrieval-augmented generation for personalized language models via rationale quality modeling",
+    "title_es": "Mejora de la fiabilidad de la generación aumentada por recuperación para modelos lingüísticos personalizados mediante el modelado de la calidad de la justificación",
+    "url": "https://doi.org/10.1038/s41598-026-77694-0",
+    "doi": "10.1038/s41598-026-77694-0",
+    "source": "Scientific Reports",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-77694-0",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-77694-0"
     ]
   },
   {
@@ -5382,6 +5551,19 @@
     "date_source": "https://api.crossref.org/works/10.1038%2Fs41559-026-03259-z",
     "source_urls": [
       "https://www.nature.com/articles/s41559-026-03259-z"
+    ]
+  },
+  {
+    "title": "A transcriptional control model for Doublesex-dependent sex differentiation in Nasonia wasps",
+    "title_es": "Un modelo de control transcripcional para la diferenciación sexual dependiente de Doublesex en las avispas Nasonia",
+    "url": "https://doi.org/10.1371/journal.pgen.1012397",
+    "doi": "10.1371/journal.pgen.1012397",
+    "source": "PLOS Genetics",
+    "date": "2026-12-04",
+    "published": "2026-12-04T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012397",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pgen.1012397"
     ]
   },
   {
@@ -16423,7 +16605,7 @@
   },
   {
     "title": "Dinosaurs May Have Been Wiped Out by ‘Oddball’ Space Rock",
-    "title_es": "Dinosaurs May Have Been Wiped Out by ‘Oddball’ Space Rock",
+    "title_es": "Es posible que los dinosaurios se extinguieran a causa de una roca espacial «anómala»",
     "url": "https://www.sci.news/space/chicxulub-c0-chondrite-14927.html",
     "published": "2026-07-18T00:04:53.000Z",
     "date": "2026-07-18",
@@ -16447,7 +16629,7 @@
   },
   {
     "title": "Using AI for creative pursuits? Moderation is key",
-    "title_es": "Using AI for creative pursuits? Moderation is key",
+    "title_es": "¿Usar la IA para actividades creativas? La moderación es clave",
     "url": "https://www.newscientist.com/article/2580262-using-ai-for-creative-pursuits-moderation-is-key/",
     "published": "2026-07-17T16:47:17.000Z",
     "date": "2026-07-17",
@@ -16455,7 +16637,7 @@
   },
   {
     "title": "Intelligent Three Level Learning Architecture for Autonomous UAV Swarms in Search and Rescue",
-    "title_es": "Intelligent Three Level Learning Architecture for Autonomous UAV Swarms in Search and Rescue",
+    "title_es": "Arquitectura de aprendizaje inteligente de tres niveles para enjambres de UAV autónomos en tareas de búsqueda y rescate",
     "url": "https://arxiv.org/abs/2607.14093",
     "published": "2026-07-17T04:00:00.000Z",
     "date": "2026-07-17",
@@ -16463,7 +16645,7 @@
   },
   {
     "title": "Ancient Egyptian princesses buried with weapons may have been fighters",
-    "title_es": "Ancient Egyptian princesses buried with weapons may have been fighters",
+    "title_es": "Las princesas del Antiguo Egipto enterradas con armas podrían haber sido guerreras",
     "url": "https://www.newscientist.com/article/2579773-ancient-egyptian-princesses-buried-with-weapons-may-have-been-fighters/",
     "published": "2026-07-17T04:00:00.000Z",
     "date": "2026-07-17",
@@ -16543,7 +16725,7 @@
   },
   {
     "title": "Potential Atmosphere Detected on Habitable-Zone Exoplanet LHS 1140b",
-    "title_es": "Potential Atmosphere Detected on Habitable-Zone Exoplanet LHS 1140b",
+    "title_es": "Se ha detectado una posible atmósfera en el exoplaneta de la zona habitable LHS 1140b",
     "url": "https://www.sci.news/astronomy/atmosphere-habitable-zone-exoplanet-lhs-1140b-14925.html",
     "published": "2026-07-16T23:37:45.000Z",
     "date": "2026-07-16",
@@ -16551,7 +16733,7 @@
   },
   {
     "title": "FixItFlow: Automated Troubleshooting Guide Generation from Cloud Incidents",
-    "title_es": "FixItFlow: Automated Troubleshooting Guide Generation from Cloud Incidents",
+    "title_es": "FixItFlow: generación automatizada de guías de resolución de problemas a partir de incidentes en la nube",
     "url": "https://arxiv.org/abs/2607.13035",
     "published": "2026-07-16T04:00:00.000Z",
     "date": "2026-07-16",
@@ -16559,7 +16741,7 @@
   },
   {
     "title": "Tyrannosaurus rex Scavenged Duck-Billed Dinosaurs in Ancient Wyoming, Bite Marks Reveal",
-    "title_es": "Tyrannosaurus rex Scavenged Duck-Billed Dinosaurs in Ancient Wyoming, Bite Marks Reveal",
+    "title_es": "Las marcas de mordiscos revelan que el Tyrannosaurus rex se alimentaba de dinosaurios con pico de pato en el antiguo Wyoming",
     "url": "https://www.sci.news/paleontology/tyrannosaurus-rex-edmontosaurus-annectens-scavenging-bite-marks-14922.html",
     "published": "2026-07-16T00:01:41.000Z",
     "date": "2026-07-16",
@@ -16591,7 +16773,7 @@
   },
   {
     "title": "Drug discovery Is changing. Drug development must change too.",
-    "title_es": "Drug discovery Is changing. Drug development must change too.",
+    "title_es": "El descubrimiento de fármacos está cambiando. El desarrollo de fármacos también debe cambiar.",
     "url": "https://www.newscientist.com/article/2579721-drug-discovery-is-changing/",
     "published": "2026-07-16T00:00:00.000Z",
     "date": "2026-07-16",
@@ -16647,7 +16829,7 @@
   },
   {
     "title": "Will AI Fix Prior Authorization — or Make It Worse?",
-    "title_es": "Will AI Fix Prior Authorization — or Make It Worse?",
+    "title_es": "¿La IA solucionará el problema de las autorizaciones previas o lo empeorará?",
     "url": "https://undark.org/2026/07/15/medicare-prior-authorization-ai/",
     "published": "2026-07-15T07:16:00.000Z",
     "date": "2026-07-15",
@@ -16655,7 +16837,7 @@
   },
   {
     "title": "Optimal Adaptive Market Making: A Theoretical Framework for High-Yield Liquidity Provision in Perpetual Futures Markets",
-    "title_es": "Optimal Adaptive Market Making: A Theoretical Framework for High-Yield Liquidity Provision in Perpetual Futures Markets",
+    "title_es": "Creación de mercado adaptativa óptima: un marco teórico para el suministro de liquidez de alto rendimiento en los mercados de futuros perpetuos",
     "url": "https://arxiv.org/abs/2607.11888",
     "published": "2026-07-15T04:00:00.000Z",
     "date": "2026-07-15",
@@ -16695,7 +16877,7 @@
   },
   {
     "title": "Artūras Makselis, winner of the CNIC Prize at EUCYS, undertakes a research placement at the CNIC",
-    "title_es": "Artūras Makselis, winner of the CNIC Prize at EUCYS, undertakes a research placement at the CNIC",
+    "title_es": "Artūras Makselis, ganador del Premio CNIC en el EUCYS, realiza unas prácticas de investigación en el CNIC",
     "url": "https://www.cnic.es/es/node/243579",
     "date": "2026-07-15",
     "source": "CNIC",
@@ -16727,7 +16909,7 @@
   },
   {
     "title": "New Crested Dinosaur Species Identified in Canada",
-    "title_es": "New Crested Dinosaur Species Identified in Canada",
+    "title_es": "Identificación de una nueva especie de dinosaurio con cresta en Canadá",
     "url": "https://www.sci.news/paleontology/plesiolophus-warnerensis-14917.html",
     "published": "2026-07-14T22:26:27.000Z",
     "date": "2026-07-14",
@@ -16735,7 +16917,7 @@
   },
   {
     "title": "Can everyone live a ‘good life’ without destroying the planet?",
-    "title_es": "Can everyone live a ‘good life’ without destroying the planet?",
+    "title_es": "¿Puede todo el mundo llevar una «buena vida» sin destruir el planeta?",
     "url": "https://www.newscientist.com/article/2532951-can-everyone-live-a-good-life-without-destroying-the-planet/",
     "published": "2026-07-14T15:00:03.000Z",
     "date": "2026-07-14",
@@ -16743,7 +16925,7 @@
   },
   {
     "title": "From ML Predictions to Informed Diagnostic Assistance Using the Toulmin Model of Argumentation",
-    "title_es": "From ML Predictions to Informed Diagnostic Assistance Using the Toulmin Model of Argumentation",
+    "title_es": "De las predicciones del aprendizaje automático a la asistencia diagnóstica informada mediante el modelo de argumentación de Toulmin",
     "url": "https://arxiv.org/abs/2607.09664",
     "published": "2026-07-14T04:00:00.000Z",
     "date": "2026-07-14",
@@ -16791,7 +16973,7 @@
   },
   {
     "title": "Eight of Spain’s top sixth-form students begin their research training at the CNIC thanks to the ACÉRCATE programme",
-    "title_es": "Eight of Spain’s top sixth-form students begin their research training at the CNIC thanks to the ACÉRCATE programme",
+    "title_es": "Ocho de los mejores estudiantes de bachillerato de España inician su formación investigadora en el CNIC gracias al programa ACÉRCATE",
     "url": "https://www.cnic.es/es/node/243560",
     "date": "2026-07-14",
     "source": "CNIC",
@@ -16831,7 +17013,7 @@
   },
   {
     "title": "Maya mathematician’s name decoded alongside astronomical formula",
-    "title_es": "Maya mathematician’s name decoded alongside astronomical formula",
+    "title_es": "Se descifra el nombre de un matemático maya junto con una fórmula astronómica",
     "url": "https://www.newscientist.com/article/2578746-maya-mathematicians-name-decoded-alongside-astronomical-formula/",
     "published": "2026-07-13T23:01:00.000Z",
     "date": "2026-07-13",
@@ -16839,7 +17021,7 @@
   },
   {
     "title": "Paleontologists Discover New Species of Titanosaur in Uruguay",
-    "title_es": "Paleontologists Discover New Species of Titanosaur in Uruguay",
+    "title_es": "Unos paleontólogos descubren una nueva especie de titanosaurio en Uruguay",
     "url": "https://www.sci.news/paleontology/mesetasaurus-protector-14914.html",
     "published": "2026-07-13T21:41:57.000Z",
     "date": "2026-07-13",
@@ -16847,7 +17029,7 @@
   },
   {
     "title": "Interval Certifications for Multilayered Perceptrons via Lattice Traversal",
-    "title_es": "Interval Certifications for Multilayered Perceptrons via Lattice Traversal",
+    "title_es": "Certificaciones de intervalos para perceptrones multicapa mediante recorrido de retículas",
     "url": "https://arxiv.org/abs/2607.08773",
     "published": "2026-07-13T04:00:00.000Z",
     "date": "2026-07-13",
@@ -16919,7 +17101,7 @@
   },
   {
     "title": "Scientists discover how the brain rewires itself to truly multitask",
-    "title_es": "Scientists discover how the brain rewires itself to truly multitask",
+    "title_es": "Unos científicos descubren cómo el cerebro se reconfigura a sí mismo para realizar realmente varias tareas a la vez",
     "url": "https://www.sciencedaily.com/releases/2026/07/260712011912.htm",
     "published": "2026-07-12T07:42:58.000Z",
     "date": "2026-07-12",
@@ -16943,7 +17125,7 @@
   },
   {
     "title": "Scientists warn invasive Asian mantises are threatening Europe's wildlife",
-    "title_es": "Scientists warn invasive Asian mantises are threatening Europe's wildlife",
+    "title_es": "Los científicos advierten de que las mantis asiáticas invasoras amenazan a la fauna europea",
     "url": "https://www.sciencedaily.com/releases/2026/07/260710003540.htm",
     "published": "2026-07-11T12:53:55.000Z",
     "date": "2026-07-11",
@@ -16959,7 +17141,7 @@
   },
   {
     "title": "Tiny Triassic Reptile Sheds Light on Early Lizard Evolution",
-    "title_es": "Tiny Triassic Reptile Sheds Light on Early Lizard Evolution",
+    "title_es": "Un pequeño reptil del Triásico arroja luz sobre la evolución temprana de los lagartos",
     "url": "https://www.sci.news/paleontology/cargninia-enigmatica-14909.html",
     "published": "2026-07-10T21:45:25.000Z",
     "date": "2026-07-10",
@@ -16975,7 +17157,7 @@
   },
   {
     "title": "AI-Driven Thermal Mapping and Management in 3D Integrated Photonic Circuits",
-    "title_es": "AI-Driven Thermal Mapping and Management in 3D Integrated Photonic Circuits",
+    "title_es": "Mapeo térmico y gestión basados en IA en circuitos fotónicos integrados en 3D",
     "url": "https://arxiv.org/abs/2607.07711",
     "published": "2026-07-10T04:00:00.000Z",
     "date": "2026-07-10",
@@ -17055,7 +17237,7 @@
   },
   {
     "title": "This alien planet never has sunrise or sunset. It may support life",
-    "title_es": "This alien planet never has sunrise or sunset. It may support life",
+    "title_es": "En este planeta alienígena nunca hay amaneceres ni atardeceres. Puede albergar vida",
     "url": "https://www.sciencedaily.com/releases/2026/07/260709160657.htm",
     "published": "2026-07-09T21:27:22.000Z",
     "date": "2026-07-09",
@@ -17063,7 +17245,7 @@
   },
   {
     "title": "New Species of Long-Necked Dinosaur Identified in Thailand",
-    "title_es": "New Species of Long-Necked Dinosaur Identified in Thailand",
+    "title_es": "Identificación de una nueva especie de dinosaurio de cuello largo en Tailandia",
     "url": "https://www.sci.news/paleontology/uragasaurus-kalasinensis-14906.html",
     "published": "2026-07-09T19:33:35.000Z",
     "date": "2026-07-09",
@@ -17071,7 +17253,7 @@
   },
   {
     "title": "Special relativity can warp chemical bonds – now we've seen it happen",
-    "title_es": "Special relativity can warp chemical bonds – now we've seen it happen",
+    "title_es": "La relatividad especial puede deformar los enlaces químicos: ahora hemos visto que sucede",
     "url": "https://www.newscientist.com/article/2533629-special-relativity-can-warp-chemical-bonds-now-weve-seen-it-happen/",
     "published": "2026-07-09T19:00:13.000Z",
     "date": "2026-07-09",
@@ -17079,7 +17261,7 @@
   },
   {
     "title": "Pixel-Precise Explainable Stress Indexing: A Semantic Segmentation Framework for Disease Severity Quantification in Field Crops",
-    "title_es": "Pixel-Precise Explainable Stress Indexing: A Semantic Segmentation Framework for Disease Severity Quantification in Field Crops",
+    "title_es": "Indexación explicable del estrés con precisión de píxel: un marco de segmentación semántica para la cuantificación de la gravedad de las enfermedades en los cultivos herbáceos",
     "url": "https://arxiv.org/abs/2607.06585",
     "published": "2026-07-09T04:00:00.000Z",
     "date": "2026-07-09",
@@ -17159,7 +17341,7 @@
   },
   {
     "title": "Rare goblin shark filmed alive for the first time in the deep sea",
-    "title_es": "Rare goblin shark filmed alive for the first time in the deep sea",
+    "title_es": "Grabado por primera vez un raro tiburón duende vivo en las profundidades marinas",
     "url": "https://www.sciencedaily.com/releases/2026/07/260708022208.htm",
     "published": "2026-07-08T23:00:05.000Z",
     "date": "2026-07-08",
@@ -17167,7 +17349,7 @@
   },
   {
     "title": "Ancient Turkish Cave Reveals Neanderthals and Homo sapiens Shared Same Way of Life",
-    "title_es": "Ancient Turkish Cave Reveals Neanderthals and Homo sapiens Shared Same Way of Life",
+    "title_es": "Una antigua cueva turca revela que los neandertales y el Homo sapiens compartían el mismo modo de vida",
     "url": "https://www.sci.news/archaeology/neanderthal-homo-sapiens-cultural-continuity-14904.html",
     "published": "2026-07-08T22:55:38.000Z",
     "date": "2026-07-08",
@@ -17175,7 +17357,7 @@
   },
   {
     "title": "The 4 best science-fiction shows of 2026 so far",
-    "title_es": "The 4 best science-fiction shows of 2026 so far",
+    "title_es": "Las 4 mejores series de ciencia ficción de 2026 hasta la fecha",
     "url": "https://www.newscientist.com/article/mg27136031-100-the-4-best-science-fiction-shows-of-2026-so-far/",
     "published": "2026-07-08T18:00:00.000Z",
     "date": "2026-07-08",
@@ -17183,7 +17365,7 @@
   },
   {
     "title": "New Scientist recommends a vital look at the science of fatherhood",
-    "title_es": "New Scientist recommends a vital look at the science of fatherhood",
+    "title_es": "New Scientist recomienda un análisis fundamental de la ciencia de la paternidad",
     "url": "https://www.newscientist.com/article/mg27136031-400-new-scientist-recommends-a-vital-look-at-the-science-of-fatherhood/",
     "published": "2026-07-08T18:00:00.000Z",
     "date": "2026-07-08",
@@ -17191,7 +17373,7 @@
   },
   {
     "title": "Proof of Execution: Runtime Verification for Governed AI Agent Actions",
-    "title_es": "Proof of Execution: Runtime Verification for Governed AI Agent Actions",
+    "title_es": "Prueba de ejecución: verificación en tiempo de ejecución de las acciones de los agentes de IA regulados",
     "url": "https://arxiv.org/abs/2607.05397",
     "published": "2026-07-08T04:00:00.000Z",
     "date": "2026-07-08",
@@ -17255,7 +17437,7 @@
   },
   {
     "title": "Incredible new material makes heat programmable",
-    "title_es": "Incredible new material makes heat programmable",
+    "title_es": "Un nuevo material increíble hace que el calor sea programable",
     "url": "https://www.sciencedaily.com/releases/2026/07/260707025046.htm",
     "published": "2026-07-07T23:28:50.000Z",
     "date": "2026-07-07",
@@ -17263,7 +17445,7 @@
   },
   {
     "title": "New Jurassic Fossil Reveals How Birds Lost Their Dinosaur Tails",
-    "title_es": "New Jurassic Fossil Reveals How Birds Lost Their Dinosaur Tails",
+    "title_es": "Un nuevo fósil del Jurásico revela cómo las aves perdieron las colas de dinosaurio",
     "url": "https://www.sci.news/paleontology/zhengheornis-buyu-14899.html",
     "published": "2026-07-07T22:05:09.000Z",
     "date": "2026-07-07",
@@ -17271,7 +17453,7 @@
   },
   {
     "title": "Peter Shor’s algorithm could break the internet – but he's not worried",
-    "title_es": "Peter Shor’s algorithm could break the internet – but he's not worried",
+    "title_es": "El algoritmo de Peter Shor podría acabar con Internet, pero a él no le preocupa",
     "url": "https://www.newscientist.com/article/2533218-peter-shors-algorithm-could-break-the-internet-but-hes-not-worried/",
     "published": "2026-07-07T18:00:57.000Z",
     "date": "2026-07-07",
@@ -17279,7 +17461,7 @@
   },
   {
     "title": "Crypto-Microeconomics: The Distribution of Bitcoin Wealth Among Diverse Economic Agents",
-    "title_es": "Crypto-Microeconomics: The Distribution of Bitcoin Wealth Among Diverse Economic Agents",
+    "title_es": "Criptomicroeconomía: la distribución de la riqueza del bitcoin entre diversos agentes económicos",
     "url": "https://arxiv.org/abs/2607.03646",
     "published": "2026-07-07T04:00:00.000Z",
     "date": "2026-07-07",
@@ -17343,7 +17525,7 @@
   },
   {
     "title": "Interstellar Comet 3I/ATLAS Likely Originated in Outskirts of Ancient Planetary System",
-    "title_es": "Interstellar Comet 3I/ATLAS Likely Originated in Outskirts of Ancient Planetary System",
+    "title_es": "Es probable que el cometa interestelar 3I/ATLAS se originara en las afueras de un antiguo sistema planetario",
     "url": "https://www.sci.news/astronomy/interstellar-comet-3i-atlas-outskirts-ancient-planetary-system-14896.html",
     "published": "2026-07-06T20:51:08.000Z",
     "date": "2026-07-06",
@@ -17351,7 +17533,7 @@
   },
   {
     "title": "Bumblebee facial movements give clues to their inner lives",
-    "title_es": "Bumblebee facial movements give clues to their inner lives",
+    "title_es": "Los movimientos faciales de los abejorros dan pistas sobre su vida interior",
     "url": "https://www.newscientist.com/article/2533149-bumblebee-facial-movements-give-clues-to-their-inner-lives/",
     "published": "2026-07-06T20:00:51.000Z",
     "date": "2026-07-06",
@@ -17359,7 +17541,7 @@
   },
   {
     "title": "Can the biggest problems in AI be solved by philosophy?",
-    "title_es": "Can the biggest problems in AI be solved by philosophy?",
+    "title_es": "¿Pueden resolverse los mayores problemas de la IA mediante la filosofía?",
     "url": "https://www.newscientist.com/article/2532588-can-the-biggest-problems-in-ai-be-solved-by-philosophy/",
     "published": "2026-07-06T06:00:42.000Z",
     "date": "2026-07-06",
@@ -17415,7 +17597,7 @@
   },
   {
     "title": "From cloning to gene-editing: the enduring legacy of Dolly the sheep",
-    "title_es": "From cloning to gene-editing: the enduring legacy of Dolly the sheep",
+    "title_es": "De la clonación a la edición genética: el perdurable legado de la oveja Dolly",
     "url": "https://www.nature.com/articles/d41586-026-02096-1",
     "published": "2026-07-06T00:00:00.000Z",
     "date": "2026-07-06",
@@ -17423,7 +17605,7 @@
   },
   {
     "title": "Homo floresiensis Probably Didn’t Hunt Stegodons or Use Fire",
-    "title_es": "Homo floresiensis Probably Didn’t Hunt Stegodons or Use Fire",
+    "title_es": "Es probable que el Homo floresiensis no cazara estegodontes ni usara el fuego",
     "url": "https://www.sci.news/othersciences/anthropology/homo-floresiensis-hunting-fire-use-14891.html",
     "published": "2026-07-05T13:25:26.000Z",
     "date": "2026-07-05",
@@ -17447,7 +17629,7 @@
   },
   {
     "title": "Biologists Build Synthetic Cell that Can Feed, Grow, Divide and Evolve",
-    "title_es": "Biologists Build Synthetic Cell that Can Feed, Grow, Divide and Evolve",
+    "title_es": "Unos biólogos crean una célula sintética que puede alimentarse, crecer, dividirse y evolucionar",
     "url": "https://www.sci.news/biology/synthetic-cell-14890.html",
     "published": "2026-07-04T22:33:40.000Z",
     "date": "2026-07-04",
@@ -17471,7 +17653,7 @@
   },
   {
     "title": "‘Hobbit’ hominins scavenged meat left over by Komodo dragons",
-    "title_es": "‘Hobbit’ hominins scavenged meat left over by Komodo dragons",
+    "title_es": "Los homínidos «hobbit» se alimentaban de los restos de carne que dejaban los dragones de Komodo",
     "url": "https://www.newscientist.com/article/2532777-hobbit-hominins-scavenged-meat-left-over-by-komodo-dragons/",
     "published": "2026-07-03T19:00:38.000Z",
     "date": "2026-07-03",
@@ -17479,7 +17661,7 @@
   },
   {
     "title": "TokenScope: Token-Level Explainability and Interpretability for Code-Oriented Tasks in Large Language Models",
-    "title_es": "TokenScope: Token-Level Explainability and Interpretability for Code-Oriented Tasks in Large Language Models",
+    "title_es": "TokenScope: explicabilidad e interpretabilidad a nivel de token para tareas orientadas al código en modelos de lenguaje grandes",
     "url": "https://arxiv.org/abs/2607.01235",
     "published": "2026-07-03T04:00:00.000Z",
     "date": "2026-07-03",
@@ -17487,7 +17669,7 @@
   },
   {
     "title": "Evocative photos of Canadian Arctic win New Scientist Editors Award",
-    "title_es": "Evocative photos of Canadian Arctic win New Scientist Editors Award",
+    "title_es": "Unas evocadoras fotos del Ártico canadiense ganan el Premio de los Editores de New Scientist",
     "url": "https://www.newscientist.com/article/2532503-evocative-photos-of-canadian-arctic-win-new-scientist-editors-award/",
     "published": "2026-07-03T00:05:34.000Z",
     "date": "2026-07-03",
@@ -17535,7 +17717,7 @@
   },
   {
     "title": "Scientists Recover Ancient Human DNA from Cave Walls",
-    "title_es": "Scientists Recover Ancient Human DNA from Cave Walls",
+    "title_es": "Científicos recuperan ADN humano antiguo de las paredes de una cueva",
     "url": "https://www.sci.news/othersciences/anthropology/ancient-human-dna-cave-walls-14889.html",
     "published": "2026-07-02T15:20:56.000Z",
     "date": "2026-07-02",
@@ -17543,7 +17725,7 @@
   },
   {
     "title": "Biologists Should Articulate Their Position on AI",
-    "title_es": "Biologists Should Articulate Their Position on AI",
+    "title_es": "Los biólogos deberían expresar su postura sobre la IA",
     "url": "https://undark.org/2026/07/02/opinion-biologists-leiden-declaration/",
     "published": "2026-07-02T07:07:00.000Z",
     "date": "2026-07-02",
@@ -17551,7 +17733,7 @@
   },
   {
     "title": "Constructive Alignment: Governing Preference Dynamics in Human-AI Interaction",
-    "title_es": "Constructive Alignment: Governing Preference Dynamics in Human-AI Interaction",
+    "title_es": "Alineación constructiva: cómo gestionar la dinámica de las preferencias en la interacción entre humanos e IA",
     "url": "https://arxiv.org/abs/2607.00001",
     "published": "2026-07-02T04:00:00.000Z",
     "date": "2026-07-02",
@@ -17623,7 +17805,7 @@
   },
   {
     "title": "83-Million-Year-Old Fossil Rewrites Timeline of Antarctica’s First Dinosaur Discovery",
-    "title_es": "83-Million-Year-Old Fossil Rewrites Timeline of Antarctica’s First Dinosaur Discovery",
+    "title_es": "Un fósil de 83 millones de años reescribe la cronología del primer descubrimiento de dinosaurios en la Antártida",
     "url": "https://www.sci.news/paleontology/antarctic-titanosaur-14888.html",
     "published": "2026-07-01T21:06:10.000Z",
     "date": "2026-07-01",
@@ -17631,7 +17813,7 @@
   },
   {
     "title": "Do you want your underwear with added probiotics?",
-    "title_es": "Do you want your underwear with added probiotics?",
+    "title_es": "¿Quieres tu ropa interior con probióticos añadidos?",
     "url": "https://www.newscientist.com/article/mg27136022-300-do-you-want-your-underwear-with-added-probiotics/",
     "published": "2026-07-01T18:00:00.000Z",
     "date": "2026-07-01",
@@ -17639,7 +17821,7 @@
   },
   {
     "title": "ASR-Agnostic Multimodal Spectrotemporal Modeling for Early Dementia Detection",
-    "title_es": "ASR-Agnostic Multimodal Spectrotemporal Modeling for Early Dementia Detection",
+    "title_es": "Modelado espectrotemporal multimodal independiente del reconocimiento automático del habla para la detección temprana de la demencia",
     "url": "https://arxiv.org/abs/2606.30646",
     "published": "2026-07-01T04:00:00.000Z",
     "date": "2026-07-01",
@@ -17711,7 +17893,7 @@
   },
   {
     "title": "Fossils from German Quarry Reveal New Subspecies of European Leopard",
-    "title_es": "Fossils from German Quarry Reveal New Subspecies of European Leopard",
+    "title_es": "Fósiles de una cantera alemana revelan una nueva subespecie de leopardo europeo",
     "url": "https://www.sci.news/paleontology/panthera-pardus-burgtonnae-14883.html",
     "published": "2026-06-30T21:54:52.000Z",
     "date": "2026-06-30",
@@ -17719,7 +17901,7 @@
   },
   {
     "title": "Scientists discover a completely different way to fight viruses",
-    "title_es": "Scientists discover a completely different way to fight viruses",
+    "title_es": "Los científicos descubren una forma completamente diferente de combatir los virus",
     "url": "https://www.sciencedaily.com/releases/2026/06/260630020534.htm",
     "published": "2026-06-30T20:18:00.000Z",
     "date": "2026-06-30",
@@ -17727,7 +17909,7 @@
   },
   {
     "title": "The world's fastest spider tops 3.5 metres per second",
-    "title_es": "The world's fastest spider tops 3.5 metres per second",
+    "title_es": "La araña más rápida del mundo alcanza los 3,5 metros por segundo",
     "url": "https://www.newscientist.com/article/2532086-the-worlds-fastest-spider-tops-3-5-metres-per-second/",
     "published": "2026-06-30T18:00:57.000Z",
     "date": "2026-06-30",
@@ -17735,7 +17917,7 @@
   },
   {
     "title": "On the Necessity of a Liquid Substrate for Mesh Intelligence",
-    "title_es": "On the Necessity of a Liquid Substrate for Mesh Intelligence",
+    "title_es": "Sobre la necesidad de un sustrato líquido para la inteligencia de malla",
     "url": "https://arxiv.org/abs/2606.28413",
     "published": "2026-06-30T04:00:00.000Z",
     "date": "2026-06-30",
@@ -17815,7 +17997,7 @@
   },
   {
     "title": "Early Saber-Toothed Cat Gets New Face after Decades of Mystery",
-    "title_es": "Early Saber-Toothed Cat Gets New Face after Decades of Mystery",
+    "title_es": "Un tigre dientes de sable primitivo adquiere un nuevo rostro tras décadas de misterio",
     "url": "https://www.sci.news/paleontology/adelphailurus-kansensis-14880.html",
     "published": "2026-06-29T22:20:24.000Z",
     "date": "2026-06-29",
@@ -17823,7 +18005,7 @@
   },
   {
     "title": "US government wants to have a useful quantum computer by 2028",
-    "title_es": "US government wants to have a useful quantum computer by 2028",
+    "title_es": "El Gobierno de EE. UU. quiere tener un ordenador cuántico útil para 2028",
     "url": "https://www.newscientist.com/article/2532173-us-government-wants-to-have-a-useful-quantum-computer-by-2028/",
     "published": "2026-06-29T18:00:11.000Z",
     "date": "2026-06-29",
@@ -17831,7 +18013,7 @@
   },
   {
     "title": "Formalizing Latent Thoughts: Four Axioms of Thought Representation in LLMs",
-    "title_es": "Formalizing Latent Thoughts: Four Axioms of Thought Representation in LLMs",
+    "title_es": "Formalización de los pensamientos latentes: cuatro axiomas de la representación del pensamiento en los LLM",
     "url": "https://arxiv.org/abs/2606.27378",
     "published": "2026-06-29T04:00:00.000Z",
     "date": "2026-06-29",
@@ -17903,7 +18085,7 @@
   },
   {
     "title": "New Research Traces Origins of Human Laughter",
-    "title_es": "New Research Traces Origins of Human Laughter",
+    "title_es": "Una nueva investigación rastrea los orígenes de la risa humana",
     "url": "https://www.sci.news/biology/human-laughter-origins-14876.html",
     "published": "2026-06-28T23:00:06.000Z",
     "date": "2026-06-28",
@@ -17919,7 +18101,7 @@
   },
   {
     "title": "Astronomers found two rare super puff planets lighter than cotton candy",
-    "title_es": "Astronomers found two rare super puff planets lighter than cotton candy",
+    "title_es": "Los astrónomos han descubierto dos raros planetas «superpuff» más ligeros que el algodón de azúcar",
     "url": "https://www.sciencedaily.com/releases/2026/06/260626124659.htm",
     "published": "2026-06-27T01:09:31.000Z",
     "date": "2026-06-27",
@@ -17943,7 +18125,7 @@
   },
   {
     "title": "Review: What Animals Can Teach Humans About Caregiving",
-    "title_es": "Review: What Animals Can Teach Humans About Caregiving",
+    "title_es": "Reseña: Lo que los animales pueden enseñar a los humanos sobre el cuidado de otros",
     "url": "https://undark.org/2026/06/26/book-review-creatures-guide-to-caring/",
     "published": "2026-06-26T20:00:00.000Z",
     "date": "2026-06-26",
@@ -17951,7 +18133,7 @@
   },
   {
     "title": "Distant Cousin of Crocodiles Stalked Brazil 240 Million Years Ago",
-    "title_es": "Distant Cousin of Crocodiles Stalked Brazil 240 Million Years Ago",
+    "title_es": "Un primo lejano de los cocodrilos merodeaba por Brasil hace 240 millones de años",
     "url": "https://www.sci.news/paleontology/silescelida-acristata-14875.html",
     "published": "2026-06-26T19:41:26.000Z",
     "date": "2026-06-26",
@@ -17959,7 +18141,7 @@
   },
   {
     "title": "Europe’s heatwave is the hottest and most humid ever",
-    "title_es": "Europe’s heatwave is the hottest and most humid ever",
+    "title_es": "La ola de calor de Europa es la más calurosa y húmeda de la historia",
     "url": "https://www.newscientist.com/article/2531992-europes-heatwave-is-the-hottest-and-most-humid-ever/",
     "published": "2026-06-26T05:00:51.000Z",
     "date": "2026-06-26",
@@ -17967,7 +18149,7 @@
   },
   {
     "title": "Benchmarking Open-Weight Foundation Models for Global AI Technical Governance",
-    "title_es": "Benchmarking Open-Weight Foundation Models for Global AI Technical Governance",
+    "title_es": "Evaluación comparativa de modelos fundacionales de peso abierto para la gobernanza técnica global de la IA",
     "url": "https://arxiv.org/abs/2606.26099",
     "published": "2026-06-26T04:00:00.000Z",
     "date": "2026-06-26",
@@ -18031,7 +18213,7 @@
   },
   {
     "title": "Ancient DNA Sheds Light on Final Chapter of Neanderthal Life in Northwestern Europe",
-    "title_es": "Ancient DNA Sheds Light on Final Chapter of Neanderthal Life in Northwestern Europe",
+    "title_es": "El ADN antiguo arroja luz sobre el capítulo final de la vida de los neandertales en el noroeste de Europa",
     "url": "https://www.sci.news/othersciences/anthropology/western-neanderthals-14873.html",
     "published": "2026-06-25T19:18:23.000Z",
     "date": "2026-06-25",
@@ -18039,7 +18221,7 @@
   },
   {
     "title": "The MAHA Movement’s Worrisome Embrace of Ibogaine",
-    "title_es": "The MAHA Movement’s Worrisome Embrace of Ibogaine",
+    "title_es": "La preocupante adopción de la ibogaína por parte del movimiento MAHA",
     "url": "https://undark.org/2026/06/25/opinion-maha-ibogaine-addiction/",
     "published": "2026-06-25T18:05:34.000Z",
     "date": "2026-06-25",
@@ -18047,7 +18229,7 @@
   },
   {
     "title": "The race to understand how and when Thwaites glacier will collapse",
-    "title_es": "The race to understand how and when Thwaites glacier will collapse",
+    "title_es": "La carrera por entender cómo y cuándo se derrumbará el glaciar Thwaites",
     "url": "https://www.newscientist.com/article/2526630-the-race-to-understand-how-and-when-thwaites-glacier-will-collapse/",
     "published": "2026-06-25T15:59:05.000Z",
     "date": "2026-06-25",
@@ -18055,7 +18237,7 @@
   },
   {
     "title": "Graph-Based Phonetic Error Correction of Noisy ASR",
-    "title_es": "Graph-Based Phonetic Error Correction of Noisy ASR",
+    "title_es": "Corrección de errores fonéticos basada en grafos en el reconocimiento automático de voz con ruido",
     "url": "https://arxiv.org/abs/2606.24889",
     "published": "2026-06-25T04:00:00.000Z",
     "date": "2026-06-25",
@@ -18135,7 +18317,7 @@
   },
   {
     "title": "Publisher Correction: In situ nanocrystal confinement for efficient blue perovskite LEDs",
-    "title_es": "Publisher Correction: In situ nanocrystal confinement for efficient blue perovskite LEDs",
+    "title_es": "Corrección del editor: Confinamiento «in situ» de nanocristales para LED de perovskita azules eficientes",
     "url": "https://www.nature.com/articles/s41586-026-10829-5",
     "published": "2026-06-25T00:00:00.000Z",
     "date": "2026-06-25",
@@ -18143,7 +18325,7 @@
   },
   {
     "title": "Convergence of Nekrasov instanton sum with adjoint matter, by Bruno Le Floch",
-    "title_es": "Convergence of Nekrasov instanton sum with adjoint matter, by Bruno Le Floch",
+    "title_es": "Convergencia de la suma de instantones de Nekrasov con materia adjunta, por Bruno Le Floch",
     "url": "https://scipost.org/scipostphyscore.9.2.038",
     "published": "2026-06-25T00:00:00.000Z",
     "date": "2026-06-25",
@@ -18152,7 +18334,7 @@
   },
   {
     "title": "Hold the onions – and see if they make you cry",
-    "title_es": "Hold the onions – and see if they make you cry",
+    "title_es": "Sujeta las cebollas y comprueba si te hacen llorar",
     "url": "https://www.newscientist.com/article/mg27036012-700-hold-the-onions-and-see-if-they-make-you-cry/",
     "published": "2026-06-24T18:00:00.000Z",
     "date": "2026-06-24",
@@ -18160,7 +18342,7 @@
   },
   {
     "title": "The best sci-fi novel in 2026 so far – plus 6 other great reads",
-    "title_es": "The best sci-fi novel in 2026 so far – plus 6 other great reads",
+    "title_es": "La mejor novela de ciencia ficción de 2026 hasta la fecha, además de otras 6 lecturas fantásticas",
     "url": "https://www.newscientist.com/article/mg27036014-200-the-best-sci-fi-novel-in-2026-so-far-plus-6-other-great-reads/",
     "published": "2026-06-24T18:00:00.000Z",
     "date": "2026-06-24",
@@ -18168,7 +18350,7 @@
   },
   {
     "title": "Advocacy Groups Express Mixed Views on Embryo Editing",
-    "title_es": "Advocacy Groups Express Mixed Views on Embryo Editing",
+    "title_es": "Los grupos de defensa expresan opiniones encontradas sobre la modificación de embriones",
     "url": "https://undark.org/2026/06/24/embryo-editing-disease-advocacy/",
     "published": "2026-06-24T07:01:00.000Z",
     "date": "2026-06-24",
@@ -18176,7 +18358,7 @@
   },
   {
     "title": "Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models, World Modelling, and State Space Models for Code",
-    "title_es": "Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models, World Modelling, and State Space Models for Code",
+    "title_es": "Más allá del horizonte autorregresivo: un estudio exhaustivo de los modelos de difusión, el modelado del mundo y los modelos de espacio de estados para código",
     "url": "https://arxiv.org/abs/2606.23690",
     "published": "2026-06-24T04:00:00.000Z",
     "date": "2026-06-24",
@@ -18248,7 +18430,7 @@
   },
   {
     "title": "Huge crater in Australia may be the oldest impact structure on Earth",
-    "title_es": "Huge crater in Australia may be the oldest impact structure on Earth",
+    "title_es": "Un enorme cráter en Australia podría ser la estructura de impacto más antigua de la Tierra",
     "url": "https://www.newscientist.com/article/2531525-huge-crater-in-australia-may-be-the-oldest-impact-structure-on-earth/",
     "published": "2026-06-23T23:00:24.000Z",
     "date": "2026-06-23",
@@ -18256,7 +18438,7 @@
   },
   {
     "title": "New Feathered Dinosaur from China Had Peacock-Like Tail",
-    "title_es": "New Feathered Dinosaur from China Had Peacock-Like Tail",
+    "title_es": "Un nuevo dinosaurio emplumado de China tenía una cola parecida a la de un pavo real",
     "url": "https://www.sci.news/paleontology/changzhousaurus-sinensis-14868.html",
     "published": "2026-06-23T22:45:03.000Z",
     "date": "2026-06-23",
@@ -18328,7 +18510,7 @@
   },
   {
     "title": "Interstellar Comet 3I/ATLAS Formed Up To 12 Billion Years Ago, New Observations Suggest",
-    "title_es": "Interstellar Comet 3I/ATLAS Formed Up To 12 Billion Years Ago, New Observations Suggest",
+    "title_es": "Nuevas observaciones sugieren que el cometa interestelar 3I/ATLAS se formó hace hasta 12 000 millones de años",
     "url": "https://www.sci.news/astronomy/interstellar-comet-3i-atlas-isotopic-ratios-14865.html",
     "published": "2026-06-22T23:11:24.000Z",
     "date": "2026-06-22",
@@ -18336,7 +18518,7 @@
   },
   {
     "title": "Woman with Alzheimer's starts conversing again after taking psilocybin",
-    "title_es": "Woman with Alzheimer's starts conversing again after taking psilocybin",
+    "title_es": "Una mujer con alzhéimer vuelve a conversar después de tomar psilocibina",
     "url": "https://www.newscientist.com/article/2531319-woman-with-alzheimers-starts-conversing-again-after-taking-psilocybin/",
     "published": "2026-06-22T18:00:24.000Z",
     "date": "2026-06-22",
@@ -18424,7 +18606,7 @@
   },
   {
     "title": "Rational $Q$-systems for integrable spin chains without $U(1)$ symmetry, by Yunfeng Jiang, Yi-Chao Liu, Yuan Miao, Zi-Xi Tan",
-    "title_es": "Rational $Q$-systems for integrable spin chains without $U(1)$ symmetry, by Yunfeng Jiang, Yi-Chao Liu, Yuan Miao, Zi-Xi Tan",
+    "title_es": "Sistemas $Q$-racionales para cadenas de espín integrables sin simetría $U(1)$, por Yunfeng Jiang, Yi-Chao Liu, Yuan Miao, Zi-Xi Tan",
     "url": "https://scipost.org/scipostphys.20.6.175",
     "published": "2026-06-22T00:00:00.000Z",
     "date": "2026-06-22",
@@ -18465,7 +18647,7 @@
   },
   {
     "title": "113-Million-Year-Old Pterosaur Fossil Reveals What Flying Reptiles Ate",
-    "title_es": "113-Million-Year-Old Pterosaur Fossil Reveals What Flying Reptiles Ate",
+    "title_es": "Un fósil de pterosaurio de 113 millones de años revela qué comían los reptiles voladores",
     "url": "https://www.sci.news/paleontology/anhanguerid-pterosaur-wing-14860.html",
     "published": "2026-06-19T22:36:27.000Z",
     "date": "2026-06-19",
@@ -18473,7 +18655,7 @@
   },
   {
     "title": "Faecal transplant makes the brains of old mice act young again",
-    "title_es": "Faecal transplant makes the brains of old mice act young again",
+    "title_es": "El trasplante fecal hace que los cerebros de los ratones mayores vuelvan a comportarse como jóvenes",
     "url": "https://www.newscientist.com/article/2531241-faecal-transplant-makes-the-brains-of-old-mice-act-young-again/",
     "published": "2026-06-19T17:48:29.000Z",
     "date": "2026-06-19",
@@ -18481,7 +18663,7 @@
   },
   {
     "title": "We've found a mysterious substance on Titan and Pluto",
-    "title_es": "We've found a mysterious substance on Titan and Pluto",
+    "title_es": "Hemos encontrado una sustancia misteriosa en Titán y Plutón",
     "url": "https://www.newscientist.com/article/2531107-weve-found-a-mysterious-substance-on-titan-and-pluto/",
     "published": "2026-06-19T17:00:01.000Z",
     "date": "2026-06-19",
@@ -18489,7 +18671,7 @@
   },
   {
     "title": "Interview: California Lawmaker Calls for a Peptide Working Group",
-    "title_es": "Interview: California Lawmaker Calls for a Peptide Working Group",
+    "title_es": "Entrevista: Un legislador de California pide la creación de un grupo de trabajo sobre los péptidos",
     "url": "https://undark.org/2026/06/19/interview-joe-patterson-peptides/",
     "published": "2026-06-19T07:43:00.000Z",
     "date": "2026-06-19",
@@ -18497,7 +18679,7 @@
   },
   {
     "title": "Supporting Design Decisions in Rule-Based Model Transformations",
-    "title_es": "Supporting Design Decisions in Rule-Based Model Transformations",
+    "title_es": "Apoyo a las decisiones de diseño en las transformaciones de modelos basadas en reglas",
     "url": "https://arxiv.org/abs/2606.19342",
     "published": "2026-06-19T04:00:00.000Z",
     "date": "2026-06-19",
@@ -18577,7 +18759,7 @@
   },
   {
     "title": "Topological fine structure of an energy band, by Hui Liu, Cosma Fulga, Emil J. Bergholtz, Janos Asboth",
-    "title_es": "Topological fine structure of an energy band, by Hui Liu, Cosma Fulga, Emil J. Bergholtz, Janos Asboth",
+    "title_es": "Estructura topológica fina de una banda de energía, por Hui Liu, Cosma Fulga, Emil J. Bergholtz, Janos Asboth",
     "url": "https://scipost.org/scipostphys.20.6.172",
     "published": "2026-06-19T00:00:00.000Z",
     "date": "2026-06-19",
@@ -18586,7 +18768,7 @@
   },
   {
     "title": "A sine-square deformation approach to quantum critical points in one-dimensional systems, by Yuki Miyazaki, Shiori Tanigawa, Giacomo Marmorini, Nobuo Furukawa, Daisuke Yamamoto",
-    "title_es": "A sine-square deformation approach to quantum critical points in one-dimensional systems, by Yuki Miyazaki, Shiori Tanigawa, Giacomo Marmorini, Nobuo Furukawa, Daisuke Yamamoto",
+    "title_es": "Un enfoque de deformación sinusoidal al cuadrado para los puntos críticos cuánticos en sistemas unidimensionales, por Yuki Miyazaki, Shiori Tanigawa, Giacomo Marmorini, Nobuo Furukawa, Daisuke Yamamoto",
     "url": "https://scipost.org/scipostphys.20.6.174",
     "published": "2026-06-19T00:00:00.000Z",
     "date": "2026-06-19",
@@ -18595,7 +18777,7 @@
   },
   {
     "title": "125-Million-Year-Old Crocodile Relative Reveals Its True Colors",
-    "title_es": "125-Million-Year-Old Crocodile Relative Reveals Its True Colors",
+    "title_es": "Un pariente del cocodrilo de 125 millones de años revela sus verdaderos colores",
     "url": "https://www.sci.news/paleontology/montsecosuchus-depereti-14858.html",
     "published": "2026-06-18T23:48:14.000Z",
     "date": "2026-06-18",
@@ -18603,7 +18785,7 @@
   },
   {
     "title": "Remarkable fossils rewrite the story of how animals conquered the land",
-    "title_es": "Remarkable fossils rewrite the story of how animals conquered the land",
+    "title_es": "Unos fósiles extraordinarios reescriben la historia de cómo los animales conquistaron la tierra",
     "url": "https://www.newscientist.com/article/2531039-remarkable-fossils-rewrite-the-story-of-how-animals-conquered-the-land/",
     "published": "2026-06-18T19:00:31.000Z",
     "date": "2026-06-18",
@@ -18619,7 +18801,7 @@
   },
   {
     "title": "ATIM: An ACT-R-Based Task Interface Model for Predicting Operator Action Time in Digital Nuclear Control Rooms",
-    "title_es": "ATIM: An ACT-R-Based Task Interface Model for Predicting Operator Action Time in Digital Nuclear Control Rooms",
+    "title_es": "ATIM: Un modelo de interfaz de tareas basado en ACT-R para predecir el tiempo de acción del operador en salas de control nucleares digitales",
     "url": "https://arxiv.org/abs/2606.18254",
     "published": "2026-06-18T04:00:00.000Z",
     "date": "2026-06-18",
@@ -18667,7 +18849,7 @@
   },
   {
     "title": "Consciousness is Not Exclusive to Earth’s Biology, Philosophers Argue",
-    "title_es": "Consciousness is Not Exclusive to Earth’s Biology, Philosophers Argue",
+    "title_es": "Los filósofos argumentan que la conciencia no es exclusiva de la biología terrestre",
     "url": "https://www.sci.news/othersciences/philosophy/substrate-flexible-consciousness-14855.html",
     "published": "2026-06-17T22:48:03.000Z",
     "date": "2026-06-17",
@@ -18675,7 +18857,7 @@
   },
   {
     "title": "The bigger the lizard, the bigger the Wiki page, discovers ecologist",
-    "title_es": "The bigger the lizard, the bigger the Wiki page, discovers ecologist",
+    "title_es": "Un ecólogo descubre que cuanto más grande es el lagarto, más grande es su página de la Wikipedia",
     "url": "https://www.newscientist.com/article/mg27036002-200-the-bigger-the-lizard-the-bigger-the-wiki-page-discovers-ecologist/",
     "published": "2026-06-17T18:00:00.000Z",
     "date": "2026-06-17",
@@ -18683,7 +18865,7 @@
   },
   {
     "title": "Correct When Paired, Wrong When Split: Decoupling and Editing Modality-Specific Neurons in MLLMs",
-    "title_es": "Correct When Paired, Wrong When Split: Decoupling and Editing Modality-Specific Neurons in MLLMs",
+    "title_es": "Correcto cuando están emparejadas, incorrecto cuando están separadas: desacoplamiento y edición de neuronas específicas de la modalidad en los MLLM",
     "url": "https://arxiv.org/abs/2606.17057",
     "published": "2026-06-17T04:00:00.000Z",
     "date": "2026-06-17",
@@ -18771,7 +18953,7 @@
   },
   {
     "title": "New Duck-Billed Dinosaur Unearthed in Romania",
-    "title_es": "New Duck-Billed Dinosaur Unearthed in Romania",
+    "title_es": "Descubrimiento de un nuevo dinosaurio de pico de pato en Rumanía",
     "url": "https://www.sci.news/paleontology/kryptohadros-kallaiae-14850.html",
     "published": "2026-06-16T21:19:42.000Z",
     "date": "2026-06-16",
@@ -18779,7 +18961,7 @@
   },
   {
     "title": "The secrets to keeping your brain sharp in old age",
-    "title_es": "The secrets to keeping your brain sharp in old age",
+    "title_es": "Los secretos para mantener el cerebro ágil en la vejez",
     "url": "https://www.newscientist.com/article/2529259-the-secrets-to-keeping-your-brain-sharp-in-old-age/",
     "published": "2026-06-16T16:00:58.000Z",
     "date": "2026-06-16",
@@ -18787,7 +18969,7 @@
   },
   {
     "title": "A quantum state that lasts forever may finally be within our grasp",
-    "title_es": "A quantum state that lasts forever may finally be within our grasp",
+    "title_es": "Un estado cuántico que dura para siempre podría estar finalmente a nuestro alcance",
     "url": "https://www.newscientist.com/article/2529039-a-quantum-state-that-lasts-forever-may-finally-be-within-our-grasp/",
     "published": "2026-06-16T14:00:05.000Z",
     "date": "2026-06-16",
@@ -18795,7 +18977,7 @@
   },
   {
     "title": "Technology is changing our perspective on nature – at every scale",
-    "title_es": "Technology is changing our perspective on nature – at every scale",
+    "title_es": "La tecnología está cambiando nuestra perspectiva sobre la naturaleza, a todas las escalas.",
     "url": "https://www.newscientist.com/article/2530330-technology-is-changing-our-perspective-on-nature-at-every-scale/",
     "published": "2026-06-16T09:00:29.000Z",
     "date": "2026-06-16",
@@ -18803,7 +18985,7 @@
   },
   {
     "title": "Alien messages may have reached Earth without us realizing it",
-    "title_es": "Alien messages may have reached Earth without us realizing it",
+    "title_es": "Es posible que hayan llegado mensajes extraterrestres a la Tierra sin que nos diéramos cuenta",
     "url": "https://www.sciencedaily.com/releases/2026/06/260615033851.htm",
     "published": "2026-06-16T08:11:57.000Z",
     "date": "2026-06-16",
@@ -18811,7 +18993,7 @@
   },
   {
     "title": "Making Sense of Data From Wearable Health Trackers",
-    "title_es": "Making Sense of Data From Wearable Health Trackers",
+    "title_es": "Cómo interpretar los datos de los dispositivos portátiles de seguimiento de la salud",
     "url": "https://undark.org/2026/06/16/opinion-wearable-health-tracker-data/",
     "published": "2026-06-16T07:41:00.000Z",
     "date": "2026-06-16",
@@ -18819,7 +19001,7 @@
   },
   {
     "title": "Knowledge-Based Zero-Replay Debugging of Multi-Agent LLM Traces",
-    "title_es": "Knowledge-Based Zero-Replay Debugging of Multi-Agent LLM Traces",
+    "title_es": "Depuración basada en el conocimiento sin repeticiones de los rastreos de LLM multiagente",
     "url": "https://arxiv.org/abs/2606.14805",
     "published": "2026-06-16T04:00:00.000Z",
     "date": "2026-06-16",
@@ -18883,7 +19065,7 @@
   },
   {
     "title": "Robustness of the Kohn-Luttinger mechanism against symmetry breaking, by Amir Dalal, Jonathan Ruhman, Vladyslav Kozii",
-    "title_es": "Robustness of the Kohn-Luttinger mechanism against symmetry breaking, by Amir Dalal, Jonathan Ruhman, Vladyslav Kozii",
+    "title_es": "Robustez del mecanismo de Kohn-Luttinger frente a la ruptura de simetría, por Amir Dalal, Jonathan Ruhman y Vladyslav Kozii",
     "url": "https://scipost.org/scipostphyscore.9.2.034",
     "published": "2026-06-16T00:00:00.000Z",
     "date": "2026-06-16",
@@ -18892,7 +19074,7 @@
   },
   {
     "title": "Fossils from Chinese Cave Fill Crucial Gap in History of Gigantopithecus blacki",
-    "title_es": "Fossils from Chinese Cave Fill Crucial Gap in History of Gigantopithecus blacki",
+    "title_es": "Fósiles de una cueva china cubren un vacío crucial en la historia del Gigantopithecus blacki",
     "url": "https://www.sci.news/paleontology/gigantopithecus-blacki-14847.html",
     "published": "2026-06-15T20:38:45.000Z",
     "date": "2026-06-15",
@@ -18900,7 +19082,7 @@
   },
   {
     "title": "We may have finally solved cosmology's chicken-or-the-egg problem",
-    "title_es": "We may have finally solved cosmology's chicken-or-the-egg problem",
+    "title_es": "Puede que por fin hayamos resuelto el problema cosmológico de la gallina o el huevo",
     "url": "https://www.newscientist.com/article/2530220-we-may-have-finally-solved-cosmologys-chicken-or-the-egg-problem/",
     "published": "2026-06-15T09:00:57.000Z",
     "date": "2026-06-15",
@@ -18908,7 +19090,7 @@
   },
   {
     "title": "A Deep Reinforcement Learning (DRL)-Based Transformer Method for Solving the Open Shop Scheduling Problem",
-    "title_es": "A Deep Reinforcement Learning (DRL)-Based Transformer Method for Solving the Open Shop Scheduling Problem",
+    "title_es": "Un método de transformador basado en el aprendizaje por refuerzo profundo (DRL) para resolver el problema de la programación de talleres abiertos",
     "url": "https://arxiv.org/abs/2606.13682",
     "published": "2026-06-15T04:00:00.000Z",
     "date": "2026-06-15",
@@ -18988,7 +19170,7 @@
   },
   {
     "title": "Strong zero modes in integrable spin-$S$ chains, by Fabian H. L. Essler, Paul Fendley, Eric Vernier",
-    "title_es": "Strong zero modes in integrable spin-$S$ chains, by Fabian H. L. Essler, Paul Fendley, Eric Vernier",
+    "title_es": "«Strong zero modes in integrable spin-$S$ chains», de Fabian H. L. Essler, Paul Fendley y Eric Vernier",
     "url": "https://scipost.org/scipostphys.20.6.164",
     "published": "2026-06-15T00:00:00.000Z",
     "date": "2026-06-15",
@@ -18997,7 +19179,7 @@
   },
   {
     "title": "Honey bees have their own personal flight paths and fly them with stunning precision",
-    "title_es": "Honey bees have their own personal flight paths and fly them with stunning precision",
+    "title_es": "Las abejas melíferas tienen sus propias rutas de vuelo personales y las recorren con una precisión asombrosa.",
     "url": "https://www.sciencedaily.com/releases/2026/06/260614011857.htm",
     "published": "2026-06-14T21:25:28.000Z",
     "date": "2026-06-14",
@@ -19005,7 +19187,7 @@
   },
   {
     "title": "Entomologists Reconstruct Evolutionary History of Millipedes",
-    "title_es": "Entomologists Reconstruct Evolutionary History of Millipedes",
+    "title_es": "Los entomólogos reconstruyen la historia evolutiva de los milpiés",
     "url": "https://www.sci.news/biology/evolutionary-history-millipedes-14842.html",
     "published": "2026-06-14T12:51:23.000Z",
     "date": "2026-06-14",
@@ -19037,7 +19219,7 @@
   },
   {
     "title": "In California, a Plan to Help Wildlife Cross a Busy Freeway",
-    "title_es": "In California, a Plan to Help Wildlife Cross a Busy Freeway",
+    "title_es": "En California, un plan para ayudar a los animales salvajes a cruzar una autopista muy transitada",
     "url": "https://undark.org/2026/06/12/california-wildlife-crossing/",
     "published": "2026-06-12T17:50:24.000Z",
     "date": "2026-06-12",
@@ -19045,7 +19227,7 @@
   },
   {
     "title": "The relationship recession is even bigger for Gen Z than we thought",
-    "title_es": "The relationship recession is even bigger for Gen Z than we thought",
+    "title_es": "La recesión en las relaciones es aún mayor para la generación Z de lo que pensábamos",
     "url": "https://www.newscientist.com/article/2530237-the-relationship-recession-is-even-bigger-for-gen-z-than-we-thought/",
     "published": "2026-06-12T17:00:59.000Z",
     "date": "2026-06-12",
@@ -19053,7 +19235,7 @@
   },
   {
     "title": "Astronomers May Have Found Supernova Remnant near Milky Way’s Central Black Hole",
-    "title_es": "Astronomers May Have Found Supernova Remnant near Milky Way’s Central Black Hole",
+    "title_es": "Es posible que los astrónomos hayan encontrado un resto de supernova cerca del agujero negro central de la Vía Láctea",
     "url": "https://www.sci.news/astronomy/sagittarius-c-supernova-remnant-14841.html",
     "published": "2026-06-12T15:43:13.000Z",
     "date": "2026-06-12",
@@ -19061,7 +19243,7 @@
   },
   {
     "title": "How to sparkle in conversation with strangers",
-    "title_es": "How to sparkle in conversation with strangers",
+    "title_es": "Cómo brillar en una conversación con desconocidos",
     "url": "https://www.newscientist.com/article/2530034-how-to-sparkle-in-conversation-with-strangers/",
     "published": "2026-06-12T09:00:50.000Z",
     "date": "2026-06-12",
@@ -19069,7 +19251,7 @@
   },
   {
     "title": "AI SciBrief as a Gateway to Research: A Framework for Onboarding Students into New Research Areas",
-    "title_es": "AI SciBrief as a Gateway to Research: A Framework for Onboarding Students into New Research Areas",
+    "title_es": "AI SciBrief como puerta de entrada a la investigación: un marco para incorporar a los estudiantes a nuevas áreas de investigación",
     "url": "https://arxiv.org/abs/2606.12413",
     "published": "2026-06-12T04:00:00.000Z",
     "date": "2026-06-12",
@@ -19125,7 +19307,7 @@
   },
   {
     "title": "New Species of Ancient Bear-Dog Identified in Spain",
-    "title_es": "New Species of Ancient Bear-Dog Identified in Spain",
+    "title_es": "Identificación de una nueva especie de antiguo oso-perro en España",
     "url": "https://www.sci.news/paleontology/paludocyon-moyasolai-14840.html",
     "published": "2026-06-11T21:46:18.000Z",
     "date": "2026-06-11",
@@ -19133,7 +19315,7 @@
   },
   {
     "title": "Automated Scoring of Arabic Text Using Large Language Models: A Literature Review",
-    "title_es": "Automated Scoring of Arabic Text Using Large Language Models: A Literature Review",
+    "title_es": "Puntuación automatizada de textos en árabe mediante modelos de lenguaje grandes: una revisión bibliográfica",
     "url": "https://arxiv.org/abs/2606.09830",
     "published": "2026-06-11T04:00:00.000Z",
     "date": "2026-06-11",
@@ -19221,7 +19403,7 @@
   },
   {
     "title": "Study: Cave Lions were Distinct Species that Occasionally Bred with Ancestors of Today’s Lions",
-    "title_es": "Study: Cave Lions were Distinct Species that Occasionally Bred with Ancestors of Today’s Lions",
+    "title_es": "Estudio: Los leones de las cavernas eran una especie distinta que ocasionalmente se cruzaba con los ancestros de los leones actuales",
     "url": "https://www.sci.news/paleontology/cave-lions-14837.html",
     "published": "2026-06-10T22:54:32.000Z",
     "date": "2026-06-10",
@@ -19229,7 +19411,7 @@
   },
   {
     "title": "Fully autonomous drones have killed human soldiers for the first time",
-    "title_es": "Fully autonomous drones have killed human soldiers for the first time",
+    "title_es": "Los drones totalmente autónomos han matado a soldados humanos por primera vez",
     "url": "https://www.newscientist.com/article/2529849-fully-autonomous-drones-have-killed-human-soldiers-for-the-first-time/",
     "published": "2026-06-10T13:00:23.000Z",
     "date": "2026-06-10",
@@ -19237,7 +19419,7 @@
   },
   {
     "title": "Robots are about to overtake armed soldiers as the deciders of war",
-    "title_es": "Robots are about to overtake armed soldiers as the deciders of war",
+    "title_es": "Los robots están a punto de superar a los soldados armados como determinantes de la guerra",
     "url": "https://www.newscientist.com/article/2529267-robots-are-about-to-overtake-armed-soldiers-as-the-deciders-of-war/",
     "published": "2026-06-10T06:00:55.000Z",
     "date": "2026-06-10",
@@ -19325,7 +19507,7 @@
   },
   {
     "title": "Fossil Discovery in Patagonia Reveals New Species of Horned Turtle",
-    "title_es": "Fossil Discovery in Patagonia Reveals New Species of Horned Turtle",
+    "title_es": "Un hallazgo fósil en la Patagonia revela una nueva especie de tortuga con cuernos",
     "url": "https://www.sci.news/paleontology/patagoniaemys-aeschyli-14832.html",
     "published": "2026-06-09T21:31:30.000Z",
     "date": "2026-06-09",
@@ -19333,7 +19515,7 @@
   },
   {
     "title": "Byzantine Cheap Talk: Adversarial Resilience and Topology Effects in LLM Coordination Games",
-    "title_es": "Byzantine Cheap Talk: Adversarial Resilience and Topology Effects in LLM Coordination Games",
+    "title_es": "La palabrería bizantina: resiliencia adversaria y efectos topológicos en los juegos de coordinación de los LLM",
     "url": "https://arxiv.org/abs/2606.07790",
     "published": "2026-06-09T04:00:00.000Z",
     "date": "2026-06-09",
@@ -19405,7 +19587,7 @@
   },
   {
     "title": "Ornithologists Describe New Bird Species from Remote Indonesian Islands",
-    "title_es": "Ornithologists Describe New Bird Species from Remote Indonesian Islands",
+    "title_es": "Ornitólogos describen nuevas especies de aves de islas remotas de Indonesia",
     "url": "https://www.sci.news/biology/rhipidura-laguceria-14829.html",
     "published": "2026-06-08T20:55:01.000Z",
     "date": "2026-06-08",
@@ -20987,6 +21169,15 @@
     "date": "2026-05-20",
     "source": "Science News Explores",
     "published": "2026-05-20T00:00:00.000Z"
+  },
+  {
+    "title": "Emergent hydrodynamics in an exclusion process with long-range interactions, by Ali Zahra, Jerome Dubail, Gunter M. Schütz",
+    "title_es": "Emergent hydrodynamics in an exclusion process with long-range interactions, by Ali Zahra, Jerome Dubail, Gunter M. Schütz",
+    "url": "https://scipost.org/scipostphys.20.5.141",
+    "published": "2026-05-20T00:00:00.000Z",
+    "date": "2026-05-20",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.20.5.141"
   },
   {
     "title": "New Jurassic Pterosaur Unearthed in Germany",
@@ -80685,14 +80876,6 @@
     "date": "",
     "published": "",
     "source": "NASA APOD"
-  },
-  {
-    "title": "Emergent hydrodynamics in an exclusion process with long-range interactions, by Ali Zahra, Jerome Dubail, Gunter M. Schütz",
-    "title_es": "Emergent hydrodynamics in an exclusion process with long-range interactions, by Ali Zahra, Jerome Dubail, Gunter M. Schütz",
-    "url": "https://scipost.org/scipostphys.20.5.141",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
   },
   {
     "title": "A Collision of Galaxy Clusters",
