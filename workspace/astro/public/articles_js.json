@@ -24,11 +24,11 @@
     "source": "CNIO"
   },
   {
-    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-    "title_es": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-    "published": "2026-12-25T05:05:00.000Z",
-    "date": "2026-12-25",
+    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "title_es": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "published": "2026-12-26T05:05:00.000Z",
+    "date": "2026-12-26",
     "source": "NASA (Top News)"
   },
   {
@@ -64,10 +64,10 @@
     "source": "ScienceDaily (Top)"
   },
   {
-    "title": "Which molecular properties allow us to detect smells? It depends on the smell",
-    "title_es": "Which molecular properties allow us to detect smells? It depends on the smell",
-    "url": "https://phys.org/news/2026-12-molecular-properties.html",
-    "published": "2026-12-25T12:00:01.000Z",
+    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+    "title_es": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+    "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+    "published": "2026-12-25T20:20:01.000Z",
     "date": "2026-12-25",
     "source": "Phys.org (Latest)"
   },
@@ -128,121 +128,107 @@
     "source": "Newton (Derivada)"
   },
   {
-    "title": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
-    "title_es": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
-    "url": "https://doi.org/10.1371/journal.pbio.3004168",
-    "doi": "10.1371/journal.pbio.3004168",
-    "source": "PLOS Biology",
-    "date": "2026-12-22",
-    "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004168",
-    "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pbio.3004168"
-    ]
-  },
-  {
-    "title": "Correction: The RNA-binding protein RBM39 scaffolds an m6A-dependent RNA decay complex that destabilizes Tat transcripts and restricts HIV-1 reactivation",
-    "title_es": "Correction: The RNA-binding protein RBM39 scaffolds an m6A-dependent RNA decay complex that destabilizes Tat transcripts and restricts HIV-1 reactivation",
-    "url": "https://doi.org/10.1371/journal.pbio.3004169",
-    "doi": "10.1371/journal.pbio.3004169",
-    "source": "PLOS Biology",
-    "date": "2026-12-22",
-    "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004169",
-    "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pbio.3004169"
-    ],
-    "publication_type": "correction"
-  },
-  {
-    "title": "A transcriptional control model for Doublesex-dependent sex differentiation in Nasonia wasps",
-    "title_es": "A transcriptional control model for Doublesex-dependent sex differentiation in Nasonia wasps",
-    "url": "https://doi.org/10.1371/journal.pgen.1012397",
-    "doi": "10.1371/journal.pgen.1012397",
-    "source": "PLOS Genetics",
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012397",
-    "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pgen.1012397"
-    ]
-  },
-  {
-    "title": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
-    "title_es": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
-    "url": "https://doi.org/10.1371/journal.pcbi.1015032",
-    "doi": "10.1371/journal.pcbi.1015032",
-    "source": "PLOS Computational Biology",
+    "title": "Spatial transcriptome atlas of tuberculosis granulomas reveals Mycobacterium-specific microenvironment heterogeneity",
+    "title_es": "Spatial transcriptome atlas of tuberculosis granulomas reveals Mycobacterium-specific microenvironment heterogeneity",
+    "url": "https://doi.org/10.1371/journal.ppat.1014861",
+    "doi": "10.1371/journal.ppat.1014861",
+    "source": "PLOS Pathogens",
     "date": "2026-12-23",
     "published": "2026-12-23T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015032",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014861",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pcbi.1015032"
+      "https://dx.plos.org/10.1371/journal.ppat.1014861"
     ]
   },
   {
-    "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
-    "title_es": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
-    "url": "https://doi.org/10.1371/journal.pcbi.1015033",
-    "doi": "10.1371/journal.pcbi.1015033",
-    "source": "PLOS Computational Biology",
-    "date": "2026-12-23",
-    "published": "2026-12-23T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015033",
+    "title": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity",
+    "title_es": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity",
+    "url": "https://doi.org/10.1371/journal.ppat.1014385",
+    "doi": "10.1371/journal.ppat.1014385",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014385",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pcbi.1015033"
+      "https://dx.plos.org/10.1371/journal.ppat.1014385"
     ]
   },
   {
-    "title": "Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography",
-    "title_es": "Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography",
-    "url": "https://doi.org/10.1038/s41467-026-80272-7",
-    "doi": "10.1038/s41467-026-80272-7",
+    "title": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
+    "title_es": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
+    "url": "https://doi.org/10.1038/s41467-026-80334-w",
+    "doi": "10.1038/s41467-026-80334-w",
     "source": "Nature Communications",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80272-7",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80334-w",
     "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80272-7"
+      "https://www.nature.com/articles/s41467-026-80334-w"
     ]
   },
   {
-    "title": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
-    "title_es": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
-    "url": "https://doi.org/10.1038/s41467-026-80306-0",
-    "doi": "10.1038/s41467-026-80306-0",
+    "title": "Computer vision and the promise of a new era of data-driven planetary science",
+    "title_es": "Computer vision and the promise of a new era of data-driven planetary science",
+    "url": "https://doi.org/10.1038/s41467-026-80542-4",
+    "doi": "10.1038/s41467-026-80542-4",
     "source": "Nature Communications",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80306-0",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80542-4",
     "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80306-0"
+      "https://www.nature.com/articles/s41467-026-80542-4"
     ]
   },
   {
-    "title": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20",
-    "title_es": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20",
-    "url": "https://doi.org/10.1038/s41598-026-77279-x",
-    "doi": "10.1038/s41598-026-77279-x",
-    "source": "Scientific Reports",
-    "date": "2026-12-23",
-    "published": "2026-12-23T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-77279-x",
-    "source_urls": [
-      "https://www.nature.com/articles/s41598-026-77279-x"
-    ]
-  },
-  {
-    "title": "Enhancing the reliability of retrieval-augmented generation for personalized language models via rationale quality modeling",
-    "title_es": "Enhancing the reliability of retrieval-augmented generation for personalized language models via rationale quality modeling",
-    "url": "https://doi.org/10.1038/s41598-026-77694-0",
-    "doi": "10.1038/s41598-026-77694-0",
+    "title": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling",
+    "title_es": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling",
+    "url": "https://doi.org/10.1038/s41598-026-79523-w",
+    "doi": "10.1038/s41598-026-79523-w",
     "source": "Scientific Reports",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-77694-0",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-79523-w",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-77694-0"
+      "https://www.nature.com/articles/s41598-026-79523-w"
+    ]
+  },
+  {
+    "title": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease",
+    "title_es": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease",
+    "url": "https://doi.org/10.1038/s41598-026-81375-3",
+    "doi": "10.1038/s41598-026-81375-3",
+    "source": "Scientific Reports",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-81375-3",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-81375-3"
+    ]
+  },
+  {
+    "title": "Robustness-Run-Time Trade-Off for Quantum State Transfer",
+    "title_es": "Robustness-Run-Time Trade-Off for Quantum State Transfer",
+    "url": "https://doi.org/10.1103/15lg-dl56",
+    "doi": "10.1103/15lg-dl56",
+    "source": "Physical Review Letters",
+    "date": "2026-12-24",
+    "published": "2026-12-24T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F15lg-dl56",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/15lg-dl56"
+    ]
+  },
+  {
+    "title": "Spin Dynamics from Atomistic Quantum Simulations",
+    "title_es": "Spin Dynamics from Atomistic Quantum Simulations",
+    "url": "https://doi.org/10.1103/3r91-nhyg",
+    "doi": "10.1103/3r91-nhyg",
+    "source": "Physical Review Letters",
+    "date": "2026-12-24",
+    "published": "2026-12-24T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F3r91-nhyg",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/3r91-nhyg"
     ]
   }
 ]
