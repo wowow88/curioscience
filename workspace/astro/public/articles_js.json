@@ -24,11 +24,11 @@
     "source": "CNIO"
   },
   {
-    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-    "title_es": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-    "published": "2026-12-26T05:05:00.000Z",
-    "date": "2026-12-26",
+    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+    "title_es": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+    "published": "2026-12-27T05:05:00.000Z",
+    "date": "2026-12-27",
     "source": "NASA (Top News)"
   },
   {
@@ -64,11 +64,11 @@
     "source": "ScienceDaily (Top)"
   },
   {
-    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-    "title_es": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-    "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
-    "published": "2026-12-25T20:20:01.000Z",
-    "date": "2026-12-25",
+    "title": "Brazil swelters under intense Christmas Day heat wave",
+    "title_es": "Brazil swelters under intense Christmas Day heat wave",
+    "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+    "published": "2026-12-26T21:10:01.000Z",
+    "date": "2026-12-26",
     "source": "Phys.org (Latest)"
   },
   {
@@ -80,11 +80,11 @@
     "source": "PLOS ONE"
   },
   {
-    "title": "We finally know which neurons trigger the release of breast milk",
-    "title_es": "We finally know which neurons trigger the release of breast milk",
-    "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/",
-    "published": "2026-12-24T13:00:00.000Z",
-    "date": "2026-12-24",
+    "title": "John Scalzi chooses his favourite science-fiction novel",
+    "title_es": "John Scalzi chooses his favourite science-fiction novel",
+    "url": "https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel/",
+    "published": "2026-12-27T08:00:00.000Z",
+    "date": "2026-12-27",
     "source": "New Scientist"
   },
   {
@@ -96,11 +96,11 @@
     "source": "SciPost News"
   },
   {
-    "title": "Young Pterosaurs May Have Flown Before Their Skeletons Fully Developed",
-    "title_es": "Young Pterosaurs May Have Flown Before Their Skeletons Fully Developed",
-    "url": "https://www.sci.news/paleontology/juvenile-caiuajara-dobruskii-15290.html",
-    "published": "2026-12-24T23:06:42.000Z",
-    "date": "2026-12-24",
+    "title": "Ancient Hominins Were Already Switching Their Diets 4 Million Years Ago",
+    "title_es": "Ancient Hominins Were Already Switching Their Diets 4 Million Years Ago",
+    "url": "https://www.sci.news/othersciences/anthropology/ancient-hominin-diets-15291.html",
+    "published": "2026-12-26T15:15:06.000Z",
+    "date": "2026-12-26",
     "source": "Sci.News"
   },
   {
@@ -112,12 +112,20 @@
     "source": "Undark Magazine"
   },
   {
-    "title": "Second-order scattering response of a Schwarzschild black hole, by Bruno Bucciotti, Jaime Redondo-Yuste, Zhen Zhong, Adrien Kuntz, Vitor Cardoso",
-    "title_es": "Second-order scattering response of a Schwarzschild black hole, by Bruno Bucciotti, Jaime Redondo-Yuste, Zhen Zhong, Adrien Kuntz, Vitor Cardoso",
-    "url": "http://scipost.org/SciPostPhys.21.6.167",
+    "title": "OperatorToC++: Transpiling matched EFT coefficients to low-level routines, by Sabine Kraml, Andre Lessa, Suraj Prakash, Felix Wilsch",
+    "title_es": "OperatorToC++: Transpiling matched EFT coefficients to low-level routines, by Sabine Kraml, Andre Lessa, Suraj Prakash, Felix Wilsch",
+    "url": "http://scipost.org/SciPostPhysCodeb.94",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
+  },
+  {
+    "title": "ISS Current Position",
+    "title_es": "ISS Current Position",
+    "url": "https://www.latlong.net/c/?lat=23.0540&long=166.1914",
+    "date": "",
+    "published": "",
+    "source": "ISS Position"
   },
   {
     "title": "Derivada de x^2: 2 x",
@@ -128,107 +136,264 @@
     "source": "Newton (Derivada)"
   },
   {
-    "title": "Spatial transcriptome atlas of tuberculosis granulomas reveals Mycobacterium-specific microenvironment heterogeneity",
-    "title_es": "Spatial transcriptome atlas of tuberculosis granulomas reveals Mycobacterium-specific microenvironment heterogeneity",
-    "url": "https://doi.org/10.1371/journal.ppat.1014861",
-    "doi": "10.1371/journal.ppat.1014861",
-    "source": "PLOS Pathogens",
-    "date": "2026-12-23",
-    "published": "2026-12-23T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014861",
+    "title": "Correction: Resistance mutation supply modulates the benefit of CRISPR immunity against virulent phages in Pseudomonas aeruginosa",
+    "title_es": "Correction: Resistance mutation supply modulates the benefit of CRISPR immunity against virulent phages in Pseudomonas aeruginosa",
+    "url": "https://doi.org/10.1371/journal.pbio.3004172",
+    "doi": "10.1371/journal.pbio.3004172",
+    "source": "PLOS Biology",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004172",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.ppat.1014861"
+      "https://dx.plos.org/10.1371/journal.pbio.3004172"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+    "title_es": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+    "url": "https://doi.org/10.1371/journal.pbio.3004165",
+    "doi": "10.1371/journal.pbio.3004165",
+    "source": "PLOS Biology",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004165",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pbio.3004165"
     ]
   },
   {
-    "title": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity",
-    "title_es": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity",
-    "url": "https://doi.org/10.1371/journal.ppat.1014385",
-    "doi": "10.1371/journal.ppat.1014385",
+    "title": "The value of hospital admission data for forecasting healthcare burden during the COVID-19 pandemic",
+    "title_es": "The value of hospital admission data for forecasting healthcare burden during the COVID-19 pandemic",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014144",
+    "doi": "10.1371/journal.pcbi.1014144",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014144",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1014144"
+    ]
+  },
+  {
+    "title": "Learning complex temporal dependencies via local synaptic plasticity",
+    "title_es": "Learning complex temporal dependencies via local synaptic plasticity",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014545",
+    "doi": "10.1371/journal.pcbi.1014545",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014545",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1014545"
+    ]
+  },
+  {
+    "title": "Inhibition of Pseudomonas aeruginosa-secreted protease IV reduces lung inflammation",
+    "title_es": "Inhibition of Pseudomonas aeruginosa-secreted protease IV reduces lung inflammation",
+    "url": "https://doi.org/10.1371/journal.ppat.1014869",
+    "doi": "10.1371/journal.ppat.1014869",
     "source": "PLOS Pathogens",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014385",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014869",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.ppat.1014385"
+      "https://dx.plos.org/10.1371/journal.ppat.1014869"
     ]
   },
   {
-    "title": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
-    "title_es": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
-    "url": "https://doi.org/10.1038/s41467-026-80334-w",
-    "doi": "10.1038/s41467-026-80334-w",
+    "title": "BATF2 is a positive regulator of the IFN-I response and an antagonistic target of RNA viruses",
+    "title_es": "BATF2 is a positive regulator of the IFN-I response and an antagonistic target of RNA viruses",
+    "url": "https://doi.org/10.1371/journal.ppat.1014870",
+    "doi": "10.1371/journal.ppat.1014870",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014870",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014870"
+    ]
+  },
+  {
+    "title": "The role of placental weight in the link between maternal glucose levels in pregnancy and risk of preeclampsia: Evidence from Mendelian randomisation and multivariable regression analyses",
+    "title_es": "The role of placental weight in the link between maternal glucose levels in pregnancy and risk of preeclampsia: Evidence from Mendelian randomisation and multivariable regression analyses",
+    "url": "https://doi.org/10.1371/journal.pmed.1004869",
+    "doi": "10.1371/journal.pmed.1004869",
+    "source": "PLOS Medicine",
+    "date": "2026-12-08",
+    "published": "2026-12-08T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1004869",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pmed.1004869"
+    ]
+  },
+  {
+    "title": "Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study",
+    "title_es": "Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study",
+    "url": "https://doi.org/10.1371/journal.pmed.1005041",
+    "doi": "10.1371/journal.pmed.1005041",
+    "source": "PLOS Medicine",
+    "date": "2026-12-08",
+    "published": "2026-12-08T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005041",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pmed.1005041"
+    ]
+  },
+  {
+    "title": "Non-classically correlated photon pairs from plasmonic nanocavities",
+    "title_es": "Non-classically correlated photon pairs from plasmonic nanocavities",
+    "url": "https://doi.org/10.1038/s41467-026-80551-3",
+    "doi": "10.1038/s41467-026-80551-3",
     "source": "Nature Communications",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80334-w",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80551-3",
     "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80334-w"
+      "https://www.nature.com/articles/s41467-026-80551-3"
     ]
   },
   {
-    "title": "Computer vision and the promise of a new era of data-driven planetary science",
-    "title_es": "Computer vision and the promise of a new era of data-driven planetary science",
-    "url": "https://doi.org/10.1038/s41467-026-80542-4",
-    "doi": "10.1038/s41467-026-80542-4",
+    "title": "Combined warming and drought accelerate microbial organic matter decomposition and suppress methanogenesis in peatlands",
+    "title_es": "Combined warming and drought accelerate microbial organic matter decomposition and suppress methanogenesis in peatlands",
+    "url": "https://doi.org/10.1038/s41467-026-80835-8",
+    "doi": "10.1038/s41467-026-80835-8",
     "source": "Nature Communications",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80542-4",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80835-8",
     "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80542-4"
+      "https://www.nature.com/articles/s41467-026-80835-8"
     ]
   },
   {
-    "title": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling",
-    "title_es": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling",
-    "url": "https://doi.org/10.1038/s41598-026-79523-w",
-    "doi": "10.1038/s41598-026-79523-w",
+    "title": "Load-settlement characteristics of twin circular footings on sand-waste tire shred mixtures reinforced with geogrid",
+    "title_es": "Load-settlement characteristics of twin circular footings on sand-waste tire shred mixtures reinforced with geogrid",
+    "url": "https://doi.org/10.1038/s41598-026-82706-0",
+    "doi": "10.1038/s41598-026-82706-0",
     "source": "Scientific Reports",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-79523-w",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-82706-0",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-79523-w"
+      "https://www.nature.com/articles/s41598-026-82706-0"
     ]
   },
   {
-    "title": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease",
-    "title_es": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease",
-    "url": "https://doi.org/10.1038/s41598-026-81375-3",
-    "doi": "10.1038/s41598-026-81375-3",
+    "title": "First-year heart transplant rejection in children is associated with long-term immune dysregulation and an increase of terminally differentiated CD8 + T cells",
+    "title_es": "First-year heart transplant rejection in children is associated with long-term immune dysregulation and an increase of terminally differentiated CD8 + T cells",
+    "url": "https://doi.org/10.1038/s41598-026-83894-5",
+    "doi": "10.1038/s41598-026-83894-5",
     "source": "Scientific Reports",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-81375-3",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-83894-5",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-81375-3"
+      "https://www.nature.com/articles/s41598-026-83894-5"
     ]
   },
   {
-    "title": "Robustness-Run-Time Trade-Off for Quantum State Transfer",
-    "title_es": "Robustness-Run-Time Trade-Off for Quantum State Transfer",
-    "url": "https://doi.org/10.1103/15lg-dl56",
-    "doi": "10.1103/15lg-dl56",
-    "source": "Physical Review Letters",
-    "date": "2026-12-24",
-    "published": "2026-12-24T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F15lg-dl56",
+    "title": "Fast thermal-switching fibrillar adhesion enabled by embedded thermal regulation for 3D object manipulation",
+    "title_es": "Fast thermal-switching fibrillar adhesion enabled by embedded thermal regulation for 3D object manipulation",
+    "url": "https://doi.org/10.1126/sciadv.aei6083",
+    "doi": "10.1126/sciadv.aei6083",
+    "source": "Science Advances",
+    "date": "2026-12-18",
+    "published": "2026-12-18T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aei6083",
     "source_urls": [
-      "https://link.aps.org/doi/10.1103/15lg-dl56"
+      "https://www.science.org/doi/10.1126/sciadv.aei6083"
     ]
   },
   {
-    "title": "Spin Dynamics from Atomistic Quantum Simulations",
-    "title_es": "Spin Dynamics from Atomistic Quantum Simulations",
-    "url": "https://doi.org/10.1103/3r91-nhyg",
-    "doi": "10.1103/3r91-nhyg",
+    "title": "Single-cell transcriptomics reveals maladaptive immunovascular remodeling in response to metabolic stress in adipose tissue",
+    "title_es": "Single-cell transcriptomics reveals maladaptive immunovascular remodeling in response to metabolic stress in adipose tissue",
+    "url": "https://doi.org/10.1126/sciadv.aei8903",
+    "doi": "10.1126/sciadv.aei8903",
+    "source": "Science Advances",
+    "date": "2026-12-18",
+    "published": "2026-12-18T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aei8903",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aei8903"
+    ]
+  },
+  {
+    "title": "Coherent Control of Domain-Wall Transport in an Ultracold Bose Gas",
+    "title_es": "Coherent Control of Domain-Wall Transport in an Ultracold Bose Gas",
+    "url": "https://doi.org/10.1103/54z6-2brt",
+    "doi": "10.1103/54z6-2brt",
     "source": "Physical Review Letters",
     "date": "2026-12-24",
     "published": "2026-12-24T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F3r91-nhyg",
+    "date_source": "https://api.crossref.org/works/10.1103%2F54z6-2brt",
     "source_urls": [
-      "https://link.aps.org/doi/10.1103/3r91-nhyg"
+      "https://link.aps.org/doi/10.1103/54z6-2brt"
+    ]
+  },
+  {
+    "title": "Non-Hermitian Floquet sensors with momentum gaps",
+    "title_es": "Non-Hermitian Floquet sensors with momentum gaps",
+    "url": "https://doi.org/10.1103/5swd-7ttf",
+    "doi": "10.1103/5swd-7ttf",
+    "source": "Physical Review Letters",
+    "date": "2026-12-24",
+    "published": "2026-12-24T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F5swd-7ttf",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/5swd-7ttf"
+    ]
+  },
+  {
+    "title": "Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction",
+    "title_es": "Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction",
+    "url": "https://doi.org/10.1021/jacs.6c17087",
+    "doi": "10.1021/jacs.6c17087",
+    "source": "Journal of the American Chemical Society",
+    "date": "2026-12-26",
+    "published": "2026-12-26T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c17087",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17087/5500983/Functional-Decoupling-of-Kinetic-and-Selectivity"
+    ]
+  },
+  {
+    "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+    "title_es": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+    "url": "https://doi.org/10.1021/jacs.6c17511",
+    "doi": "10.1021/jacs.6c17511",
+    "source": "Journal of the American Chemical Society",
+    "date": "2026-12-26",
+    "published": "2026-12-26T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c17511",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17511/5500984/Electrode-Potential-Selects-Catalytic-Identity-in"
+    ]
+  },
+  {
+    "title": "True Compass: Rethinking the Directions and Destinations for Sustainable Design",
+    "title_es": "True Compass: Rethinking the Directions and Destinations for Sustainable Design",
+    "url": "https://doi.org/10.1021/acs.est.6c10925",
+    "doi": "10.1021/acs.est.6c10925",
+    "source": "Environmental Science & Technology",
+    "date": "2026-12-25",
+    "published": "2026-12-25T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c10925",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c10925/5500227/True-Compass-Rethinking-the-Directions-and"
+    ]
+  },
+  {
+    "title": "Residual Mulching Film Leachate Triggers Dopaminergic Degeneration and Parkinson-like Symptoms in C. elegans",
+    "title_es": "Residual Mulching Film Leachate Triggers Dopaminergic Degeneration and Parkinson-like Symptoms in C. elegans",
+    "url": "https://doi.org/10.1021/acs.est.6c12364",
+    "doi": "10.1021/acs.est.6c12364",
+    "source": "Environmental Science & Technology",
+    "date": "2026-12-25",
+    "published": "2026-12-25T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c12364",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c12364/5500801/Residual-Mulching-Film-Leachate-Triggers"
     ]
   }
 ]
