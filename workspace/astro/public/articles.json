@@ -1,5 +1,45 @@
 [
   {
+    "title": "The first in-body CRISPR treatment is expected to be approved soon",
+    "title_es": "The first in-body CRISPR treatment is expected to be approved soon",
+    "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/",
+    "published": "2026-12-29T12:00:00.000Z",
+    "date": "2026-12-29",
+    "source": "New Scientist"
+  },
+  {
+    "title": "<a href=\"https://www.iac.es/es/divulgacion/noticias/hallan-por-primera-vez-un-sistema-multi-planetario-formado-por-dos-supertierras-que-orbitan-una\" hreflang=\"es\">Hallan por primera vez un sistema multi-planetario formado por dos supertierras que orbitan una estrella adolescente </a>",
+    "title_es": "<a href=\"https://www.iac.es/es/divulgacion/noticias/hallan-por-primera-vez-un-sistema-multi-planetario-formado-por-dos-supertierras-que-orbitan-una\" hreflang=\"es\">Hallan por primera vez un sistema multi-planetario formado por dos supertierras que orbitan una estrella adolescente </a>",
+    "url": "https://www.iac.es/es/divulgacion/noticias/hallan-por-primera-vez-un-sistema-multi-planetario-formado-por-dos-supertierras-que-orbitan-una",
+    "date": "2026-12-29",
+    "source": "IAC",
+    "published": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+    "title_es": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "date": "2026-12-29",
+    "source": "NASA (Top News)",
+    "published": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+    "title_es": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+    "url": "https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html",
+    "date": "2026-12-29",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "title": "New Armored Dinosaur Species Unearthed in Utah",
+    "title_es": "New Armored Dinosaur Species Unearthed in Utah",
+    "url": "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html",
+    "published": "2026-12-28T22:14:33.000Z",
+    "date": "2026-12-28",
+    "source": "Sci.News"
+  },
+  {
     "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
     "title_es": "El ambicioso plan de catalogar toda la vida en la Tierra mediante el código de barras del ADN",
     "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/",
@@ -72,6 +112,38 @@
     "source_urls": [
       "https://link.aps.org/doi/10.1103/szts-rbjy"
     ]
+  },
+  {
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "title_es": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "url": "http://arxiv.org/abs/2612.45391v1",
+    "date": "2026-12-28",
+    "source": "arXiv",
+    "published": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "title": "In 2026, AI agents got better at doing tasks. What comes next?",
+    "title_es": "In 2026, AI agents got better at doing tasks. What comes next?",
+    "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+    "date": "2026-12-28",
+    "source": "Science News",
+    "published": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "title": "Strange distortions in cosmic light could unmask dark matter",
+    "title_es": "Strange distortions in cosmic light could unmask dark matter",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+    "date": "2026-12-28",
+    "source": "ScienceDaily (Top)",
+    "published": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "title": "The associations between an extracurricular project and executive functions in Bogotá children aged 10–12 years: An Event-related Potential (ERP) analysis",
+    "title_es": "The associations between an extracurricular project and executive functions in Bogotá children aged 10–12 years: An Event-related Potential (ERP) analysis",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0365033",
+    "date": "2026-12-28",
+    "source": "PLOS ONE",
+    "published": "2026-12-28T00:00:00.000Z"
   },
   {
     "title": "John Scalzi chooses his favourite science-fiction novel",
@@ -989,6 +1061,19 @@
     ]
   },
   {
+    "title": "Satellite RNA hL3-4 mimicry of CMV RNA3 structural elements attenuates viral pathogenicity",
+    "title_es": "Satellite RNA hL3-4 mimicry of CMV RNA3 structural elements attenuates viral pathogenicity",
+    "url": "https://doi.org/10.1371/journal.ppat.1014873",
+    "doi": "10.1371/journal.ppat.1014873",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014873",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014873"
+    ]
+  },
+  {
     "title": "Three Predatory Dinosaurs Found Together in China Hint at Group Living",
     "title_es": "Tres dinosaurios depredadores encontrados juntos en China sugieren que vivían en grupo",
     "url": "https://www.sci.news/paleontology/jiangzhousaurus-huacaii-15283.html",
@@ -1319,6 +1404,19 @@
     "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3004165",
     "source_urls": [
       "https://dx.plos.org/10.1371/journal.pbio.3004165"
+    ]
+  },
+  {
+    "title": "Vaccine-induced antigenic drift of a human-origin H3N2 Influenza A virus in swine alters glycan binding and sialic acid avidity",
+    "title_es": "Vaccine-induced antigenic drift of a human-origin H3N2 Influenza A virus in swine alters glycan binding and sialic acid avidity",
+    "url": "https://doi.org/10.1371/journal.ppat.1013801",
+    "doi": "10.1371/journal.ppat.1013801",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1013801",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1013801"
     ]
   },
   {
@@ -23360,6 +23458,15 @@
     "published": "2026-04-29T00:00:00.000Z"
   },
   {
+    "title": "Medicine show: A Calogero model with principal series states, by Tarek Anous, Jackson R. Fliss, Jeremy van der Heijden",
+    "title_es": "Medicine show: A Calogero model with principal series states, by Tarek Anous, Jackson R. Fliss, Jeremy van der Heijden",
+    "url": "https://scipost.org/scipostphys.20.4.119",
+    "published": "2026-04-29T00:00:00.000Z",
+    "date": "2026-04-29",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.20.4.119"
+  },
+  {
     "title": "Cancer is increasing in young people and we still don't know why",
     "title_es": "El cáncer está aumentando entre los jóvenes y todavía no sabemos por qué",
     "url": "https://www.newscientist.com/article/2524515-cancer-is-increasing-in-young-people-and-we-still-dont-know-why/",
@@ -23470,6 +23577,15 @@
     "date": "2026-04-28",
     "source": "ScienceDaily (Top)",
     "published": "2026-04-28T00:00:00.000Z"
+  },
+  {
+    "title": "Modulated symmetries from generalized Lieb-Schultz-Mattis anomalies, by Hiromi Ebisu, Bo Han, Weiguang Cao",
+    "title_es": "Modulated symmetries from generalized Lieb-Schultz-Mattis anomalies, by Hiromi Ebisu, Bo Han, Weiguang Cao",
+    "url": "https://scipost.org/scipostphys.20.4.117",
+    "published": "2026-04-28T00:00:00.000Z",
+    "date": "2026-04-28",
+    "source": "SciPost Publications",
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.20.4.117"
   },
   {
     "title": "Why Geologists Love Pond Scum",
@@ -81233,28 +81349,12 @@
     "source": "NASA APOD"
   },
   {
-    "title": "Modulated symmetries from generalized Lieb-Schultz-Mattis anomalies, by Hiromi Ebisu, Bo Han, Weiguang Cao",
-    "title_es": "Modulated symmetries from generalized Lieb-Schultz-Mattis anomalies, by Hiromi Ebisu, Bo Han, Weiguang Cao",
-    "url": "https://scipost.org/scipostphys.20.4.117",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
     "title": "The Moon, Venus, and the Pleiades",
     "title_es": "The Moon, Venus, and the Pleiades",
     "url": "https://apod.nasa.gov/apod/image/2604/moon_venus_pleiades_zoom.jpg",
     "date": "",
     "published": "",
     "source": "NASA APOD"
-  },
-  {
-    "title": "Medicine show: A Calogero model with principal series states, by Tarek Anous, Jackson R. Fliss, Jeremy van der Heijden",
-    "title_es": "Medicine show: A Calogero model with principal series states, by Tarek Anous, Jackson R. Fliss, Jeremy van der Heijden",
-    "url": "https://scipost.org/scipostphys.20.4.119",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
   },
   {
     "title": "Waves on Titan",
