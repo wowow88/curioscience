@@ -1,5 +1,19 @@
 [
   {
+    "title": "APOD: 2026 December 31 – A Year of Launches",
+    "title_es": "APOD: 2026 December 31 – A Year of Launches",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+    "date": "2026-12-31",
+    "source": "NASA (Top News)"
+  },
+  {
+    "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+    "title_es": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+    "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+    "date": "2026-12-31",
+    "source": "Phys.org (Latest)"
+  },
+  {
     "title": "Las sorpresas de la ciencia más básica del CNIO en 2026 (Parte 2)",
     "title_es": "Las sorpresas de la ciencia más básica del CNIO en 2026 (Parte 2)",
     "url": "https://www.cnio.es/noticias/noticias-cnio/las-sorpresas-de-la-ciencia-mas-basica-del-cnio-en-2026-parte-2/",
@@ -12,6 +26,34 @@
     "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
     "date": "2026-12-30",
     "source": "Phys.org (Latest)"
+  },
+  {
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "title_es": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "url": "http://arxiv.org/abs/2612.49157v1",
+    "date": "2026-12-30",
+    "source": "arXiv"
+  },
+  {
+    "title": "This year’s fossil finds make us glad we’re living in 2026",
+    "title_es": "This year’s fossil finds make us glad we’re living in 2026",
+    "url": "https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs",
+    "date": "2026-12-30",
+    "source": "Science News"
+  },
+  {
+    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "title_es": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+    "date": "2026-12-30",
+    "source": "ScienceDaily (Top)"
+  },
+  {
+    "title": "Input resolution versus a stride-4 detection head: Accuracy, latency and energy of YOLO11n-based traffic sign detection on the NVIDIA Jetson Xavier NX",
+    "title_es": "Input resolution versus a stride-4 detection head: Accuracy, latency and energy of YOLO11n-based traffic sign detection on the NVIDIA Jetson Xavier NX",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0365241",
+    "date": "2026-12-30",
+    "source": "PLOS ONE"
   },
   {
     "title": "<a href=\"https://www.iac.es/es/divulgacion/noticias/hallan-por-primera-vez-un-sistema-multi-planetario-formado-por-dos-supertierras-que-orbitan-una\" hreflang=\"es\">Hallan por primera vez un sistema multi-planetario formado por dos supertierras que orbitan una estrella adolescente </a>",

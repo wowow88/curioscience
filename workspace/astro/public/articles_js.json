@@ -32,6 +32,14 @@
     "source": "CNIO"
   },
   {
+    "title": "APOD: 2026 December 31 – A Year of Launches",
+    "title_es": "APOD: 2026 December 31 – A Year of Launches",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+    "published": "2026-12-31T05:05:00.000Z",
+    "date": "2026-12-31",
+    "source": "NASA (Top News)"
+  },
+  {
     "title": "Six radar satellites join Italy’s IRIDE",
     "title_es": "Six radar satellites join Italy’s IRIDE",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
@@ -40,11 +48,11 @@
     "source": "ESA (Top News)"
   },
   {
-    "title": "These 2026 findings are preliminary, but could have huge impacts",
-    "title_es": "These 2026 findings are preliminary, but could have huge impacts",
-    "url": "https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings",
-    "published": "2026-12-29T16:00:00.000Z",
-    "date": "2026-12-29",
+    "title": "This year’s fossil finds make us glad we’re living in 2026",
+    "title_es": "This year’s fossil finds make us glad we’re living in 2026",
+    "url": "https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs",
+    "published": "2026-12-30T16:00:00.000Z",
+    "date": "2026-12-30",
     "source": "Science News"
   },
   {
@@ -56,35 +64,35 @@
     "source": "Science News Explores"
   },
   {
-    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-    "title_es": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-    "published": "2026-12-29T23:18:10.000Z",
-    "date": "2026-12-29",
+    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "title_es": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+    "published": "2026-12-30T14:13:57.000Z",
+    "date": "2026-12-30",
     "source": "ScienceDaily (Top)"
   },
   {
-    "title": "The anatomy of a simple splash of liquid",
-    "title_es": "The anatomy of a simple splash of liquid",
-    "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
-    "published": "2026-12-30T12:40:06.000Z",
-    "date": "2026-12-30",
+    "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+    "title_es": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+    "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+    "published": "2026-12-31T12:20:01.000Z",
+    "date": "2026-12-31",
     "source": "Phys.org (Latest)"
   },
   {
-    "title": "Correction: Functional-level analysis of post-stroke social participation: A nationwide cohort study using the ICF framework",
-    "title_es": "Correction: Functional-level analysis of post-stroke social participation: A nationwide cohort study using the ICF framework",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0365091",
-    "published": "2026-12-29T14:00:00.000Z",
-    "date": "2026-12-29",
+    "title": "Input resolution versus a stride-4 detection head: Accuracy, latency and energy of YOLO11n-based traffic sign detection on the NVIDIA Jetson Xavier NX",
+    "title_es": "Input resolution versus a stride-4 detection head: Accuracy, latency and energy of YOLO11n-based traffic sign detection on the NVIDIA Jetson Xavier NX",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0365241",
+    "published": "2026-12-30T14:00:00.000Z",
+    "date": "2026-12-30",
     "source": "PLOS ONE"
   },
   {
-    "title": "The surprising truth about how much protein you really need",
-    "title_es": "The surprising truth about how much protein you really need",
-    "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/",
-    "published": "2026-12-30T12:15:00.000Z",
-    "date": "2026-12-30",
+    "title": "The best new science-fiction books of January 2027",
+    "title_es": "The best new science-fiction books of January 2027",
+    "url": "https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/",
+    "published": "2026-12-31T09:00:00.000Z",
+    "date": "2026-12-31",
     "source": "New Scientist"
   },
   {
@@ -96,11 +104,11 @@
     "source": "SciPost News"
   },
   {
-    "title": "New Armored Dinosaur Species Unearthed in Utah",
-    "title_es": "New Armored Dinosaur Species Unearthed in Utah",
-    "url": "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html",
-    "published": "2026-12-28T22:14:33.000Z",
-    "date": "2026-12-28",
+    "title": "The Largest Ever Scorpion May Be a Crustacean",
+    "title_es": "The Largest Ever Scorpion May Be a Crustacean",
+    "url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
+    "published": "2026-12-30T23:54:20.000Z",
+    "date": "2026-12-30",
     "source": "Sci.News"
   },
   {
@@ -112,9 +120,9 @@
     "source": "Undark Magazine"
   },
   {
-    "title": "A low-energy effective Hamiltonian for Landau quasiparticles: II. Application to the contact Fermi gas, by Pierre-Louis Taillat , Hadrien Kurkjian",
-    "title_es": "A low-energy effective Hamiltonian for Landau quasiparticles: II. Application to the contact Fermi gas, by Pierre-Louis Taillat , Hadrien Kurkjian",
-    "url": "http://scipost.org/SciPostPhysCore.9.4.091",
+    "title": "Interference effects in gluon-fusion Higgs boson production, by Federico Buccioni, Federica Devoto",
+    "title_es": "Interference effects in gluon-fusion Higgs boson production, by Federico Buccioni, Federica Devoto",
+    "url": "http://scipost.org/SciPostPhysCommRep.36",
     "published": "",
     "date": "",
     "source": "SciPost Publications"
@@ -122,7 +130,7 @@
   {
     "title": "ISS Current Position",
     "title_es": "ISS Current Position",
-    "url": "https://www.latlong.net/c/?lat=37.0592&long=-104.1232",
+    "url": "https://www.latlong.net/c/?lat=22.5744&long=121.4587",
     "date": "",
     "published": "",
     "source": "ISS Position"
@@ -136,81 +144,212 @@
     "source": "Newton (Derivada)"
   },
   {
-    "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
-    "title_es": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
-    "url": "https://doi.org/10.1038/s41467-026-80856-3",
-    "doi": "10.1038/s41467-026-80856-3",
-    "source": "Nature Communications",
-    "date": "2026-12-22",
-    "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80856-3",
-    "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80856-3"
-    ]
-  },
-  {
-    "title": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
-    "title_es": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
-    "url": "https://doi.org/10.1038/s41467-026-80864-3",
-    "doi": "10.1038/s41467-026-80864-3",
-    "source": "Nature Communications",
-    "date": "2026-12-22",
-    "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80864-3",
-    "source_urls": [
-      "https://www.nature.com/articles/s41467-026-80864-3"
-    ]
-  },
-  {
-    "title": "Defect Assignment of the Clock Site in Th 229 : CaF 2",
-    "title_es": "Defect Assignment of the Clock Site in Th 229 : CaF 2",
-    "url": "https://doi.org/10.1103/1z49-m1tn",
-    "doi": "10.1103/1z49-m1tn",
-    "source": "Physical Review Letters",
-    "date": "2026-12-29",
-    "published": "2026-12-29T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F1z49-m1tn",
-    "source_urls": [
-      "https://link.aps.org/doi/10.1103/1z49-m1tn"
-    ]
-  },
-  {
-    "title": "Phonon Band Connectivity-Driven Local Motif Formation at Domain Walls in HfO 2",
-    "title_es": "Phonon Band Connectivity-Driven Local Motif Formation at Domain Walls in HfO 2",
-    "url": "https://doi.org/10.1103/21c5-txyj",
-    "doi": "10.1103/21c5-txyj",
-    "source": "Physical Review Letters",
-    "date": "2026-12-29",
-    "published": "2026-12-29T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F21c5-txyj",
-    "source_urls": [
-      "https://link.aps.org/doi/10.1103/21c5-txyj"
-    ]
-  },
-  {
-    "title": "Formation of the Simplest Imino Geminal Diol–Carbonimidic Acid (HNC(OH)2)",
-    "title_es": "Formation of the Simplest Imino Geminal Diol–Carbonimidic Acid (HNC(OH)2)",
-    "url": "https://doi.org/10.1021/jacs.6c13154",
-    "doi": "10.1021/jacs.6c13154",
-    "source": "Journal of the American Chemical Society",
+    "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+    "title_es": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015026",
+    "doi": "10.1371/journal.pcbi.1015026",
+    "source": "PLOS Computational Biology",
     "date": "2026-12-30",
     "published": "2026-12-30T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c13154",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015026",
     "source_urls": [
-      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c13154/5502535/Formation-of-the-Simplest-Imino-Geminal-Diol"
+      "https://dx.plos.org/10.1371/journal.pcbi.1015026"
     ]
   },
   {
-    "title": "19F Ultrafast MAS NMR for Site-Resolved Structure and Dynamics of the Membrane Protein Proteorhodopsin",
-    "title_es": "19F Ultrafast MAS NMR for Site-Resolved Structure and Dynamics of the Membrane Protein Proteorhodopsin",
-    "url": "https://doi.org/10.1021/jacs.6c15134",
-    "doi": "10.1021/jacs.6c15134",
-    "source": "Journal of the American Chemical Society",
+    "title": "Retinotopic scaffolding of high-level vision",
+    "title_es": "Retinotopic scaffolding of high-level vision",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014986",
+    "doi": "10.1371/journal.pcbi.1014986",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-29",
+    "published": "2026-12-29T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014986",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1014986"
+    ]
+  },
+  {
+    "title": "From flowers to fungemia: Five lessons about pathogen emergence from the expanding Candidozyma haemuli clade",
+    "title_es": "From flowers to fungemia: Five lessons about pathogen emergence from the expanding Candidozyma haemuli clade",
+    "url": "https://doi.org/10.1371/journal.ppat.1014860",
+    "doi": "10.1371/journal.ppat.1014860",
+    "source": "PLOS Pathogens",
     "date": "2026-12-30",
     "published": "2026-12-30T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c15134",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014860",
     "source_urls": [
-      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c15134/5502589/19F-Ultrafast-MAS-NMR-for-Site-Resolved-Structure"
+      "https://dx.plos.org/10.1371/journal.ppat.1014860"
+    ]
+  },
+  {
+    "title": "Modular mimicry: An emerging theme in filovirus–host interactions",
+    "title_es": "Modular mimicry: An emerging theme in filovirus–host interactions",
+    "url": "https://doi.org/10.1371/journal.ppat.1014865",
+    "doi": "10.1371/journal.ppat.1014865",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014865",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014865"
+    ]
+  },
+  {
+    "title": "Kerr soliton generation in ultra-compact photonic devices",
+    "title_es": "Kerr soliton generation in ultra-compact photonic devices",
+    "url": "https://doi.org/10.1038/s41467-026-78956-1",
+    "doi": "10.1038/s41467-026-78956-1",
+    "source": "Nature Communications",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-78956-1",
+    "source_urls": [
+      "https://link.springer.com/article/10.1038/s41467-026-78956-1"
+    ]
+  },
+  {
+    "title": "Built-in electric field driven MXene/perovskite Schottky heterojunction for photo-electro-thermal energy redistribution in thermochromic smart windows",
+    "title_es": "Built-in electric field driven MXene/perovskite Schottky heterojunction for photo-electro-thermal energy redistribution in thermochromic smart windows",
+    "url": "https://doi.org/10.1038/s41467-026-79146-9",
+    "doi": "10.1038/s41467-026-79146-9",
+    "source": "Nature Communications",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79146-9",
+    "source_urls": [
+      "https://link.springer.com/article/10.1038/s41467-026-79146-9"
+    ]
+  },
+  {
+    "title": "Practical laptop-scale breaks of oversized SIDH",
+    "title_es": "Practical laptop-scale breaks of oversized SIDH",
+    "url": "https://doi.org/10.1038/s41598-026-78374-9",
+    "doi": "10.1038/s41598-026-78374-9",
+    "source": "Scientific Reports",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-78374-9",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-78374-9"
+    ]
+  },
+  {
+    "title": "Automated casting surface inspection using EfficientNet-B0 with Grad-CAM-based explainability",
+    "title_es": "Automated casting surface inspection using EfficientNet-B0 with Grad-CAM-based explainability",
+    "url": "https://doi.org/10.1038/s41598-026-84224-5",
+    "doi": "10.1038/s41598-026-84224-5",
+    "source": "Scientific Reports",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84224-5",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-84224-5"
+    ]
+  },
+  {
+    "title": "Postpartum exercise enriches breast milk with small extracellular vesicles capable of altering metabolic function in recipient cells",
+    "title_es": "Postpartum exercise enriches breast milk with small extracellular vesicles capable of altering metabolic function in recipient cells",
+    "url": "https://doi.org/10.1126/sciadv.aej8798",
+    "doi": "10.1126/sciadv.aej8798",
+    "source": "Science Advances",
+    "date": "2026-12-18",
+    "published": "2026-12-18T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aej8798",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aej8798"
+    ]
+  },
+  {
+    "title": "Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming",
+    "title_es": "Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming",
+    "url": "https://doi.org/10.1126/sciadv.aek0601",
+    "doi": "10.1126/sciadv.aek0601",
+    "source": "Science Advances",
+    "date": "2026-12-18",
+    "published": "2026-12-18T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aek0601",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aek0601"
+    ]
+  },
+  {
+    "title": "Analytic Bootstrap of the Veneziano Amplitude",
+    "title_es": "Analytic Bootstrap of the Veneziano Amplitude",
+    "url": "https://doi.org/10.1103/3fw8-s1ws",
+    "doi": "10.1103/3fw8-s1ws",
+    "source": "Physical Review Letters",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F3fw8-s1ws",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/3fw8-s1ws"
+    ]
+  },
+  {
+    "title": "Erratum: Transport and Temperature: Exact Spectrum and Drude Weight for the One-Dimensional Infinite- U Hubbard Model [Phys. Rev. Lett. 137 , 166501 (2026)]",
+    "title_es": "Erratum: Transport and Temperature: Exact Spectrum and Drude Weight for the One-Dimensional Infinite- U Hubbard Model [Phys. Rev. Lett. 137 , 166501 (2026)]",
+    "url": "https://doi.org/10.1103/57fp-dg3l",
+    "doi": "10.1103/57fp-dg3l",
+    "source": "Physical Review Letters",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F57fp-dg3l",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/57fp-dg3l"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Investigation of Cu(II) Binding by Human Calprotectin Reveals an Unusual Fluxional Coordination Environment",
+    "title_es": "Investigation of Cu(II) Binding by Human Calprotectin Reveals an Unusual Fluxional Coordination Environment",
+    "url": "https://doi.org/10.1021/jacs.6c12304",
+    "doi": "10.1021/jacs.6c12304",
+    "source": "Journal of the American Chemical Society",
+    "date": "2026-12-31",
+    "published": "2026-12-31T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c12304",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c12304/5461066/Investigation-of-Cu-II-Binding-by-Human"
+    ]
+  },
+  {
+    "title": "Dual-Pathway Hot-Electron Relaxation in Earth-Abundant Plasmonic CuFeS2 Nanocrystals Approaching Pd-Level Alkyne Hydrogenation",
+    "title_es": "Dual-Pathway Hot-Electron Relaxation in Earth-Abundant Plasmonic CuFeS2 Nanocrystals Approaching Pd-Level Alkyne Hydrogenation",
+    "url": "https://doi.org/10.1021/jacs.6c16803",
+    "doi": "10.1021/jacs.6c16803",
+    "source": "Journal of the American Chemical Society",
+    "date": "2026-12-31",
+    "published": "2026-12-31T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c16803",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16803/5503245/Dual-Pathway-Hot-Electron-Relaxation-in-Earth"
+    ]
+  },
+  {
+    "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis",
+    "title_es": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis",
+    "url": "https://doi.org/10.1021/acs.est.6c10278",
+    "doi": "10.1021/acs.est.6c10278",
+    "source": "Environmental Science & Technology",
+    "date": "2026-12-31",
+    "published": "2026-12-31T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c10278",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c10278/5503272/Emission-GPT-A-Domain-Specific-Agent-for-Emission"
+    ]
+  },
+  {
+    "title": "Dose–Response Metabolomics Reveals Sensitive Molecular Perturbations of Gestational 6:2 Cl-PFESA Exposure: Evidence from Rats and Human Populations",
+    "title_es": "Dose–Response Metabolomics Reveals Sensitive Molecular Perturbations of Gestational 6:2 Cl-PFESA Exposure: Evidence from Rats and Human Populations",
+    "url": "https://doi.org/10.1021/acs.est.6c11804",
+    "doi": "10.1021/acs.est.6c11804",
+    "source": "Environmental Science & Technology",
+    "date": "2026-12-29",
+    "published": "2026-12-29T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c11804",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c11804/5502400/Dose-Response-Metabolomics-Reveals-Sensitive"
     ]
   }
 ]
