@@ -1,5 +1,19 @@
 [
   {
+    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+    "title_es": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "date": "2027-01-01",
+    "source": "NASA (Top News)"
+  },
+  {
+    "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+    "title_es": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+    "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+    "date": "2027-01-01",
+    "source": "Phys.org (Latest)"
+  },
+  {
     "title": "APOD: 2026 December 31 – A Year of Launches",
     "title_es": "APOD: 2026 December 31 – A Year of Launches",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
@@ -12,6 +26,34 @@
     "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
     "date": "2026-12-31",
     "source": "Phys.org (Latest)"
+  },
+  {
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "title_es": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "url": "http://arxiv.org/abs/2612.51184v1",
+    "date": "2026-12-31",
+    "source": "arXiv"
+  },
+  {
+    "title": "Hera’s underlit view of rocky asteroids",
+    "title_es": "Hera’s underlit view of rocky asteroids",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+    "date": "2026-12-31",
+    "source": "ESA (Top News)"
+  },
+  {
+    "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+    "title_es": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+    "date": "2026-12-31",
+    "source": "ScienceDaily (Top)"
+  },
+  {
+    "title": "Effects of exercise training on cardiorespiratory fitness and pulmonary function in smokers: A systematic review and meta-analysis of randomized controlled trials",
+    "title_es": "Effects of exercise training on cardiorespiratory fitness and pulmonary function in smokers: A systematic review and meta-analysis of randomized controlled trials",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0365334",
+    "date": "2026-12-31",
+    "source": "PLOS ONE"
   },
   {
     "title": "Las sorpresas de la ciencia más básica del CNIO en 2026 (Parte 2)",
