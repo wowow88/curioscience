@@ -1,5 +1,47 @@
 [
   {
+    "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+    "title_es": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+    "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/",
+    "published": "2027-01-02T09:00:00.000Z",
+    "date": "2027-01-02",
+    "source": "New Scientist"
+  },
+  {
+    "title": "APOD: 2027 January 2 – Galaxies in Space",
+    "title_es": "APOD: 2027 January 2 – Galaxies in Space",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "date": "2027-01-02",
+    "source": "NASA (Top News)",
+    "published": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "title": "There’s More to Life than Redox Potentials: Structure–Reactivity Relationship in Highly Reducing Triarylamine Organophotocatalysts",
+    "title_es": "There’s More to Life than Redox Potentials: Structure–Reactivity Relationship in Highly Reducing Triarylamine Organophotocatalysts",
+    "url": "https://doi.org/10.1021/jacs.6c15292",
+    "doi": "10.1021/jacs.6c15292",
+    "source": "Journal of the American Chemical Society",
+    "date": "2027-01-02",
+    "published": "2027-01-02T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c15292",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c15292/5504004/There-s-More-to-Life-than-Redox-Potentials"
+    ]
+  },
+  {
+    "title": "Stereochemical Control and Skeletal Editing of Helically Chiral Tetradentate Pt(II)/Pd(II) Complexes via Central Chirality Adaptive Induction",
+    "title_es": "Stereochemical Control and Skeletal Editing of Helically Chiral Tetradentate Pt(II)/Pd(II) Complexes via Central Chirality Adaptive Induction",
+    "url": "https://doi.org/10.1021/jacs.6c16256",
+    "doi": "10.1021/jacs.6c16256",
+    "source": "Journal of the American Chemical Society",
+    "date": "2027-01-02",
+    "published": "2027-01-02T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c16256",
+    "source_urls": [
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16256/5503997/Stereochemical-Control-and-Skeletal-Editing-of"
+    ]
+  },
+  {
     "title": "Why the 2027 total solar eclipse will be especially spectacular",
     "title_es": "Por qué el eclipse total de sol de 2027 será especialmente espectacular",
     "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/",
@@ -34,6 +76,74 @@
     "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c22416",
     "source_urls": [
       "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c22416/5503855/Liquid-Jet-APXPS-Probing-Anionic-Synergistic"
+    ]
+  },
+  {
+    "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+    "title_es": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+    "date": "2027-01-01",
+    "source": "ScienceDaily (Top)",
+    "published": "2027-01-01T00:00:00.000Z"
+  },
+  {
+    "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+    "title_es": "Common bacteria can mess with the timing of biological clocks, new study finds",
+    "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "date": "2027-01-01",
+    "source": "Phys.org (Latest)",
+    "published": "2027-01-01T00:00:00.000Z"
+  },
+  {
+    "title": "An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes",
+    "title_es": "An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes",
+    "url": "https://doi.org/10.1126/sciadv.aee7870",
+    "doi": "10.1126/sciadv.aee7870",
+    "source": "Science Advances",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aee7870",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aee7870"
+    ]
+  },
+  {
+    "title": "Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control",
+    "title_es": "Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control",
+    "url": "https://doi.org/10.1126/sciadv.aef0968",
+    "doi": "10.1126/sciadv.aef0968",
+    "source": "Science Advances",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aef0968",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aef0968"
+    ]
+  },
+  {
+    "title": "Triclosan Induces Retinal Damage and Impairs Visual Function in the Goldfish Carassius auratus",
+    "title_es": "Triclosan Induces Retinal Damage and Impairs Visual Function in the Goldfish Carassius auratus",
+    "url": "https://doi.org/10.1021/acs.est.6c08103",
+    "doi": "10.1021/acs.est.6c08103",
+    "source": "Environmental Science & Technology",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c08103",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c08103/5503886/Triclosan-Induces-Retinal-Damage-and-Impairs"
+    ]
+  },
+  {
+    "title": "Phase-Resolved Tracking of Beryllium and Thallium Occurrence in Hard-Rock Lithium Processing: Implications for Environmental Risk",
+    "title_es": "Phase-Resolved Tracking of Beryllium and Thallium Occurrence in Hard-Rock Lithium Processing: Implications for Environmental Risk",
+    "url": "https://doi.org/10.1021/acs.est.6c09023",
+    "doi": "10.1021/acs.est.6c09023",
+    "source": "Environmental Science & Technology",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c09023",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c09023/5503887/Phase-Resolved-Tracking-of-Beryllium-and-Thallium"
     ]
   },
   {
@@ -242,6 +352,33 @@
     "source_urls": [
       "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c13447/5503527/In-Stream-Fate-of-Contaminants-of-Global-Concern"
     ]
+  },
+  {
+    "title": "Metabolites form a globally connected chemical network across protein families",
+    "title_es": "Metabolites form a globally connected chemical network across protein families",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015037",
+    "doi": "10.1371/journal.pcbi.1015037",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-31",
+    "published": "2026-12-31T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015037",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1015037"
+    ]
+  },
+  {
+    "title": "Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline",
+    "title_es": "Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015040",
+    "doi": "10.1371/journal.pcbi.1015040",
+    "source": "PLOS Computational Biology",
+    "date": "2026-12-31",
+    "published": "2026-12-31T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015040",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.pcbi.1015040"
+    ],
+    "publication_type": "correction"
   },
   {
     "title": "The Largest Ever Scorpion May Be a Crustacean",
@@ -475,6 +612,72 @@
     "date_source": "https://api.crossref.org/works/10.1103%2F5pdy-qx61",
     "source_urls": [
       "https://link.aps.org/doi/10.1103/5pdy-qx61"
+    ]
+  },
+  {
+    "title": "Beyond the sore throat: Exploring group A Streptococcus carriage",
+    "title_es": "Beyond the sore throat: Exploring group A Streptococcus carriage",
+    "url": "https://doi.org/10.1371/journal.ppat.1014874",
+    "doi": "10.1371/journal.ppat.1014874",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014874",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014874"
+    ]
+  },
+  {
+    "title": "Intramolecular electrophilic aminations of indoles enable divergent bond migrations to access piperidinoindolines and δ-carbolines",
+    "title_es": "Intramolecular electrophilic aminations of indoles enable divergent bond migrations to access piperidinoindolines and δ-carbolines",
+    "url": "https://doi.org/10.1038/s41467-026-79515-4",
+    "doi": "10.1038/s41467-026-79515-4",
+    "source": "Nature Communications",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79515-4",
+    "source_urls": [
+      "https://link.springer.com/article/10.1038/s41467-026-79515-4"
+    ]
+  },
+  {
+    "title": "Decoding protein recognition into programmable ligands for rare earth separation",
+    "title_es": "Decoding protein recognition into programmable ligands for rare earth separation",
+    "url": "https://doi.org/10.1038/s41467-026-79536-z",
+    "doi": "10.1038/s41467-026-79536-z",
+    "source": "Nature Communications",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79536-z",
+    "source_urls": [
+      "https://link.springer.com/article/10.1038/s41467-026-79536-z"
+    ]
+  },
+  {
+    "title": "Erratum: Revealing Actual Viscoelastic Relaxation Times in Capillary Breakup [Phys. Rev. Lett. 135 , 048201 (2025)]",
+    "title_es": "Erratum: Revealing Actual Viscoelastic Relaxation Times in Capillary Breakup [Phys. Rev. Lett. 135 , 048201 (2025)]",
+    "url": "https://doi.org/10.1103/7xh9-y1ql",
+    "doi": "10.1103/7xh9-y1ql",
+    "source": "Physical Review Letters",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F7xh9-y1ql",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/7xh9-y1ql"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Correlation versus Causation in Quantum Criticality",
+    "title_es": "Correlation versus Causation in Quantum Criticality",
+    "url": "https://doi.org/10.1103/bwrj-7j4h",
+    "doi": "10.1103/bwrj-7j4h",
+    "source": "Physical Review Letters",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2Fbwrj-7j4h",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/bwrj-7j4h"
     ]
   },
   {
@@ -1714,6 +1917,32 @@
     ]
   },
   {
+    "title": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
+    "title_es": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
+    "url": "https://doi.org/10.1038/s41598-026-84483-2",
+    "doi": "10.1038/s41598-026-84483-2",
+    "source": "Scientific Reports",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84483-2",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-84483-2"
+    ]
+  },
+  {
+    "title": "TRULI induces a highly proliferative, spheroid-forming state in the glioblastoma cells in vitro",
+    "title_es": "TRULI induces a highly proliferative, spheroid-forming state in the glioblastoma cells in vitro",
+    "url": "https://doi.org/10.1038/s41598-026-84519-7",
+    "doi": "10.1038/s41598-026-84519-7",
+    "source": "Scientific Reports",
+    "date": "2026-12-22",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84519-7",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-84519-7"
+    ]
+  },
+  {
     "title": "Three Predatory Dinosaurs Found Together in China Hint at Group Living",
     "title_es": "Tres dinosaurios depredadores encontrados juntos en China sugieren que vivían en grupo",
     "url": "https://www.sci.news/paleontology/jiangzhousaurus-huacaii-15283.html",
@@ -2057,6 +2286,19 @@
     "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1013801",
     "source_urls": [
       "https://dx.plos.org/10.1371/journal.ppat.1013801"
+    ]
+  },
+  {
+    "title": "The skin commensal virus as a context-dependent regulator of immune and microbial homeostasis",
+    "title_es": "The skin commensal virus as a context-dependent regulator of immune and microbial homeostasis",
+    "url": "https://doi.org/10.1371/journal.ppat.1014824",
+    "doi": "10.1371/journal.ppat.1014824",
+    "source": "PLOS Pathogens",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014824",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014824"
     ]
   },
   {

@@ -24,19 +24,11 @@
     "source": "CNIC"
   },
   {
-    "title": "Las sorpresas de la ciencia más básica del CNIO en 2026 (Parte 2)",
-    "title_es": "Las sorpresas de la ciencia más básica del CNIO en 2026 (Parte 2)",
-    "url": "https://www.cnio.es/noticias/noticias-cnio/las-sorpresas-de-la-ciencia-mas-basica-del-cnio-en-2026-parte-2/",
-    "published": "2026-12-30T07:59:45.000Z",
-    "date": "2026-12-30",
-    "source": "CNIO"
-  },
-  {
-    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-    "title_es": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-    "published": "2027-01-01T05:05:00.000Z",
-    "date": "2027-01-01",
+    "title": "APOD: 2027 January 2 – Galaxies in Space",
+    "title_es": "APOD: 2027 January 2 – Galaxies in Space",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "published": "2027-01-02T05:05:00.000Z",
+    "date": "2027-01-02",
     "source": "NASA (Top News)"
   },
   {
@@ -72,10 +64,10 @@
     "source": "ScienceDaily (Top)"
   },
   {
-    "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
-    "title_es": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
-    "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
-    "published": "2027-01-01T13:20:01.000Z",
+    "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+    "title_es": "Common bacteria can mess with the timing of biological clocks, new study finds",
+    "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "published": "2027-01-01T19:00:06.000Z",
     "date": "2027-01-01",
     "source": "Phys.org (Latest)"
   },
@@ -88,20 +80,12 @@
     "source": "PLOS ONE"
   },
   {
-    "title": "Why the 2027 total solar eclipse will be especially spectacular",
-    "title_es": "Why the 2027 total solar eclipse will be especially spectacular",
-    "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/",
-    "published": "2027-01-01T10:00:00.000Z",
-    "date": "2027-01-01",
+    "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+    "title_es": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+    "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/",
+    "published": "2027-01-02T09:00:00.000Z",
+    "date": "2027-01-02",
     "source": "New Scientist"
-  },
-  {
-    "title": "10 years, 4000 diamonds",
-    "title_es": "10 years, 4000 diamonds",
-    "url": "https://scipost.org/SciPostPhysLectNotes.130",
-    "published": "",
-    "date": "",
-    "source": "SciPost News"
   },
   {
     "title": "Juvenile Spinosaurid Fossils Found in Thailand",
@@ -120,22 +104,6 @@
     "source": "Undark Magazine"
   },
   {
-    "title": "Interference effects in gluon-fusion Higgs boson production, by Federico Buccioni, Federica Devoto",
-    "title_es": "Interference effects in gluon-fusion Higgs boson production, by Federico Buccioni, Federica Devoto",
-    "url": "http://scipost.org/SciPostPhysCommRep.36",
-    "published": "",
-    "date": "",
-    "source": "SciPost Publications"
-  },
-  {
-    "title": "ISS Current Position",
-    "title_es": "ISS Current Position",
-    "url": "https://www.latlong.net/c/?lat=-11.1294&long=79.1594",
-    "date": "",
-    "published": "",
-    "source": "ISS Position"
-  },
-  {
     "title": "Derivada de x^2: 2 x",
     "title_es": "Derivada de x^2: 2 x",
     "url": "https://newton.now.sh",
@@ -144,224 +112,213 @@
     "source": "Newton (Derivada)"
   },
   {
-    "title": "Spatiotemporal dynamics of protein recruitment during cell wound repair",
-    "title_es": "Spatiotemporal dynamics of protein recruitment during cell wound repair",
-    "url": "https://doi.org/10.1371/journal.pgen.1012407",
-    "doi": "10.1371/journal.pgen.1012407",
-    "source": "PLOS Genetics",
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgen.1012407",
-    "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pgen.1012407"
-    ]
-  },
-  {
-    "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
-    "title_es": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
-    "url": "https://doi.org/10.1371/journal.pcbi.1014988",
-    "doi": "10.1371/journal.pcbi.1014988",
+    "title": "Metabolites form a globally connected chemical network across protein families",
+    "title_es": "Metabolites form a globally connected chemical network across protein families",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015037",
+    "doi": "10.1371/journal.pcbi.1015037",
     "source": "PLOS Computational Biology",
     "date": "2026-12-31",
     "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1014988",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015037",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pcbi.1014988"
+      "https://dx.plos.org/10.1371/journal.pcbi.1015037"
     ]
   },
   {
-    "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
-    "title_es": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
-    "url": "https://doi.org/10.1371/journal.pcbi.1015035",
-    "doi": "10.1371/journal.pcbi.1015035",
+    "title": "Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline",
+    "title_es": "Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015040",
+    "doi": "10.1371/journal.pcbi.1015040",
     "source": "PLOS Computational Biology",
     "date": "2026-12-31",
     "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015035",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1015040",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.pcbi.1015035"
-    ]
+      "https://dx.plos.org/10.1371/journal.pcbi.1015040"
+    ],
+    "publication_type": "correction"
   },
   {
-    "title": "Downregulation of lnc161 coordinates a dual ceRNA network to restrain lipid droplet catabolism and enhance antibacterial defense",
-    "title_es": "Downregulation of lnc161 coordinates a dual ceRNA network to restrain lipid droplet catabolism and enhance antibacterial defense",
-    "url": "https://doi.org/10.1371/journal.ppat.1014871",
-    "doi": "10.1371/journal.ppat.1014871",
+    "title": "Beyond the sore throat: Exploring group A Streptococcus carriage",
+    "title_es": "Beyond the sore throat: Exploring group A Streptococcus carriage",
+    "url": "https://doi.org/10.1371/journal.ppat.1014874",
+    "doi": "10.1371/journal.ppat.1014874",
     "source": "PLOS Pathogens",
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014871",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014874",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.ppat.1014871"
+      "https://dx.plos.org/10.1371/journal.ppat.1014874"
     ]
   },
   {
-    "title": "From nutrient acquisition to energy production: Proline as a driver of unicellular parasite biology",
-    "title_es": "From nutrient acquisition to energy production: Proline as a driver of unicellular parasite biology",
-    "url": "https://doi.org/10.1371/journal.ppat.1014872",
-    "doi": "10.1371/journal.ppat.1014872",
+    "title": "The skin commensal virus as a context-dependent regulator of immune and microbial homeostasis",
+    "title_es": "The skin commensal virus as a context-dependent regulator of immune and microbial homeostasis",
+    "url": "https://doi.org/10.1371/journal.ppat.1014824",
+    "doi": "10.1371/journal.ppat.1014824",
     "source": "PLOS Pathogens",
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014872",
+    "date": "2026-12-21",
+    "published": "2026-12-21T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014824",
     "source_urls": [
-      "https://dx.plos.org/10.1371/journal.ppat.1014872"
+      "https://dx.plos.org/10.1371/journal.ppat.1014824"
     ]
   },
   {
-    "title": "Combinatorial mutagenesis of N-terminal sequences reveals expanded stability determinants of the Escherichia coli N-degron pathway",
-    "title_es": "Combinatorial mutagenesis of N-terminal sequences reveals expanded stability determinants of the Escherichia coli N-degron pathway",
-    "url": "https://doi.org/10.1038/s41467-026-79349-0",
-    "doi": "10.1038/s41467-026-79349-0",
+    "title": "Intramolecular electrophilic aminations of indoles enable divergent bond migrations to access piperidinoindolines and δ-carbolines",
+    "title_es": "Intramolecular electrophilic aminations of indoles enable divergent bond migrations to access piperidinoindolines and δ-carbolines",
+    "url": "https://doi.org/10.1038/s41467-026-79515-4",
+    "doi": "10.1038/s41467-026-79515-4",
     "source": "Nature Communications",
     "date": "2026-12-30",
     "published": "2026-12-30T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79349-0",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79515-4",
     "source_urls": [
-      "https://link.springer.com/article/10.1038/s41467-026-79349-0"
+      "https://link.springer.com/article/10.1038/s41467-026-79515-4"
     ]
   },
   {
-    "title": "Harnessing regioselective aryl migration of pyridone-based aryl-λ3-iodonium salts to access iodine-substituted aryloxypyridines",
-    "title_es": "Harnessing regioselective aryl migration of pyridone-based aryl-λ3-iodonium salts to access iodine-substituted aryloxypyridines",
-    "url": "https://doi.org/10.1038/s41467-026-79356-1",
-    "doi": "10.1038/s41467-026-79356-1",
+    "title": "Decoding protein recognition into programmable ligands for rare earth separation",
+    "title_es": "Decoding protein recognition into programmable ligands for rare earth separation",
+    "url": "https://doi.org/10.1038/s41467-026-79536-z",
+    "doi": "10.1038/s41467-026-79536-z",
     "source": "Nature Communications",
     "date": "2026-12-30",
     "published": "2026-12-30T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79356-1",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-79536-z",
     "source_urls": [
-      "https://link.springer.com/article/10.1038/s41467-026-79356-1"
+      "https://link.springer.com/article/10.1038/s41467-026-79536-z"
     ]
   },
   {
-    "title": "Multifunctional keratin-based ionic nanogels with enhanced antimicrobial activity and catalytic performance",
-    "title_es": "Multifunctional keratin-based ionic nanogels with enhanced antimicrobial activity and catalytic performance",
-    "url": "https://doi.org/10.1038/s41598-026-84298-1",
-    "doi": "10.1038/s41598-026-84298-1",
+    "title": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
+    "title_es": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
+    "url": "https://doi.org/10.1038/s41598-026-84483-2",
+    "doi": "10.1038/s41598-026-84483-2",
     "source": "Scientific Reports",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84298-1",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84483-2",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-84298-1"
+      "https://www.nature.com/articles/s41598-026-84483-2"
     ]
   },
   {
-    "title": "Rapid and stable microseismic source location in 3D heterogeneous media with precomputed grid interpolation and stochastic regularization",
-    "title_es": "Rapid and stable microseismic source location in 3D heterogeneous media with precomputed grid interpolation and stochastic regularization",
-    "url": "https://doi.org/10.1038/s41598-026-84388-0",
-    "doi": "10.1038/s41598-026-84388-0",
+    "title": "TRULI induces a highly proliferative, spheroid-forming state in the glioblastoma cells in vitro",
+    "title_es": "TRULI induces a highly proliferative, spheroid-forming state in the glioblastoma cells in vitro",
+    "url": "https://doi.org/10.1038/s41598-026-84519-7",
+    "doi": "10.1038/s41598-026-84519-7",
     "source": "Scientific Reports",
     "date": "2026-12-22",
     "published": "2026-12-22T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84388-0",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-84519-7",
     "source_urls": [
-      "https://www.nature.com/articles/s41598-026-84388-0"
+      "https://www.nature.com/articles/s41598-026-84519-7"
     ]
   },
   {
-    "title": "Strain-release–enabled regioselective skeletal reorganization of methylenecyclobutanes for distal dicarbofunctionalization",
-    "title_es": "Strain-release–enabled regioselective skeletal reorganization of methylenecyclobutanes for distal dicarbofunctionalization",
-    "url": "https://doi.org/10.1126/sciadv.aek2891",
-    "doi": "10.1126/sciadv.aek2891",
+    "title": "An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes",
+    "title_es": "An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes",
+    "url": "https://doi.org/10.1126/sciadv.aee7870",
+    "doi": "10.1126/sciadv.aee7870",
     "source": "Science Advances",
-    "date": "2026-12-18",
-    "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aek2891",
-    "source_urls": [
-      "https://www.science.org/doi/10.1126/sciadv.aek2891"
-    ]
-  },
-  {
-    "title": "Unlocking the heart’s emergency fuel: Lessons from the naked mole-rat",
-    "title_es": "Unlocking the heart’s emergency fuel: Lessons from the naked mole-rat",
-    "url": "https://doi.org/10.1126/sciadv.aeo4373",
-    "doi": "10.1126/sciadv.aeo4373",
-    "source": "Science Advances",
-    "date": "2026-12-18",
-    "published": "2026-12-18T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aeo4373",
-    "source_urls": [
-      "https://www.science.org/doi/10.1126/sciadv.aeo4373"
-    ]
-  },
-  {
-    "title": "Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression",
-    "title_es": "Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression",
-    "url": "https://doi.org/10.1103/5m48-dc9z",
-    "doi": "10.1103/5m48-dc9z",
-    "source": "Physical Review Letters",
-    "date": "2026-12-30",
-    "published": "2026-12-30T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F5m48-dc9z",
-    "source_urls": [
-      "https://link.aps.org/doi/10.1103/5m48-dc9z"
-    ]
-  },
-  {
-    "title": "Self-Consistent Phonon Spectral Functions and Thermal Transport beyond the Quasiparticle Approximation",
-    "title_es": "Self-Consistent Phonon Spectral Functions and Thermal Transport beyond the Quasiparticle Approximation",
-    "url": "https://doi.org/10.1103/5pdy-qx61",
-    "doi": "10.1103/5pdy-qx61",
-    "source": "Physical Review Letters",
-    "date": "2026-12-30",
-    "published": "2026-12-30T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1103%2F5pdy-qx61",
-    "source_urls": [
-      "https://link.aps.org/doi/10.1103/5pdy-qx61"
-    ]
-  },
-  {
-    "title": "Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries",
-    "title_es": "Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries",
-    "url": "https://doi.org/10.1021/jacs.6c22416",
-    "doi": "10.1021/jacs.6c22416",
-    "source": "Journal of the American Chemical Society",
     "date": "2027-01-01",
     "published": "2027-01-01T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c22416",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aee7870",
     "source_urls": [
-      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c22416/5503855/Liquid-Jet-APXPS-Probing-Anionic-Synergistic"
+      "https://www.science.org/doi/10.1126/sciadv.aee7870"
     ]
   },
   {
-    "title": "An Electron Paramagnetic Resonance-Active Molecular Uranium(IV) Complex",
-    "title_es": "An Electron Paramagnetic Resonance-Active Molecular Uranium(IV) Complex",
-    "url": "https://doi.org/10.1021/jacs.6c17510",
-    "doi": "10.1021/jacs.6c17510",
+    "title": "Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control",
+    "title_es": "Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control",
+    "url": "https://doi.org/10.1126/sciadv.aef0968",
+    "doi": "10.1126/sciadv.aef0968",
+    "source": "Science Advances",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1126%2Fsciadv.aef0968",
+    "source_urls": [
+      "https://www.science.org/doi/10.1126/sciadv.aef0968"
+    ]
+  },
+  {
+    "title": "Erratum: Revealing Actual Viscoelastic Relaxation Times in Capillary Breakup [Phys. Rev. Lett. 135 , 048201 (2025)]",
+    "title_es": "Erratum: Revealing Actual Viscoelastic Relaxation Times in Capillary Breakup [Phys. Rev. Lett. 135 , 048201 (2025)]",
+    "url": "https://doi.org/10.1103/7xh9-y1ql",
+    "doi": "10.1103/7xh9-y1ql",
+    "source": "Physical Review Letters",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2F7xh9-y1ql",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/7xh9-y1ql"
+    ],
+    "publication_type": "correction"
+  },
+  {
+    "title": "Correlation versus Causation in Quantum Criticality",
+    "title_es": "Correlation versus Causation in Quantum Criticality",
+    "url": "https://doi.org/10.1103/bwrj-7j4h",
+    "doi": "10.1103/bwrj-7j4h",
+    "source": "Physical Review Letters",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1103%2Fbwrj-7j4h",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/bwrj-7j4h"
+    ]
+  },
+  {
+    "title": "There’s More to Life than Redox Potentials: Structure–Reactivity Relationship in Highly Reducing Triarylamine Organophotocatalysts",
+    "title_es": "There’s More to Life than Redox Potentials: Structure–Reactivity Relationship in Highly Reducing Triarylamine Organophotocatalysts",
+    "url": "https://doi.org/10.1021/jacs.6c15292",
+    "doi": "10.1021/jacs.6c15292",
     "source": "Journal of the American Chemical Society",
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c17510",
+    "date": "2027-01-02",
+    "published": "2027-01-02T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c15292",
     "source_urls": [
-      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17510/5503327/An-Electron-Paramagnetic-Resonance-Active"
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c15292/5504004/There-s-More-to-Life-than-Redox-Potentials"
     ]
   },
   {
-    "title": "Product Context Reframes Aquatic Toxicity and Structural Alerts of Pesticides",
-    "title_es": "Product Context Reframes Aquatic Toxicity and Structural Alerts of Pesticides",
-    "url": "https://doi.org/10.1021/acs.est.6c09009",
-    "doi": "10.1021/acs.est.6c09009",
-    "source": "Environmental Science & Technology",
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c09009",
+    "title": "Stereochemical Control and Skeletal Editing of Helically Chiral Tetradentate Pt(II)/Pd(II) Complexes via Central Chirality Adaptive Induction",
+    "title_es": "Stereochemical Control and Skeletal Editing of Helically Chiral Tetradentate Pt(II)/Pd(II) Complexes via Central Chirality Adaptive Induction",
+    "url": "https://doi.org/10.1021/jacs.6c16256",
+    "doi": "10.1021/jacs.6c16256",
+    "source": "Journal of the American Chemical Society",
+    "date": "2027-01-02",
+    "published": "2027-01-02T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Fjacs.6c16256",
     "source_urls": [
-      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c09009/5503825/Product-Context-Reframes-Aquatic-Toxicity-and"
+      "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16256/5503997/Stereochemical-Control-and-Skeletal-Editing-of"
     ]
   },
   {
-    "title": "In-Stream Fate of Contaminants of Global Concern: Understanding the Role of Photolysis",
-    "title_es": "In-Stream Fate of Contaminants of Global Concern: Understanding the Role of Photolysis",
-    "url": "https://doi.org/10.1021/acs.est.6c13447",
-    "doi": "10.1021/acs.est.6c13447",
+    "title": "Triclosan Induces Retinal Damage and Impairs Visual Function in the Goldfish Carassius auratus",
+    "title_es": "Triclosan Induces Retinal Damage and Impairs Visual Function in the Goldfish Carassius auratus",
+    "url": "https://doi.org/10.1021/acs.est.6c08103",
+    "doi": "10.1021/acs.est.6c08103",
     "source": "Environmental Science & Technology",
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:00:00.000Z",
-    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c13447",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c08103",
     "source_urls": [
-      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c13447/5503527/In-Stream-Fate-of-Contaminants-of-Global-Concern"
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c08103/5503886/Triclosan-Induces-Retinal-Damage-and-Impairs"
+    ]
+  },
+  {
+    "title": "Phase-Resolved Tracking of Beryllium and Thallium Occurrence in Hard-Rock Lithium Processing: Implications for Environmental Risk",
+    "title_es": "Phase-Resolved Tracking of Beryllium and Thallium Occurrence in Hard-Rock Lithium Processing: Implications for Environmental Risk",
+    "url": "https://doi.org/10.1021/acs.est.6c09023",
+    "doi": "10.1021/acs.est.6c09023",
+    "source": "Environmental Science & Technology",
+    "date": "2027-01-01",
+    "published": "2027-01-01T00:00:00.000Z",
+    "date_source": "https://api.crossref.org/works/10.1021%2Facs.est.6c09023",
+    "source_urls": [
+      "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c09023/5503887/Phase-Resolved-Tracking-of-Beryllium-and-Thallium"
     ]
   }
 ]
